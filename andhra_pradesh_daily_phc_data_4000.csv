@@ -1,0 +1,4001 @@
+Date,District,Disease,Cases
+2025-12-01,Anantapur,Dengue,4
+2025-12-01,Anantapur,Malaria,7
+2025-12-01,Anantapur,Influenza,3
+2025-12-01,Anantapur,Cholera,7
+2025-12-01,Anantapur,Typhoid,17
+2025-12-01,Chittoor,Dengue,4
+2025-12-01,Chittoor,Malaria,0
+2025-12-01,Chittoor,Influenza,13
+2025-12-01,Chittoor,Cholera,7
+2025-12-01,Chittoor,Typhoid,15
+2025-12-01,East Godavari,Dengue,20
+2025-12-01,East Godavari,Malaria,20
+2025-12-01,East Godavari,Influenza,8
+2025-12-01,East Godavari,Cholera,3
+2025-12-01,East Godavari,Typhoid,3
+2025-12-01,Guntur,Dengue,2
+2025-12-01,Guntur,Malaria,7
+2025-12-01,Guntur,Influenza,7
+2025-12-01,Guntur,Cholera,17
+2025-12-01,Guntur,Typhoid,19
+2025-12-01,Kadapa,Dengue,20
+2025-12-01,Kadapa,Malaria,8
+2025-12-01,Kadapa,Influenza,4
+2025-12-01,Kadapa,Cholera,10
+2025-12-01,Kadapa,Typhoid,0
+2025-12-01,Krishna,Dengue,2
+2025-12-01,Krishna,Malaria,6
+2025-12-01,Krishna,Influenza,20
+2025-12-01,Krishna,Cholera,19
+2025-12-01,Krishna,Typhoid,4
+2025-12-01,Kurnool,Dengue,6
+2025-12-01,Kurnool,Malaria,17
+2025-12-01,Kurnool,Influenza,6
+2025-12-01,Kurnool,Cholera,5
+2025-12-01,Kurnool,Typhoid,20
+2025-12-01,Nellore,Dengue,17
+2025-12-01,Nellore,Malaria,7
+2025-12-01,Nellore,Influenza,19
+2025-12-01,Nellore,Cholera,8
+2025-12-01,Nellore,Typhoid,20
+2025-12-01,Prakasam,Dengue,15
+2025-12-01,Prakasam,Malaria,15
+2025-12-01,Prakasam,Influenza,4
+2025-12-01,Prakasam,Cholera,14
+2025-12-01,Prakasam,Typhoid,9
+2025-12-01,Srikakulam,Dengue,3
+2025-12-01,Srikakulam,Malaria,19
+2025-12-01,Srikakulam,Influenza,2
+2025-12-01,Srikakulam,Cholera,14
+2025-12-01,Srikakulam,Typhoid,17
+2025-12-01,Visakhapatnam,Dengue,17
+2025-12-01,Visakhapatnam,Malaria,14
+2025-12-01,Visakhapatnam,Influenza,14
+2025-12-01,Visakhapatnam,Cholera,11
+2025-12-01,Visakhapatnam,Typhoid,13
+2025-12-01,Vizianagaram,Dengue,14
+2025-12-01,Vizianagaram,Malaria,19
+2025-12-01,Vizianagaram,Influenza,7
+2025-12-01,Vizianagaram,Cholera,3
+2025-12-01,Vizianagaram,Typhoid,13
+2025-12-01,West Godavari,Dengue,11
+2025-12-01,West Godavari,Malaria,18
+2025-12-01,West Godavari,Influenza,2
+2025-12-01,West Godavari,Cholera,19
+2025-12-01,West Godavari,Typhoid,2
+2025-12-02,Anantapur,Dengue,13
+2025-12-02,Anantapur,Malaria,7
+2025-12-02,Anantapur,Influenza,8
+2025-12-02,Anantapur,Cholera,3
+2025-12-02,Anantapur,Typhoid,2
+2025-12-02,Chittoor,Dengue,7
+2025-12-02,Chittoor,Malaria,18
+2025-12-02,Chittoor,Influenza,16
+2025-12-02,Chittoor,Cholera,5
+2025-12-02,Chittoor,Typhoid,9
+2025-12-02,East Godavari,Dengue,6
+2025-12-02,East Godavari,Malaria,19
+2025-12-02,East Godavari,Influenza,5
+2025-12-02,East Godavari,Cholera,5
+2025-12-02,East Godavari,Typhoid,2
+2025-12-02,Guntur,Dengue,15
+2025-12-02,Guntur,Malaria,14
+2025-12-02,Guntur,Influenza,17
+2025-12-02,Guntur,Cholera,2
+2025-12-02,Guntur,Typhoid,1
+2025-12-02,Kadapa,Dengue,19
+2025-12-02,Kadapa,Malaria,0
+2025-12-02,Kadapa,Influenza,2
+2025-12-02,Kadapa,Cholera,1
+2025-12-02,Kadapa,Typhoid,13
+2025-12-02,Krishna,Dengue,12
+2025-12-02,Krishna,Malaria,20
+2025-12-02,Krishna,Influenza,6
+2025-12-02,Krishna,Cholera,8
+2025-12-02,Krishna,Typhoid,15
+2025-12-02,Kurnool,Dengue,16
+2025-12-02,Kurnool,Malaria,19
+2025-12-02,Kurnool,Influenza,1
+2025-12-02,Kurnool,Cholera,13
+2025-12-02,Kurnool,Typhoid,18
+2025-12-02,Nellore,Dengue,15
+2025-12-02,Nellore,Malaria,15
+2025-12-02,Nellore,Influenza,7
+2025-12-02,Nellore,Cholera,7
+2025-12-02,Nellore,Typhoid,2
+2025-12-02,Prakasam,Dengue,18
+2025-12-02,Prakasam,Malaria,17
+2025-12-02,Prakasam,Influenza,15
+2025-12-02,Prakasam,Cholera,17
+2025-12-02,Prakasam,Typhoid,11
+2025-12-02,Srikakulam,Dengue,1
+2025-12-02,Srikakulam,Malaria,0
+2025-12-02,Srikakulam,Influenza,16
+2025-12-02,Srikakulam,Cholera,18
+2025-12-02,Srikakulam,Typhoid,3
+2025-12-02,Visakhapatnam,Dengue,20
+2025-12-02,Visakhapatnam,Malaria,17
+2025-12-02,Visakhapatnam,Influenza,4
+2025-12-02,Visakhapatnam,Cholera,14
+2025-12-02,Visakhapatnam,Typhoid,9
+2025-12-02,Vizianagaram,Dengue,19
+2025-12-02,Vizianagaram,Malaria,5
+2025-12-02,Vizianagaram,Influenza,9
+2025-12-02,Vizianagaram,Cholera,11
+2025-12-02,Vizianagaram,Typhoid,11
+2025-12-02,West Godavari,Dengue,11
+2025-12-02,West Godavari,Malaria,20
+2025-12-02,West Godavari,Influenza,3
+2025-12-02,West Godavari,Cholera,17
+2025-12-02,West Godavari,Typhoid,19
+2025-12-03,Anantapur,Dengue,8
+2025-12-03,Anantapur,Malaria,8
+2025-12-03,Anantapur,Influenza,6
+2025-12-03,Anantapur,Cholera,5
+2025-12-03,Anantapur,Typhoid,2
+2025-12-03,Chittoor,Dengue,15
+2025-12-03,Chittoor,Malaria,13
+2025-12-03,Chittoor,Influenza,3
+2025-12-03,Chittoor,Cholera,19
+2025-12-03,Chittoor,Typhoid,20
+2025-12-03,East Godavari,Dengue,13
+2025-12-03,East Godavari,Malaria,17
+2025-12-03,East Godavari,Influenza,20
+2025-12-03,East Godavari,Cholera,6
+2025-12-03,East Godavari,Typhoid,17
+2025-12-03,Guntur,Dengue,4
+2025-12-03,Guntur,Malaria,9
+2025-12-03,Guntur,Influenza,4
+2025-12-03,Guntur,Cholera,15
+2025-12-03,Guntur,Typhoid,8
+2025-12-03,Kadapa,Dengue,19
+2025-12-03,Kadapa,Malaria,1
+2025-12-03,Kadapa,Influenza,17
+2025-12-03,Kadapa,Cholera,5
+2025-12-03,Kadapa,Typhoid,19
+2025-12-03,Krishna,Dengue,6
+2025-12-03,Krishna,Malaria,7
+2025-12-03,Krishna,Influenza,4
+2025-12-03,Krishna,Cholera,20
+2025-12-03,Krishna,Typhoid,12
+2025-12-03,Kurnool,Dengue,2
+2025-12-03,Kurnool,Malaria,8
+2025-12-03,Kurnool,Influenza,7
+2025-12-03,Kurnool,Cholera,5
+2025-12-03,Kurnool,Typhoid,8
+2025-12-03,Nellore,Dengue,5
+2025-12-03,Nellore,Malaria,16
+2025-12-03,Nellore,Influenza,3
+2025-12-03,Nellore,Cholera,5
+2025-12-03,Nellore,Typhoid,14
+2025-12-03,Prakasam,Dengue,18
+2025-12-03,Prakasam,Malaria,18
+2025-12-03,Prakasam,Influenza,12
+2025-12-03,Prakasam,Cholera,15
+2025-12-03,Prakasam,Typhoid,10
+2025-12-03,Srikakulam,Dengue,9
+2025-12-03,Srikakulam,Malaria,15
+2025-12-03,Srikakulam,Influenza,14
+2025-12-03,Srikakulam,Cholera,12
+2025-12-03,Srikakulam,Typhoid,12
+2025-12-03,Visakhapatnam,Dengue,18
+2025-12-03,Visakhapatnam,Malaria,19
+2025-12-03,Visakhapatnam,Influenza,6
+2025-12-03,Visakhapatnam,Cholera,20
+2025-12-03,Visakhapatnam,Typhoid,2
+2025-12-03,Vizianagaram,Dengue,11
+2025-12-03,Vizianagaram,Malaria,18
+2025-12-03,Vizianagaram,Influenza,13
+2025-12-03,Vizianagaram,Cholera,20
+2025-12-03,Vizianagaram,Typhoid,3
+2025-12-03,West Godavari,Dengue,11
+2025-12-03,West Godavari,Malaria,9
+2025-12-03,West Godavari,Influenza,7
+2025-12-03,West Godavari,Cholera,2
+2025-12-03,West Godavari,Typhoid,5
+2025-12-04,Anantapur,Dengue,12
+2025-12-04,Anantapur,Malaria,9
+2025-12-04,Anantapur,Influenza,16
+2025-12-04,Anantapur,Cholera,2
+2025-12-04,Anantapur,Typhoid,2
+2025-12-04,Chittoor,Dengue,8
+2025-12-04,Chittoor,Malaria,20
+2025-12-04,Chittoor,Influenza,12
+2025-12-04,Chittoor,Cholera,18
+2025-12-04,Chittoor,Typhoid,3
+2025-12-04,East Godavari,Dengue,1
+2025-12-04,East Godavari,Malaria,14
+2025-12-04,East Godavari,Influenza,4
+2025-12-04,East Godavari,Cholera,14
+2025-12-04,East Godavari,Typhoid,0
+2025-12-04,Guntur,Dengue,1
+2025-12-04,Guntur,Malaria,5
+2025-12-04,Guntur,Influenza,0
+2025-12-04,Guntur,Cholera,19
+2025-12-04,Guntur,Typhoid,18
+2025-12-04,Kadapa,Dengue,14
+2025-12-04,Kadapa,Malaria,3
+2025-12-04,Kadapa,Influenza,14
+2025-12-04,Kadapa,Cholera,6
+2025-12-04,Kadapa,Typhoid,2
+2025-12-04,Krishna,Dengue,19
+2025-12-04,Krishna,Malaria,17
+2025-12-04,Krishna,Influenza,10
+2025-12-04,Krishna,Cholera,6
+2025-12-04,Krishna,Typhoid,6
+2025-12-04,Kurnool,Dengue,16
+2025-12-04,Kurnool,Malaria,9
+2025-12-04,Kurnool,Influenza,9
+2025-12-04,Kurnool,Cholera,1
+2025-12-04,Kurnool,Typhoid,12
+2025-12-04,Nellore,Dengue,3
+2025-12-04,Nellore,Malaria,17
+2025-12-04,Nellore,Influenza,3
+2025-12-04,Nellore,Cholera,5
+2025-12-04,Nellore,Typhoid,0
+2025-12-04,Prakasam,Dengue,14
+2025-12-04,Prakasam,Malaria,8
+2025-12-04,Prakasam,Influenza,14
+2025-12-04,Prakasam,Cholera,14
+2025-12-04,Prakasam,Typhoid,13
+2025-12-04,Srikakulam,Dengue,14
+2025-12-04,Srikakulam,Malaria,0
+2025-12-04,Srikakulam,Influenza,11
+2025-12-04,Srikakulam,Cholera,11
+2025-12-04,Srikakulam,Typhoid,5
+2025-12-04,Visakhapatnam,Dengue,14
+2025-12-04,Visakhapatnam,Malaria,7
+2025-12-04,Visakhapatnam,Influenza,6
+2025-12-04,Visakhapatnam,Cholera,1
+2025-12-04,Visakhapatnam,Typhoid,19
+2025-12-04,Vizianagaram,Dengue,10
+2025-12-04,Vizianagaram,Malaria,19
+2025-12-04,Vizianagaram,Influenza,20
+2025-12-04,Vizianagaram,Cholera,8
+2025-12-04,Vizianagaram,Typhoid,0
+2025-12-04,West Godavari,Dengue,18
+2025-12-04,West Godavari,Malaria,17
+2025-12-04,West Godavari,Influenza,2
+2025-12-04,West Godavari,Cholera,1
+2025-12-04,West Godavari,Typhoid,18
+2025-12-05,Anantapur,Dengue,6
+2025-12-05,Anantapur,Malaria,13
+2025-12-05,Anantapur,Influenza,15
+2025-12-05,Anantapur,Cholera,16
+2025-12-05,Anantapur,Typhoid,15
+2025-12-05,Chittoor,Dengue,17
+2025-12-05,Chittoor,Malaria,14
+2025-12-05,Chittoor,Influenza,2
+2025-12-05,Chittoor,Cholera,8
+2025-12-05,Chittoor,Typhoid,9
+2025-12-05,East Godavari,Dengue,5
+2025-12-05,East Godavari,Malaria,14
+2025-12-05,East Godavari,Influenza,17
+2025-12-05,East Godavari,Cholera,0
+2025-12-05,East Godavari,Typhoid,17
+2025-12-05,Guntur,Dengue,18
+2025-12-05,Guntur,Malaria,2
+2025-12-05,Guntur,Influenza,19
+2025-12-05,Guntur,Cholera,14
+2025-12-05,Guntur,Typhoid,9
+2025-12-05,Kadapa,Dengue,11
+2025-12-05,Kadapa,Malaria,9
+2025-12-05,Kadapa,Influenza,1
+2025-12-05,Kadapa,Cholera,20
+2025-12-05,Kadapa,Typhoid,5
+2025-12-05,Krishna,Dengue,8
+2025-12-05,Krishna,Malaria,13
+2025-12-05,Krishna,Influenza,16
+2025-12-05,Krishna,Cholera,6
+2025-12-05,Krishna,Typhoid,16
+2025-12-05,Kurnool,Dengue,16
+2025-12-05,Kurnool,Malaria,19
+2025-12-05,Kurnool,Influenza,12
+2025-12-05,Kurnool,Cholera,7
+2025-12-05,Kurnool,Typhoid,4
+2025-12-05,Nellore,Dengue,7
+2025-12-05,Nellore,Malaria,17
+2025-12-05,Nellore,Influenza,16
+2025-12-05,Nellore,Cholera,19
+2025-12-05,Nellore,Typhoid,14
+2025-12-05,Prakasam,Dengue,6
+2025-12-05,Prakasam,Malaria,3
+2025-12-05,Prakasam,Influenza,9
+2025-12-05,Prakasam,Cholera,20
+2025-12-05,Prakasam,Typhoid,20
+2025-12-05,Srikakulam,Dengue,15
+2025-12-05,Srikakulam,Malaria,11
+2025-12-05,Srikakulam,Influenza,19
+2025-12-05,Srikakulam,Cholera,11
+2025-12-05,Srikakulam,Typhoid,1
+2025-12-05,Visakhapatnam,Dengue,18
+2025-12-05,Visakhapatnam,Malaria,5
+2025-12-05,Visakhapatnam,Influenza,16
+2025-12-05,Visakhapatnam,Cholera,17
+2025-12-05,Visakhapatnam,Typhoid,15
+2025-12-05,Vizianagaram,Dengue,16
+2025-12-05,Vizianagaram,Malaria,4
+2025-12-05,Vizianagaram,Influenza,13
+2025-12-05,Vizianagaram,Cholera,19
+2025-12-05,Vizianagaram,Typhoid,9
+2025-12-05,West Godavari,Dengue,2
+2025-12-05,West Godavari,Malaria,2
+2025-12-05,West Godavari,Influenza,5
+2025-12-05,West Godavari,Cholera,3
+2025-12-05,West Godavari,Typhoid,7
+2025-12-06,Anantapur,Dengue,6
+2025-12-06,Anantapur,Malaria,12
+2025-12-06,Anantapur,Influenza,11
+2025-12-06,Anantapur,Cholera,20
+2025-12-06,Anantapur,Typhoid,3
+2025-12-06,Chittoor,Dengue,13
+2025-12-06,Chittoor,Malaria,11
+2025-12-06,Chittoor,Influenza,3
+2025-12-06,Chittoor,Cholera,11
+2025-12-06,Chittoor,Typhoid,4
+2025-12-06,East Godavari,Dengue,17
+2025-12-06,East Godavari,Malaria,9
+2025-12-06,East Godavari,Influenza,7
+2025-12-06,East Godavari,Cholera,5
+2025-12-06,East Godavari,Typhoid,6
+2025-12-06,Guntur,Dengue,7
+2025-12-06,Guntur,Malaria,1
+2025-12-06,Guntur,Influenza,7
+2025-12-06,Guntur,Cholera,20
+2025-12-06,Guntur,Typhoid,0
+2025-12-06,Kadapa,Dengue,9
+2025-12-06,Kadapa,Malaria,8
+2025-12-06,Kadapa,Influenza,3
+2025-12-06,Kadapa,Cholera,16
+2025-12-06,Kadapa,Typhoid,18
+2025-12-06,Krishna,Dengue,15
+2025-12-06,Krishna,Malaria,12
+2025-12-06,Krishna,Influenza,11
+2025-12-06,Krishna,Cholera,4
+2025-12-06,Krishna,Typhoid,15
+2025-12-06,Kurnool,Dengue,4
+2025-12-06,Kurnool,Malaria,18
+2025-12-06,Kurnool,Influenza,4
+2025-12-06,Kurnool,Cholera,6
+2025-12-06,Kurnool,Typhoid,0
+2025-12-06,Nellore,Dengue,13
+2025-12-06,Nellore,Malaria,15
+2025-12-06,Nellore,Influenza,20
+2025-12-06,Nellore,Cholera,2
+2025-12-06,Nellore,Typhoid,18
+2025-12-06,Prakasam,Dengue,18
+2025-12-06,Prakasam,Malaria,14
+2025-12-06,Prakasam,Influenza,3
+2025-12-06,Prakasam,Cholera,10
+2025-12-06,Prakasam,Typhoid,2
+2025-12-06,Srikakulam,Dengue,1
+2025-12-06,Srikakulam,Malaria,5
+2025-12-06,Srikakulam,Influenza,19
+2025-12-06,Srikakulam,Cholera,4
+2025-12-06,Srikakulam,Typhoid,11
+2025-12-06,Visakhapatnam,Dengue,4
+2025-12-06,Visakhapatnam,Malaria,20
+2025-12-06,Visakhapatnam,Influenza,5
+2025-12-06,Visakhapatnam,Cholera,1
+2025-12-06,Visakhapatnam,Typhoid,13
+2025-12-06,Vizianagaram,Dengue,2
+2025-12-06,Vizianagaram,Malaria,12
+2025-12-06,Vizianagaram,Influenza,0
+2025-12-06,Vizianagaram,Cholera,7
+2025-12-06,Vizianagaram,Typhoid,5
+2025-12-06,West Godavari,Dengue,3
+2025-12-06,West Godavari,Malaria,11
+2025-12-06,West Godavari,Influenza,20
+2025-12-06,West Godavari,Cholera,8
+2025-12-06,West Godavari,Typhoid,12
+2025-12-07,Anantapur,Dengue,4
+2025-12-07,Anantapur,Malaria,10
+2025-12-07,Anantapur,Influenza,0
+2025-12-07,Anantapur,Cholera,5
+2025-12-07,Anantapur,Typhoid,18
+2025-12-07,Chittoor,Dengue,0
+2025-12-07,Chittoor,Malaria,1
+2025-12-07,Chittoor,Influenza,9
+2025-12-07,Chittoor,Cholera,16
+2025-12-07,Chittoor,Typhoid,2
+2025-12-07,East Godavari,Dengue,12
+2025-12-07,East Godavari,Malaria,17
+2025-12-07,East Godavari,Influenza,0
+2025-12-07,East Godavari,Cholera,7
+2025-12-07,East Godavari,Typhoid,18
+2025-12-07,Guntur,Dengue,0
+2025-12-07,Guntur,Malaria,17
+2025-12-07,Guntur,Influenza,5
+2025-12-07,Guntur,Cholera,10
+2025-12-07,Guntur,Typhoid,14
+2025-12-07,Kadapa,Dengue,9
+2025-12-07,Kadapa,Malaria,14
+2025-12-07,Kadapa,Influenza,3
+2025-12-07,Kadapa,Cholera,12
+2025-12-07,Kadapa,Typhoid,7
+2025-12-07,Krishna,Dengue,9
+2025-12-07,Krishna,Malaria,4
+2025-12-07,Krishna,Influenza,6
+2025-12-07,Krishna,Cholera,14
+2025-12-07,Krishna,Typhoid,4
+2025-12-07,Kurnool,Dengue,16
+2025-12-07,Kurnool,Malaria,19
+2025-12-07,Kurnool,Influenza,6
+2025-12-07,Kurnool,Cholera,0
+2025-12-07,Kurnool,Typhoid,20
+2025-12-07,Nellore,Dengue,11
+2025-12-07,Nellore,Malaria,20
+2025-12-07,Nellore,Influenza,9
+2025-12-07,Nellore,Cholera,15
+2025-12-07,Nellore,Typhoid,9
+2025-12-07,Prakasam,Dengue,12
+2025-12-07,Prakasam,Malaria,16
+2025-12-07,Prakasam,Influenza,6
+2025-12-07,Prakasam,Cholera,17
+2025-12-07,Prakasam,Typhoid,8
+2025-12-07,Srikakulam,Dengue,20
+2025-12-07,Srikakulam,Malaria,1
+2025-12-07,Srikakulam,Influenza,3
+2025-12-07,Srikakulam,Cholera,8
+2025-12-07,Srikakulam,Typhoid,19
+2025-12-07,Visakhapatnam,Dengue,17
+2025-12-07,Visakhapatnam,Malaria,15
+2025-12-07,Visakhapatnam,Influenza,15
+2025-12-07,Visakhapatnam,Cholera,12
+2025-12-07,Visakhapatnam,Typhoid,14
+2025-12-07,Vizianagaram,Dengue,11
+2025-12-07,Vizianagaram,Malaria,20
+2025-12-07,Vizianagaram,Influenza,6
+2025-12-07,Vizianagaram,Cholera,6
+2025-12-07,Vizianagaram,Typhoid,7
+2025-12-07,West Godavari,Dengue,10
+2025-12-07,West Godavari,Malaria,13
+2025-12-07,West Godavari,Influenza,0
+2025-12-07,West Godavari,Cholera,12
+2025-12-07,West Godavari,Typhoid,3
+2025-12-08,Anantapur,Dengue,20
+2025-12-08,Anantapur,Malaria,19
+2025-12-08,Anantapur,Influenza,0
+2025-12-08,Anantapur,Cholera,1
+2025-12-08,Anantapur,Typhoid,18
+2025-12-08,Chittoor,Dengue,16
+2025-12-08,Chittoor,Malaria,8
+2025-12-08,Chittoor,Influenza,7
+2025-12-08,Chittoor,Cholera,13
+2025-12-08,Chittoor,Typhoid,14
+2025-12-08,East Godavari,Dengue,5
+2025-12-08,East Godavari,Malaria,14
+2025-12-08,East Godavari,Influenza,20
+2025-12-08,East Godavari,Cholera,10
+2025-12-08,East Godavari,Typhoid,14
+2025-12-08,Guntur,Dengue,8
+2025-12-08,Guntur,Malaria,8
+2025-12-08,Guntur,Influenza,14
+2025-12-08,Guntur,Cholera,16
+2025-12-08,Guntur,Typhoid,16
+2025-12-08,Kadapa,Dengue,6
+2025-12-08,Kadapa,Malaria,20
+2025-12-08,Kadapa,Influenza,3
+2025-12-08,Kadapa,Cholera,6
+2025-12-08,Kadapa,Typhoid,12
+2025-12-08,Krishna,Dengue,6
+2025-12-08,Krishna,Malaria,18
+2025-12-08,Krishna,Influenza,17
+2025-12-08,Krishna,Cholera,16
+2025-12-08,Krishna,Typhoid,17
+2025-12-08,Kurnool,Dengue,20
+2025-12-08,Kurnool,Malaria,1
+2025-12-08,Kurnool,Influenza,0
+2025-12-08,Kurnool,Cholera,16
+2025-12-08,Kurnool,Typhoid,13
+2025-12-08,Nellore,Dengue,8
+2025-12-08,Nellore,Malaria,1
+2025-12-08,Nellore,Influenza,0
+2025-12-08,Nellore,Cholera,1
+2025-12-08,Nellore,Typhoid,2
+2025-12-08,Prakasam,Dengue,0
+2025-12-08,Prakasam,Malaria,11
+2025-12-08,Prakasam,Influenza,7
+2025-12-08,Prakasam,Cholera,16
+2025-12-08,Prakasam,Typhoid,20
+2025-12-08,Srikakulam,Dengue,17
+2025-12-08,Srikakulam,Malaria,2
+2025-12-08,Srikakulam,Influenza,20
+2025-12-08,Srikakulam,Cholera,5
+2025-12-08,Srikakulam,Typhoid,18
+2025-12-08,Visakhapatnam,Dengue,8
+2025-12-08,Visakhapatnam,Malaria,17
+2025-12-08,Visakhapatnam,Influenza,7
+2025-12-08,Visakhapatnam,Cholera,8
+2025-12-08,Visakhapatnam,Typhoid,12
+2025-12-08,Vizianagaram,Dengue,8
+2025-12-08,Vizianagaram,Malaria,7
+2025-12-08,Vizianagaram,Influenza,9
+2025-12-08,Vizianagaram,Cholera,12
+2025-12-08,Vizianagaram,Typhoid,3
+2025-12-08,West Godavari,Dengue,6
+2025-12-08,West Godavari,Malaria,20
+2025-12-08,West Godavari,Influenza,15
+2025-12-08,West Godavari,Cholera,11
+2025-12-08,West Godavari,Typhoid,3
+2025-12-09,Anantapur,Dengue,14
+2025-12-09,Anantapur,Malaria,10
+2025-12-09,Anantapur,Influenza,6
+2025-12-09,Anantapur,Cholera,1
+2025-12-09,Anantapur,Typhoid,6
+2025-12-09,Chittoor,Dengue,11
+2025-12-09,Chittoor,Malaria,18
+2025-12-09,Chittoor,Influenza,11
+2025-12-09,Chittoor,Cholera,20
+2025-12-09,Chittoor,Typhoid,16
+2025-12-09,East Godavari,Dengue,20
+2025-12-09,East Godavari,Malaria,13
+2025-12-09,East Godavari,Influenza,14
+2025-12-09,East Godavari,Cholera,17
+2025-12-09,East Godavari,Typhoid,8
+2025-12-09,Guntur,Dengue,4
+2025-12-09,Guntur,Malaria,9
+2025-12-09,Guntur,Influenza,19
+2025-12-09,Guntur,Cholera,20
+2025-12-09,Guntur,Typhoid,0
+2025-12-09,Kadapa,Dengue,4
+2025-12-09,Kadapa,Malaria,9
+2025-12-09,Kadapa,Influenza,2
+2025-12-09,Kadapa,Cholera,0
+2025-12-09,Kadapa,Typhoid,12
+2025-12-09,Krishna,Dengue,6
+2025-12-09,Krishna,Malaria,11
+2025-12-09,Krishna,Influenza,13
+2025-12-09,Krishna,Cholera,13
+2025-12-09,Krishna,Typhoid,19
+2025-12-09,Kurnool,Dengue,0
+2025-12-09,Kurnool,Malaria,15
+2025-12-09,Kurnool,Influenza,1
+2025-12-09,Kurnool,Cholera,16
+2025-12-09,Kurnool,Typhoid,18
+2025-12-09,Nellore,Dengue,10
+2025-12-09,Nellore,Malaria,12
+2025-12-09,Nellore,Influenza,19
+2025-12-09,Nellore,Cholera,15
+2025-12-09,Nellore,Typhoid,7
+2025-12-09,Prakasam,Dengue,0
+2025-12-09,Prakasam,Malaria,19
+2025-12-09,Prakasam,Influenza,5
+2025-12-09,Prakasam,Cholera,8
+2025-12-09,Prakasam,Typhoid,16
+2025-12-09,Srikakulam,Dengue,11
+2025-12-09,Srikakulam,Malaria,4
+2025-12-09,Srikakulam,Influenza,14
+2025-12-09,Srikakulam,Cholera,4
+2025-12-09,Srikakulam,Typhoid,5
+2025-12-09,Visakhapatnam,Dengue,1
+2025-12-09,Visakhapatnam,Malaria,3
+2025-12-09,Visakhapatnam,Influenza,13
+2025-12-09,Visakhapatnam,Cholera,15
+2025-12-09,Visakhapatnam,Typhoid,9
+2025-12-09,Vizianagaram,Dengue,4
+2025-12-09,Vizianagaram,Malaria,4
+2025-12-09,Vizianagaram,Influenza,4
+2025-12-09,Vizianagaram,Cholera,3
+2025-12-09,Vizianagaram,Typhoid,12
+2025-12-09,West Godavari,Dengue,5
+2025-12-09,West Godavari,Malaria,2
+2025-12-09,West Godavari,Influenza,17
+2025-12-09,West Godavari,Cholera,18
+2025-12-09,West Godavari,Typhoid,11
+2025-12-10,Anantapur,Dengue,15
+2025-12-10,Anantapur,Malaria,10
+2025-12-10,Anantapur,Influenza,5
+2025-12-10,Anantapur,Cholera,19
+2025-12-10,Anantapur,Typhoid,12
+2025-12-10,Chittoor,Dengue,10
+2025-12-10,Chittoor,Malaria,13
+2025-12-10,Chittoor,Influenza,9
+2025-12-10,Chittoor,Cholera,7
+2025-12-10,Chittoor,Typhoid,7
+2025-12-10,East Godavari,Dengue,19
+2025-12-10,East Godavari,Malaria,14
+2025-12-10,East Godavari,Influenza,10
+2025-12-10,East Godavari,Cholera,0
+2025-12-10,East Godavari,Typhoid,6
+2025-12-10,Guntur,Dengue,9
+2025-12-10,Guntur,Malaria,14
+2025-12-10,Guntur,Influenza,12
+2025-12-10,Guntur,Cholera,3
+2025-12-10,Guntur,Typhoid,13
+2025-12-10,Kadapa,Dengue,18
+2025-12-10,Kadapa,Malaria,20
+2025-12-10,Kadapa,Influenza,10
+2025-12-10,Kadapa,Cholera,1
+2025-12-10,Kadapa,Typhoid,1
+2025-12-10,Krishna,Dengue,6
+2025-12-10,Krishna,Malaria,18
+2025-12-10,Krishna,Influenza,6
+2025-12-10,Krishna,Cholera,4
+2025-12-10,Krishna,Typhoid,2
+2025-12-10,Kurnool,Dengue,0
+2025-12-10,Kurnool,Malaria,10
+2025-12-10,Kurnool,Influenza,8
+2025-12-10,Kurnool,Cholera,13
+2025-12-10,Kurnool,Typhoid,2
+2025-12-10,Nellore,Dengue,18
+2025-12-10,Nellore,Malaria,20
+2025-12-10,Nellore,Influenza,5
+2025-12-10,Nellore,Cholera,20
+2025-12-10,Nellore,Typhoid,4
+2025-12-10,Prakasam,Dengue,8
+2025-12-10,Prakasam,Malaria,5
+2025-12-10,Prakasam,Influenza,16
+2025-12-10,Prakasam,Cholera,2
+2025-12-10,Prakasam,Typhoid,8
+2025-12-10,Srikakulam,Dengue,7
+2025-12-10,Srikakulam,Malaria,2
+2025-12-10,Srikakulam,Influenza,3
+2025-12-10,Srikakulam,Cholera,1
+2025-12-10,Srikakulam,Typhoid,15
+2025-12-10,Visakhapatnam,Dengue,2
+2025-12-10,Visakhapatnam,Malaria,10
+2025-12-10,Visakhapatnam,Influenza,1
+2025-12-10,Visakhapatnam,Cholera,8
+2025-12-10,Visakhapatnam,Typhoid,11
+2025-12-10,Vizianagaram,Dengue,2
+2025-12-10,Vizianagaram,Malaria,15
+2025-12-10,Vizianagaram,Influenza,11
+2025-12-10,Vizianagaram,Cholera,3
+2025-12-10,Vizianagaram,Typhoid,19
+2025-12-10,West Godavari,Dengue,1
+2025-12-10,West Godavari,Malaria,19
+2025-12-10,West Godavari,Influenza,2
+2025-12-10,West Godavari,Cholera,3
+2025-12-10,West Godavari,Typhoid,4
+2025-12-11,Anantapur,Dengue,6
+2025-12-11,Anantapur,Malaria,7
+2025-12-11,Anantapur,Influenza,20
+2025-12-11,Anantapur,Cholera,18
+2025-12-11,Anantapur,Typhoid,3
+2025-12-11,Chittoor,Dengue,5
+2025-12-11,Chittoor,Malaria,16
+2025-12-11,Chittoor,Influenza,16
+2025-12-11,Chittoor,Cholera,7
+2025-12-11,Chittoor,Typhoid,13
+2025-12-11,East Godavari,Dengue,16
+2025-12-11,East Godavari,Malaria,19
+2025-12-11,East Godavari,Influenza,8
+2025-12-11,East Godavari,Cholera,10
+2025-12-11,East Godavari,Typhoid,9
+2025-12-11,Guntur,Dengue,14
+2025-12-11,Guntur,Malaria,12
+2025-12-11,Guntur,Influenza,9
+2025-12-11,Guntur,Cholera,10
+2025-12-11,Guntur,Typhoid,14
+2025-12-11,Kadapa,Dengue,5
+2025-12-11,Kadapa,Malaria,9
+2025-12-11,Kadapa,Influenza,6
+2025-12-11,Kadapa,Cholera,20
+2025-12-11,Kadapa,Typhoid,19
+2025-12-11,Krishna,Dengue,20
+2025-12-11,Krishna,Malaria,8
+2025-12-11,Krishna,Influenza,2
+2025-12-11,Krishna,Cholera,10
+2025-12-11,Krishna,Typhoid,11
+2025-12-11,Kurnool,Dengue,10
+2025-12-11,Kurnool,Malaria,12
+2025-12-11,Kurnool,Influenza,17
+2025-12-11,Kurnool,Cholera,5
+2025-12-11,Kurnool,Typhoid,5
+2025-12-11,Nellore,Dengue,18
+2025-12-11,Nellore,Malaria,19
+2025-12-11,Nellore,Influenza,13
+2025-12-11,Nellore,Cholera,0
+2025-12-11,Nellore,Typhoid,7
+2025-12-11,Prakasam,Dengue,16
+2025-12-11,Prakasam,Malaria,15
+2025-12-11,Prakasam,Influenza,8
+2025-12-11,Prakasam,Cholera,14
+2025-12-11,Prakasam,Typhoid,17
+2025-12-11,Srikakulam,Dengue,13
+2025-12-11,Srikakulam,Malaria,18
+2025-12-11,Srikakulam,Influenza,0
+2025-12-11,Srikakulam,Cholera,12
+2025-12-11,Srikakulam,Typhoid,16
+2025-12-11,Visakhapatnam,Dengue,10
+2025-12-11,Visakhapatnam,Malaria,10
+2025-12-11,Visakhapatnam,Influenza,14
+2025-12-11,Visakhapatnam,Cholera,14
+2025-12-11,Visakhapatnam,Typhoid,9
+2025-12-11,Vizianagaram,Dengue,9
+2025-12-11,Vizianagaram,Malaria,18
+2025-12-11,Vizianagaram,Influenza,4
+2025-12-11,Vizianagaram,Cholera,12
+2025-12-11,Vizianagaram,Typhoid,12
+2025-12-11,West Godavari,Dengue,13
+2025-12-11,West Godavari,Malaria,3
+2025-12-11,West Godavari,Influenza,9
+2025-12-11,West Godavari,Cholera,19
+2025-12-11,West Godavari,Typhoid,4
+2025-12-12,Anantapur,Dengue,15
+2025-12-12,Anantapur,Malaria,19
+2025-12-12,Anantapur,Influenza,8
+2025-12-12,Anantapur,Cholera,20
+2025-12-12,Anantapur,Typhoid,16
+2025-12-12,Chittoor,Dengue,1
+2025-12-12,Chittoor,Malaria,8
+2025-12-12,Chittoor,Influenza,11
+2025-12-12,Chittoor,Cholera,18
+2025-12-12,Chittoor,Typhoid,8
+2025-12-12,East Godavari,Dengue,14
+2025-12-12,East Godavari,Malaria,18
+2025-12-12,East Godavari,Influenza,4
+2025-12-12,East Godavari,Cholera,17
+2025-12-12,East Godavari,Typhoid,5
+2025-12-12,Guntur,Dengue,4
+2025-12-12,Guntur,Malaria,7
+2025-12-12,Guntur,Influenza,16
+2025-12-12,Guntur,Cholera,8
+2025-12-12,Guntur,Typhoid,11
+2025-12-12,Kadapa,Dengue,15
+2025-12-12,Kadapa,Malaria,13
+2025-12-12,Kadapa,Influenza,11
+2025-12-12,Kadapa,Cholera,18
+2025-12-12,Kadapa,Typhoid,5
+2025-12-12,Krishna,Dengue,5
+2025-12-12,Krishna,Malaria,10
+2025-12-12,Krishna,Influenza,2
+2025-12-12,Krishna,Cholera,10
+2025-12-12,Krishna,Typhoid,8
+2025-12-12,Kurnool,Dengue,11
+2025-12-12,Kurnool,Malaria,10
+2025-12-12,Kurnool,Influenza,8
+2025-12-12,Kurnool,Cholera,3
+2025-12-12,Kurnool,Typhoid,1
+2025-12-12,Nellore,Dengue,13
+2025-12-12,Nellore,Malaria,20
+2025-12-12,Nellore,Influenza,8
+2025-12-12,Nellore,Cholera,17
+2025-12-12,Nellore,Typhoid,18
+2025-12-12,Prakasam,Dengue,16
+2025-12-12,Prakasam,Malaria,8
+2025-12-12,Prakasam,Influenza,6
+2025-12-12,Prakasam,Cholera,9
+2025-12-12,Prakasam,Typhoid,9
+2025-12-12,Srikakulam,Dengue,16
+2025-12-12,Srikakulam,Malaria,16
+2025-12-12,Srikakulam,Influenza,20
+2025-12-12,Srikakulam,Cholera,19
+2025-12-12,Srikakulam,Typhoid,1
+2025-12-12,Visakhapatnam,Dengue,2
+2025-12-12,Visakhapatnam,Malaria,2
+2025-12-12,Visakhapatnam,Influenza,10
+2025-12-12,Visakhapatnam,Cholera,17
+2025-12-12,Visakhapatnam,Typhoid,9
+2025-12-12,Vizianagaram,Dengue,19
+2025-12-12,Vizianagaram,Malaria,1
+2025-12-12,Vizianagaram,Influenza,14
+2025-12-12,Vizianagaram,Cholera,17
+2025-12-12,Vizianagaram,Typhoid,0
+2025-12-12,West Godavari,Dengue,10
+2025-12-12,West Godavari,Malaria,9
+2025-12-12,West Godavari,Influenza,15
+2025-12-12,West Godavari,Cholera,3
+2025-12-12,West Godavari,Typhoid,13
+2025-12-13,Anantapur,Dengue,5
+2025-12-13,Anantapur,Malaria,3
+2025-12-13,Anantapur,Influenza,4
+2025-12-13,Anantapur,Cholera,19
+2025-12-13,Anantapur,Typhoid,12
+2025-12-13,Chittoor,Dengue,10
+2025-12-13,Chittoor,Malaria,7
+2025-12-13,Chittoor,Influenza,8
+2025-12-13,Chittoor,Cholera,2
+2025-12-13,Chittoor,Typhoid,8
+2025-12-13,East Godavari,Dengue,1
+2025-12-13,East Godavari,Malaria,20
+2025-12-13,East Godavari,Influenza,17
+2025-12-13,East Godavari,Cholera,3
+2025-12-13,East Godavari,Typhoid,5
+2025-12-13,Guntur,Dengue,15
+2025-12-13,Guntur,Malaria,1
+2025-12-13,Guntur,Influenza,20
+2025-12-13,Guntur,Cholera,13
+2025-12-13,Guntur,Typhoid,0
+2025-12-13,Kadapa,Dengue,18
+2025-12-13,Kadapa,Malaria,1
+2025-12-13,Kadapa,Influenza,8
+2025-12-13,Kadapa,Cholera,2
+2025-12-13,Kadapa,Typhoid,15
+2025-12-13,Krishna,Dengue,4
+2025-12-13,Krishna,Malaria,7
+2025-12-13,Krishna,Influenza,8
+2025-12-13,Krishna,Cholera,16
+2025-12-13,Krishna,Typhoid,1
+2025-12-13,Kurnool,Dengue,16
+2025-12-13,Kurnool,Malaria,20
+2025-12-13,Kurnool,Influenza,7
+2025-12-13,Kurnool,Cholera,7
+2025-12-13,Kurnool,Typhoid,16
+2025-12-13,Nellore,Dengue,14
+2025-12-13,Nellore,Malaria,6
+2025-12-13,Nellore,Influenza,11
+2025-12-13,Nellore,Cholera,11
+2025-12-13,Nellore,Typhoid,19
+2025-12-13,Prakasam,Dengue,8
+2025-12-13,Prakasam,Malaria,7
+2025-12-13,Prakasam,Influenza,0
+2025-12-13,Prakasam,Cholera,11
+2025-12-13,Prakasam,Typhoid,11
+2025-12-13,Srikakulam,Dengue,10
+2025-12-13,Srikakulam,Malaria,14
+2025-12-13,Srikakulam,Influenza,14
+2025-12-13,Srikakulam,Cholera,14
+2025-12-13,Srikakulam,Typhoid,18
+2025-12-13,Visakhapatnam,Dengue,3
+2025-12-13,Visakhapatnam,Malaria,0
+2025-12-13,Visakhapatnam,Influenza,20
+2025-12-13,Visakhapatnam,Cholera,5
+2025-12-13,Visakhapatnam,Typhoid,7
+2025-12-13,Vizianagaram,Dengue,2
+2025-12-13,Vizianagaram,Malaria,8
+2025-12-13,Vizianagaram,Influenza,7
+2025-12-13,Vizianagaram,Cholera,4
+2025-12-13,Vizianagaram,Typhoid,5
+2025-12-13,West Godavari,Dengue,6
+2025-12-13,West Godavari,Malaria,15
+2025-12-13,West Godavari,Influenza,12
+2025-12-13,West Godavari,Cholera,15
+2025-12-13,West Godavari,Typhoid,11
+2025-12-14,Anantapur,Dengue,9
+2025-12-14,Anantapur,Malaria,1
+2025-12-14,Anantapur,Influenza,7
+2025-12-14,Anantapur,Cholera,1
+2025-12-14,Anantapur,Typhoid,0
+2025-12-14,Chittoor,Dengue,7
+2025-12-14,Chittoor,Malaria,19
+2025-12-14,Chittoor,Influenza,14
+2025-12-14,Chittoor,Cholera,16
+2025-12-14,Chittoor,Typhoid,17
+2025-12-14,East Godavari,Dengue,1
+2025-12-14,East Godavari,Malaria,10
+2025-12-14,East Godavari,Influenza,16
+2025-12-14,East Godavari,Cholera,15
+2025-12-14,East Godavari,Typhoid,9
+2025-12-14,Guntur,Dengue,17
+2025-12-14,Guntur,Malaria,8
+2025-12-14,Guntur,Influenza,1
+2025-12-14,Guntur,Cholera,17
+2025-12-14,Guntur,Typhoid,19
+2025-12-14,Kadapa,Dengue,1
+2025-12-14,Kadapa,Malaria,2
+2025-12-14,Kadapa,Influenza,13
+2025-12-14,Kadapa,Cholera,15
+2025-12-14,Kadapa,Typhoid,8
+2025-12-14,Krishna,Dengue,13
+2025-12-14,Krishna,Malaria,6
+2025-12-14,Krishna,Influenza,3
+2025-12-14,Krishna,Cholera,5
+2025-12-14,Krishna,Typhoid,12
+2025-12-14,Kurnool,Dengue,18
+2025-12-14,Kurnool,Malaria,19
+2025-12-14,Kurnool,Influenza,9
+2025-12-14,Kurnool,Cholera,4
+2025-12-14,Kurnool,Typhoid,19
+2025-12-14,Nellore,Dengue,16
+2025-12-14,Nellore,Malaria,15
+2025-12-14,Nellore,Influenza,15
+2025-12-14,Nellore,Cholera,1
+2025-12-14,Nellore,Typhoid,14
+2025-12-14,Prakasam,Dengue,19
+2025-12-14,Prakasam,Malaria,15
+2025-12-14,Prakasam,Influenza,4
+2025-12-14,Prakasam,Cholera,7
+2025-12-14,Prakasam,Typhoid,12
+2025-12-14,Srikakulam,Dengue,10
+2025-12-14,Srikakulam,Malaria,9
+2025-12-14,Srikakulam,Influenza,10
+2025-12-14,Srikakulam,Cholera,2
+2025-12-14,Srikakulam,Typhoid,9
+2025-12-14,Visakhapatnam,Dengue,20
+2025-12-14,Visakhapatnam,Malaria,18
+2025-12-14,Visakhapatnam,Influenza,2
+2025-12-14,Visakhapatnam,Cholera,4
+2025-12-14,Visakhapatnam,Typhoid,16
+2025-12-14,Vizianagaram,Dengue,17
+2025-12-14,Vizianagaram,Malaria,19
+2025-12-14,Vizianagaram,Influenza,8
+2025-12-14,Vizianagaram,Cholera,5
+2025-12-14,Vizianagaram,Typhoid,2
+2025-12-14,West Godavari,Dengue,12
+2025-12-14,West Godavari,Malaria,3
+2025-12-14,West Godavari,Influenza,19
+2025-12-14,West Godavari,Cholera,14
+2025-12-14,West Godavari,Typhoid,9
+2025-12-15,Anantapur,Dengue,18
+2025-12-15,Anantapur,Malaria,16
+2025-12-15,Anantapur,Influenza,5
+2025-12-15,Anantapur,Cholera,13
+2025-12-15,Anantapur,Typhoid,0
+2025-12-15,Chittoor,Dengue,2
+2025-12-15,Chittoor,Malaria,11
+2025-12-15,Chittoor,Influenza,7
+2025-12-15,Chittoor,Cholera,10
+2025-12-15,Chittoor,Typhoid,2
+2025-12-15,East Godavari,Dengue,13
+2025-12-15,East Godavari,Malaria,3
+2025-12-15,East Godavari,Influenza,12
+2025-12-15,East Godavari,Cholera,15
+2025-12-15,East Godavari,Typhoid,20
+2025-12-15,Guntur,Dengue,3
+2025-12-15,Guntur,Malaria,4
+2025-12-15,Guntur,Influenza,3
+2025-12-15,Guntur,Cholera,17
+2025-12-15,Guntur,Typhoid,16
+2025-12-15,Kadapa,Dengue,18
+2025-12-15,Kadapa,Malaria,18
+2025-12-15,Kadapa,Influenza,12
+2025-12-15,Kadapa,Cholera,5
+2025-12-15,Kadapa,Typhoid,14
+2025-12-15,Krishna,Dengue,2
+2025-12-15,Krishna,Malaria,17
+2025-12-15,Krishna,Influenza,10
+2025-12-15,Krishna,Cholera,6
+2025-12-15,Krishna,Typhoid,5
+2025-12-15,Kurnool,Dengue,7
+2025-12-15,Kurnool,Malaria,6
+2025-12-15,Kurnool,Influenza,18
+2025-12-15,Kurnool,Cholera,18
+2025-12-15,Kurnool,Typhoid,16
+2025-12-15,Nellore,Dengue,2
+2025-12-15,Nellore,Malaria,12
+2025-12-15,Nellore,Influenza,19
+2025-12-15,Nellore,Cholera,18
+2025-12-15,Nellore,Typhoid,6
+2025-12-15,Prakasam,Dengue,9
+2025-12-15,Prakasam,Malaria,2
+2025-12-15,Prakasam,Influenza,19
+2025-12-15,Prakasam,Cholera,2
+2025-12-15,Prakasam,Typhoid,8
+2025-12-15,Srikakulam,Dengue,7
+2025-12-15,Srikakulam,Malaria,4
+2025-12-15,Srikakulam,Influenza,15
+2025-12-15,Srikakulam,Cholera,12
+2025-12-15,Srikakulam,Typhoid,13
+2025-12-15,Visakhapatnam,Dengue,17
+2025-12-15,Visakhapatnam,Malaria,9
+2025-12-15,Visakhapatnam,Influenza,3
+2025-12-15,Visakhapatnam,Cholera,16
+2025-12-15,Visakhapatnam,Typhoid,5
+2025-12-15,Vizianagaram,Dengue,15
+2025-12-15,Vizianagaram,Malaria,3
+2025-12-15,Vizianagaram,Influenza,16
+2025-12-15,Vizianagaram,Cholera,17
+2025-12-15,Vizianagaram,Typhoid,19
+2025-12-15,West Godavari,Dengue,20
+2025-12-15,West Godavari,Malaria,17
+2025-12-15,West Godavari,Influenza,4
+2025-12-15,West Godavari,Cholera,18
+2025-12-15,West Godavari,Typhoid,2
+2025-12-16,Anantapur,Dengue,10
+2025-12-16,Anantapur,Malaria,18
+2025-12-16,Anantapur,Influenza,2
+2025-12-16,Anantapur,Cholera,2
+2025-12-16,Anantapur,Typhoid,7
+2025-12-16,Chittoor,Dengue,15
+2025-12-16,Chittoor,Malaria,18
+2025-12-16,Chittoor,Influenza,8
+2025-12-16,Chittoor,Cholera,19
+2025-12-16,Chittoor,Typhoid,12
+2025-12-16,East Godavari,Dengue,5
+2025-12-16,East Godavari,Malaria,10
+2025-12-16,East Godavari,Influenza,7
+2025-12-16,East Godavari,Cholera,14
+2025-12-16,East Godavari,Typhoid,8
+2025-12-16,Guntur,Dengue,15
+2025-12-16,Guntur,Malaria,1
+2025-12-16,Guntur,Influenza,18
+2025-12-16,Guntur,Cholera,20
+2025-12-16,Guntur,Typhoid,14
+2025-12-16,Kadapa,Dengue,8
+2025-12-16,Kadapa,Malaria,19
+2025-12-16,Kadapa,Influenza,2
+2025-12-16,Kadapa,Cholera,11
+2025-12-16,Kadapa,Typhoid,2
+2025-12-16,Krishna,Dengue,15
+2025-12-16,Krishna,Malaria,17
+2025-12-16,Krishna,Influenza,13
+2025-12-16,Krishna,Cholera,13
+2025-12-16,Krishna,Typhoid,8
+2025-12-16,Kurnool,Dengue,6
+2025-12-16,Kurnool,Malaria,1
+2025-12-16,Kurnool,Influenza,11
+2025-12-16,Kurnool,Cholera,6
+2025-12-16,Kurnool,Typhoid,13
+2025-12-16,Nellore,Dengue,1
+2025-12-16,Nellore,Malaria,0
+2025-12-16,Nellore,Influenza,8
+2025-12-16,Nellore,Cholera,13
+2025-12-16,Nellore,Typhoid,17
+2025-12-16,Prakasam,Dengue,12
+2025-12-16,Prakasam,Malaria,9
+2025-12-16,Prakasam,Influenza,18
+2025-12-16,Prakasam,Cholera,14
+2025-12-16,Prakasam,Typhoid,18
+2025-12-16,Srikakulam,Dengue,5
+2025-12-16,Srikakulam,Malaria,2
+2025-12-16,Srikakulam,Influenza,13
+2025-12-16,Srikakulam,Cholera,17
+2025-12-16,Srikakulam,Typhoid,4
+2025-12-16,Visakhapatnam,Dengue,16
+2025-12-16,Visakhapatnam,Malaria,9
+2025-12-16,Visakhapatnam,Influenza,2
+2025-12-16,Visakhapatnam,Cholera,9
+2025-12-16,Visakhapatnam,Typhoid,11
+2025-12-16,Vizianagaram,Dengue,3
+2025-12-16,Vizianagaram,Malaria,12
+2025-12-16,Vizianagaram,Influenza,13
+2025-12-16,Vizianagaram,Cholera,0
+2025-12-16,Vizianagaram,Typhoid,9
+2025-12-16,West Godavari,Dengue,11
+2025-12-16,West Godavari,Malaria,6
+2025-12-16,West Godavari,Influenza,9
+2025-12-16,West Godavari,Cholera,10
+2025-12-16,West Godavari,Typhoid,11
+2025-12-17,Anantapur,Dengue,3
+2025-12-17,Anantapur,Malaria,9
+2025-12-17,Anantapur,Influenza,15
+2025-12-17,Anantapur,Cholera,7
+2025-12-17,Anantapur,Typhoid,17
+2025-12-17,Chittoor,Dengue,11
+2025-12-17,Chittoor,Malaria,18
+2025-12-17,Chittoor,Influenza,3
+2025-12-17,Chittoor,Cholera,5
+2025-12-17,Chittoor,Typhoid,10
+2025-12-17,East Godavari,Dengue,5
+2025-12-17,East Godavari,Malaria,5
+2025-12-17,East Godavari,Influenza,3
+2025-12-17,East Godavari,Cholera,3
+2025-12-17,East Godavari,Typhoid,12
+2025-12-17,Guntur,Dengue,5
+2025-12-17,Guntur,Malaria,3
+2025-12-17,Guntur,Influenza,3
+2025-12-17,Guntur,Cholera,15
+2025-12-17,Guntur,Typhoid,18
+2025-12-17,Kadapa,Dengue,18
+2025-12-17,Kadapa,Malaria,15
+2025-12-17,Kadapa,Influenza,13
+2025-12-17,Kadapa,Cholera,15
+2025-12-17,Kadapa,Typhoid,9
+2025-12-17,Krishna,Dengue,7
+2025-12-17,Krishna,Malaria,3
+2025-12-17,Krishna,Influenza,16
+2025-12-17,Krishna,Cholera,19
+2025-12-17,Krishna,Typhoid,16
+2025-12-17,Kurnool,Dengue,17
+2025-12-17,Kurnool,Malaria,2
+2025-12-17,Kurnool,Influenza,5
+2025-12-17,Kurnool,Cholera,6
+2025-12-17,Kurnool,Typhoid,14
+2025-12-17,Nellore,Dengue,3
+2025-12-17,Nellore,Malaria,8
+2025-12-17,Nellore,Influenza,0
+2025-12-17,Nellore,Cholera,1
+2025-12-17,Nellore,Typhoid,6
+2025-12-17,Prakasam,Dengue,19
+2025-12-17,Prakasam,Malaria,8
+2025-12-17,Prakasam,Influenza,14
+2025-12-17,Prakasam,Cholera,5
+2025-12-17,Prakasam,Typhoid,14
+2025-12-17,Srikakulam,Dengue,20
+2025-12-17,Srikakulam,Malaria,5
+2025-12-17,Srikakulam,Influenza,11
+2025-12-17,Srikakulam,Cholera,12
+2025-12-17,Srikakulam,Typhoid,4
+2025-12-17,Visakhapatnam,Dengue,18
+2025-12-17,Visakhapatnam,Malaria,12
+2025-12-17,Visakhapatnam,Influenza,15
+2025-12-17,Visakhapatnam,Cholera,13
+2025-12-17,Visakhapatnam,Typhoid,16
+2025-12-17,Vizianagaram,Dengue,5
+2025-12-17,Vizianagaram,Malaria,12
+2025-12-17,Vizianagaram,Influenza,16
+2025-12-17,Vizianagaram,Cholera,8
+2025-12-17,Vizianagaram,Typhoid,17
+2025-12-17,West Godavari,Dengue,8
+2025-12-17,West Godavari,Malaria,8
+2025-12-17,West Godavari,Influenza,4
+2025-12-17,West Godavari,Cholera,10
+2025-12-17,West Godavari,Typhoid,15
+2025-12-18,Anantapur,Dengue,14
+2025-12-18,Anantapur,Malaria,2
+2025-12-18,Anantapur,Influenza,10
+2025-12-18,Anantapur,Cholera,20
+2025-12-18,Anantapur,Typhoid,6
+2025-12-18,Chittoor,Dengue,13
+2025-12-18,Chittoor,Malaria,16
+2025-12-18,Chittoor,Influenza,14
+2025-12-18,Chittoor,Cholera,5
+2025-12-18,Chittoor,Typhoid,1
+2025-12-18,East Godavari,Dengue,5
+2025-12-18,East Godavari,Malaria,11
+2025-12-18,East Godavari,Influenza,9
+2025-12-18,East Godavari,Cholera,19
+2025-12-18,East Godavari,Typhoid,17
+2025-12-18,Guntur,Dengue,9
+2025-12-18,Guntur,Malaria,9
+2025-12-18,Guntur,Influenza,14
+2025-12-18,Guntur,Cholera,15
+2025-12-18,Guntur,Typhoid,7
+2025-12-18,Kadapa,Dengue,7
+2025-12-18,Kadapa,Malaria,13
+2025-12-18,Kadapa,Influenza,17
+2025-12-18,Kadapa,Cholera,9
+2025-12-18,Kadapa,Typhoid,11
+2025-12-18,Krishna,Dengue,17
+2025-12-18,Krishna,Malaria,4
+2025-12-18,Krishna,Influenza,10
+2025-12-18,Krishna,Cholera,10
+2025-12-18,Krishna,Typhoid,16
+2025-12-18,Kurnool,Dengue,9
+2025-12-18,Kurnool,Malaria,0
+2025-12-18,Kurnool,Influenza,8
+2025-12-18,Kurnool,Cholera,4
+2025-12-18,Kurnool,Typhoid,14
+2025-12-18,Nellore,Dengue,9
+2025-12-18,Nellore,Malaria,11
+2025-12-18,Nellore,Influenza,8
+2025-12-18,Nellore,Cholera,8
+2025-12-18,Nellore,Typhoid,7
+2025-12-18,Prakasam,Dengue,7
+2025-12-18,Prakasam,Malaria,12
+2025-12-18,Prakasam,Influenza,1
+2025-12-18,Prakasam,Cholera,3
+2025-12-18,Prakasam,Typhoid,16
+2025-12-18,Srikakulam,Dengue,5
+2025-12-18,Srikakulam,Malaria,18
+2025-12-18,Srikakulam,Influenza,9
+2025-12-18,Srikakulam,Cholera,20
+2025-12-18,Srikakulam,Typhoid,3
+2025-12-18,Visakhapatnam,Dengue,16
+2025-12-18,Visakhapatnam,Malaria,18
+2025-12-18,Visakhapatnam,Influenza,1
+2025-12-18,Visakhapatnam,Cholera,19
+2025-12-18,Visakhapatnam,Typhoid,4
+2025-12-18,Vizianagaram,Dengue,5
+2025-12-18,Vizianagaram,Malaria,6
+2025-12-18,Vizianagaram,Influenza,9
+2025-12-18,Vizianagaram,Cholera,1
+2025-12-18,Vizianagaram,Typhoid,6
+2025-12-18,West Godavari,Dengue,6
+2025-12-18,West Godavari,Malaria,5
+2025-12-18,West Godavari,Influenza,6
+2025-12-18,West Godavari,Cholera,15
+2025-12-18,West Godavari,Typhoid,9
+2025-12-19,Anantapur,Dengue,20
+2025-12-19,Anantapur,Malaria,11
+2025-12-19,Anantapur,Influenza,4
+2025-12-19,Anantapur,Cholera,3
+2025-12-19,Anantapur,Typhoid,9
+2025-12-19,Chittoor,Dengue,12
+2025-12-19,Chittoor,Malaria,11
+2025-12-19,Chittoor,Influenza,8
+2025-12-19,Chittoor,Cholera,20
+2025-12-19,Chittoor,Typhoid,3
+2025-12-19,East Godavari,Dengue,18
+2025-12-19,East Godavari,Malaria,13
+2025-12-19,East Godavari,Influenza,17
+2025-12-19,East Godavari,Cholera,6
+2025-12-19,East Godavari,Typhoid,12
+2025-12-19,Guntur,Dengue,9
+2025-12-19,Guntur,Malaria,6
+2025-12-19,Guntur,Influenza,7
+2025-12-19,Guntur,Cholera,4
+2025-12-19,Guntur,Typhoid,5
+2025-12-19,Kadapa,Dengue,17
+2025-12-19,Kadapa,Malaria,8
+2025-12-19,Kadapa,Influenza,16
+2025-12-19,Kadapa,Cholera,5
+2025-12-19,Kadapa,Typhoid,19
+2025-12-19,Krishna,Dengue,7
+2025-12-19,Krishna,Malaria,12
+2025-12-19,Krishna,Influenza,5
+2025-12-19,Krishna,Cholera,6
+2025-12-19,Krishna,Typhoid,7
+2025-12-19,Kurnool,Dengue,18
+2025-12-19,Kurnool,Malaria,6
+2025-12-19,Kurnool,Influenza,17
+2025-12-19,Kurnool,Cholera,7
+2025-12-19,Kurnool,Typhoid,20
+2025-12-19,Nellore,Dengue,16
+2025-12-19,Nellore,Malaria,13
+2025-12-19,Nellore,Influenza,10
+2025-12-19,Nellore,Cholera,6
+2025-12-19,Nellore,Typhoid,9
+2025-12-19,Prakasam,Dengue,1
+2025-12-19,Prakasam,Malaria,11
+2025-12-19,Prakasam,Influenza,15
+2025-12-19,Prakasam,Cholera,0
+2025-12-19,Prakasam,Typhoid,15
+2025-12-19,Srikakulam,Dengue,14
+2025-12-19,Srikakulam,Malaria,9
+2025-12-19,Srikakulam,Influenza,9
+2025-12-19,Srikakulam,Cholera,14
+2025-12-19,Srikakulam,Typhoid,10
+2025-12-19,Visakhapatnam,Dengue,12
+2025-12-19,Visakhapatnam,Malaria,15
+2025-12-19,Visakhapatnam,Influenza,1
+2025-12-19,Visakhapatnam,Cholera,18
+2025-12-19,Visakhapatnam,Typhoid,4
+2025-12-19,Vizianagaram,Dengue,11
+2025-12-19,Vizianagaram,Malaria,19
+2025-12-19,Vizianagaram,Influenza,1
+2025-12-19,Vizianagaram,Cholera,4
+2025-12-19,Vizianagaram,Typhoid,9
+2025-12-19,West Godavari,Dengue,14
+2025-12-19,West Godavari,Malaria,11
+2025-12-19,West Godavari,Influenza,7
+2025-12-19,West Godavari,Cholera,18
+2025-12-19,West Godavari,Typhoid,8
+2025-12-20,Anantapur,Dengue,15
+2025-12-20,Anantapur,Malaria,0
+2025-12-20,Anantapur,Influenza,11
+2025-12-20,Anantapur,Cholera,14
+2025-12-20,Anantapur,Typhoid,8
+2025-12-20,Chittoor,Dengue,12
+2025-12-20,Chittoor,Malaria,19
+2025-12-20,Chittoor,Influenza,11
+2025-12-20,Chittoor,Cholera,5
+2025-12-20,Chittoor,Typhoid,12
+2025-12-20,East Godavari,Dengue,14
+2025-12-20,East Godavari,Malaria,19
+2025-12-20,East Godavari,Influenza,15
+2025-12-20,East Godavari,Cholera,17
+2025-12-20,East Godavari,Typhoid,18
+2025-12-20,Guntur,Dengue,6
+2025-12-20,Guntur,Malaria,9
+2025-12-20,Guntur,Influenza,7
+2025-12-20,Guntur,Cholera,0
+2025-12-20,Guntur,Typhoid,4
+2025-12-20,Kadapa,Dengue,11
+2025-12-20,Kadapa,Malaria,3
+2025-12-20,Kadapa,Influenza,6
+2025-12-20,Kadapa,Cholera,15
+2025-12-20,Kadapa,Typhoid,16
+2025-12-20,Krishna,Dengue,1
+2025-12-20,Krishna,Malaria,1
+2025-12-20,Krishna,Influenza,16
+2025-12-20,Krishna,Cholera,8
+2025-12-20,Krishna,Typhoid,13
+2025-12-20,Kurnool,Dengue,11
+2025-12-20,Kurnool,Malaria,0
+2025-12-20,Kurnool,Influenza,4
+2025-12-20,Kurnool,Cholera,3
+2025-12-20,Kurnool,Typhoid,3
+2025-12-20,Nellore,Dengue,20
+2025-12-20,Nellore,Malaria,15
+2025-12-20,Nellore,Influenza,8
+2025-12-20,Nellore,Cholera,0
+2025-12-20,Nellore,Typhoid,11
+2025-12-20,Prakasam,Dengue,5
+2025-12-20,Prakasam,Malaria,7
+2025-12-20,Prakasam,Influenza,6
+2025-12-20,Prakasam,Cholera,0
+2025-12-20,Prakasam,Typhoid,14
+2025-12-20,Srikakulam,Dengue,12
+2025-12-20,Srikakulam,Malaria,19
+2025-12-20,Srikakulam,Influenza,8
+2025-12-20,Srikakulam,Cholera,3
+2025-12-20,Srikakulam,Typhoid,7
+2025-12-20,Visakhapatnam,Dengue,13
+2025-12-20,Visakhapatnam,Malaria,4
+2025-12-20,Visakhapatnam,Influenza,7
+2025-12-20,Visakhapatnam,Cholera,3
+2025-12-20,Visakhapatnam,Typhoid,14
+2025-12-20,Vizianagaram,Dengue,16
+2025-12-20,Vizianagaram,Malaria,4
+2025-12-20,Vizianagaram,Influenza,0
+2025-12-20,Vizianagaram,Cholera,10
+2025-12-20,Vizianagaram,Typhoid,9
+2025-12-20,West Godavari,Dengue,2
+2025-12-20,West Godavari,Malaria,19
+2025-12-20,West Godavari,Influenza,7
+2025-12-20,West Godavari,Cholera,3
+2025-12-20,West Godavari,Typhoid,17
+2025-12-21,Anantapur,Dengue,13
+2025-12-21,Anantapur,Malaria,4
+2025-12-21,Anantapur,Influenza,11
+2025-12-21,Anantapur,Cholera,12
+2025-12-21,Anantapur,Typhoid,1
+2025-12-21,Chittoor,Dengue,18
+2025-12-21,Chittoor,Malaria,4
+2025-12-21,Chittoor,Influenza,13
+2025-12-21,Chittoor,Cholera,5
+2025-12-21,Chittoor,Typhoid,11
+2025-12-21,East Godavari,Dengue,1
+2025-12-21,East Godavari,Malaria,18
+2025-12-21,East Godavari,Influenza,11
+2025-12-21,East Godavari,Cholera,7
+2025-12-21,East Godavari,Typhoid,1
+2025-12-21,Guntur,Dengue,7
+2025-12-21,Guntur,Malaria,19
+2025-12-21,Guntur,Influenza,11
+2025-12-21,Guntur,Cholera,10
+2025-12-21,Guntur,Typhoid,14
+2025-12-21,Kadapa,Dengue,15
+2025-12-21,Kadapa,Malaria,16
+2025-12-21,Kadapa,Influenza,8
+2025-12-21,Kadapa,Cholera,13
+2025-12-21,Kadapa,Typhoid,18
+2025-12-21,Krishna,Dengue,14
+2025-12-21,Krishna,Malaria,2
+2025-12-21,Krishna,Influenza,9
+2025-12-21,Krishna,Cholera,1
+2025-12-21,Krishna,Typhoid,0
+2025-12-21,Kurnool,Dengue,13
+2025-12-21,Kurnool,Malaria,8
+2025-12-21,Kurnool,Influenza,17
+2025-12-21,Kurnool,Cholera,12
+2025-12-21,Kurnool,Typhoid,6
+2025-12-21,Nellore,Dengue,14
+2025-12-21,Nellore,Malaria,4
+2025-12-21,Nellore,Influenza,16
+2025-12-21,Nellore,Cholera,2
+2025-12-21,Nellore,Typhoid,11
+2025-12-21,Prakasam,Dengue,0
+2025-12-21,Prakasam,Malaria,16
+2025-12-21,Prakasam,Influenza,9
+2025-12-21,Prakasam,Cholera,18
+2025-12-21,Prakasam,Typhoid,15
+2025-12-21,Srikakulam,Dengue,2
+2025-12-21,Srikakulam,Malaria,5
+2025-12-21,Srikakulam,Influenza,18
+2025-12-21,Srikakulam,Cholera,14
+2025-12-21,Srikakulam,Typhoid,0
+2025-12-21,Visakhapatnam,Dengue,11
+2025-12-21,Visakhapatnam,Malaria,0
+2025-12-21,Visakhapatnam,Influenza,9
+2025-12-21,Visakhapatnam,Cholera,19
+2025-12-21,Visakhapatnam,Typhoid,19
+2025-12-21,Vizianagaram,Dengue,3
+2025-12-21,Vizianagaram,Malaria,1
+2025-12-21,Vizianagaram,Influenza,17
+2025-12-21,Vizianagaram,Cholera,2
+2025-12-21,Vizianagaram,Typhoid,9
+2025-12-21,West Godavari,Dengue,16
+2025-12-21,West Godavari,Malaria,7
+2025-12-21,West Godavari,Influenza,2
+2025-12-21,West Godavari,Cholera,16
+2025-12-21,West Godavari,Typhoid,18
+2025-12-22,Anantapur,Dengue,20
+2025-12-22,Anantapur,Malaria,3
+2025-12-22,Anantapur,Influenza,15
+2025-12-22,Anantapur,Cholera,20
+2025-12-22,Anantapur,Typhoid,16
+2025-12-22,Chittoor,Dengue,2
+2025-12-22,Chittoor,Malaria,5
+2025-12-22,Chittoor,Influenza,10
+2025-12-22,Chittoor,Cholera,4
+2025-12-22,Chittoor,Typhoid,1
+2025-12-22,East Godavari,Dengue,1
+2025-12-22,East Godavari,Malaria,7
+2025-12-22,East Godavari,Influenza,1
+2025-12-22,East Godavari,Cholera,5
+2025-12-22,East Godavari,Typhoid,7
+2025-12-22,Guntur,Dengue,10
+2025-12-22,Guntur,Malaria,8
+2025-12-22,Guntur,Influenza,17
+2025-12-22,Guntur,Cholera,13
+2025-12-22,Guntur,Typhoid,18
+2025-12-22,Kadapa,Dengue,12
+2025-12-22,Kadapa,Malaria,17
+2025-12-22,Kadapa,Influenza,8
+2025-12-22,Kadapa,Cholera,8
+2025-12-22,Kadapa,Typhoid,16
+2025-12-22,Krishna,Dengue,4
+2025-12-22,Krishna,Malaria,15
+2025-12-22,Krishna,Influenza,5
+2025-12-22,Krishna,Cholera,10
+2025-12-22,Krishna,Typhoid,4
+2025-12-22,Kurnool,Dengue,11
+2025-12-22,Kurnool,Malaria,16
+2025-12-22,Kurnool,Influenza,20
+2025-12-22,Kurnool,Cholera,2
+2025-12-22,Kurnool,Typhoid,0
+2025-12-22,Nellore,Dengue,10
+2025-12-22,Nellore,Malaria,10
+2025-12-22,Nellore,Influenza,8
+2025-12-22,Nellore,Cholera,1
+2025-12-22,Nellore,Typhoid,3
+2025-12-22,Prakasam,Dengue,14
+2025-12-22,Prakasam,Malaria,18
+2025-12-22,Prakasam,Influenza,9
+2025-12-22,Prakasam,Cholera,20
+2025-12-22,Prakasam,Typhoid,9
+2025-12-22,Srikakulam,Dengue,5
+2025-12-22,Srikakulam,Malaria,6
+2025-12-22,Srikakulam,Influenza,18
+2025-12-22,Srikakulam,Cholera,4
+2025-12-22,Srikakulam,Typhoid,4
+2025-12-22,Visakhapatnam,Dengue,10
+2025-12-22,Visakhapatnam,Malaria,16
+2025-12-22,Visakhapatnam,Influenza,15
+2025-12-22,Visakhapatnam,Cholera,0
+2025-12-22,Visakhapatnam,Typhoid,19
+2025-12-22,Vizianagaram,Dengue,10
+2025-12-22,Vizianagaram,Malaria,11
+2025-12-22,Vizianagaram,Influenza,17
+2025-12-22,Vizianagaram,Cholera,6
+2025-12-22,Vizianagaram,Typhoid,0
+2025-12-22,West Godavari,Dengue,19
+2025-12-22,West Godavari,Malaria,3
+2025-12-22,West Godavari,Influenza,12
+2025-12-22,West Godavari,Cholera,7
+2025-12-22,West Godavari,Typhoid,9
+2025-12-23,Anantapur,Dengue,2
+2025-12-23,Anantapur,Malaria,3
+2025-12-23,Anantapur,Influenza,4
+2025-12-23,Anantapur,Cholera,3
+2025-12-23,Anantapur,Typhoid,9
+2025-12-23,Chittoor,Dengue,18
+2025-12-23,Chittoor,Malaria,17
+2025-12-23,Chittoor,Influenza,3
+2025-12-23,Chittoor,Cholera,11
+2025-12-23,Chittoor,Typhoid,20
+2025-12-23,East Godavari,Dengue,17
+2025-12-23,East Godavari,Malaria,13
+2025-12-23,East Godavari,Influenza,7
+2025-12-23,East Godavari,Cholera,18
+2025-12-23,East Godavari,Typhoid,1
+2025-12-23,Guntur,Dengue,12
+2025-12-23,Guntur,Malaria,8
+2025-12-23,Guntur,Influenza,4
+2025-12-23,Guntur,Cholera,12
+2025-12-23,Guntur,Typhoid,0
+2025-12-23,Kadapa,Dengue,4
+2025-12-23,Kadapa,Malaria,5
+2025-12-23,Kadapa,Influenza,8
+2025-12-23,Kadapa,Cholera,3
+2025-12-23,Kadapa,Typhoid,20
+2025-12-23,Krishna,Dengue,2
+2025-12-23,Krishna,Malaria,12
+2025-12-23,Krishna,Influenza,17
+2025-12-23,Krishna,Cholera,8
+2025-12-23,Krishna,Typhoid,12
+2025-12-23,Kurnool,Dengue,16
+2025-12-23,Kurnool,Malaria,5
+2025-12-23,Kurnool,Influenza,14
+2025-12-23,Kurnool,Cholera,13
+2025-12-23,Kurnool,Typhoid,18
+2025-12-23,Nellore,Dengue,0
+2025-12-23,Nellore,Malaria,8
+2025-12-23,Nellore,Influenza,9
+2025-12-23,Nellore,Cholera,9
+2025-12-23,Nellore,Typhoid,18
+2025-12-23,Prakasam,Dengue,1
+2025-12-23,Prakasam,Malaria,12
+2025-12-23,Prakasam,Influenza,13
+2025-12-23,Prakasam,Cholera,3
+2025-12-23,Prakasam,Typhoid,6
+2025-12-23,Srikakulam,Dengue,5
+2025-12-23,Srikakulam,Malaria,1
+2025-12-23,Srikakulam,Influenza,13
+2025-12-23,Srikakulam,Cholera,20
+2025-12-23,Srikakulam,Typhoid,20
+2025-12-23,Visakhapatnam,Dengue,15
+2025-12-23,Visakhapatnam,Malaria,12
+2025-12-23,Visakhapatnam,Influenza,18
+2025-12-23,Visakhapatnam,Cholera,9
+2025-12-23,Visakhapatnam,Typhoid,14
+2025-12-23,Vizianagaram,Dengue,11
+2025-12-23,Vizianagaram,Malaria,5
+2025-12-23,Vizianagaram,Influenza,13
+2025-12-23,Vizianagaram,Cholera,12
+2025-12-23,Vizianagaram,Typhoid,14
+2025-12-23,West Godavari,Dengue,1
+2025-12-23,West Godavari,Malaria,2
+2025-12-23,West Godavari,Influenza,2
+2025-12-23,West Godavari,Cholera,20
+2025-12-23,West Godavari,Typhoid,4
+2025-12-24,Anantapur,Dengue,7
+2025-12-24,Anantapur,Malaria,12
+2025-12-24,Anantapur,Influenza,9
+2025-12-24,Anantapur,Cholera,4
+2025-12-24,Anantapur,Typhoid,7
+2025-12-24,Chittoor,Dengue,7
+2025-12-24,Chittoor,Malaria,8
+2025-12-24,Chittoor,Influenza,10
+2025-12-24,Chittoor,Cholera,0
+2025-12-24,Chittoor,Typhoid,10
+2025-12-24,East Godavari,Dengue,20
+2025-12-24,East Godavari,Malaria,14
+2025-12-24,East Godavari,Influenza,18
+2025-12-24,East Godavari,Cholera,12
+2025-12-24,East Godavari,Typhoid,13
+2025-12-24,Guntur,Dengue,7
+2025-12-24,Guntur,Malaria,17
+2025-12-24,Guntur,Influenza,16
+2025-12-24,Guntur,Cholera,5
+2025-12-24,Guntur,Typhoid,10
+2025-12-24,Kadapa,Dengue,10
+2025-12-24,Kadapa,Malaria,6
+2025-12-24,Kadapa,Influenza,9
+2025-12-24,Kadapa,Cholera,18
+2025-12-24,Kadapa,Typhoid,4
+2025-12-24,Krishna,Dengue,0
+2025-12-24,Krishna,Malaria,1
+2025-12-24,Krishna,Influenza,7
+2025-12-24,Krishna,Cholera,11
+2025-12-24,Krishna,Typhoid,4
+2025-12-24,Kurnool,Dengue,14
+2025-12-24,Kurnool,Malaria,11
+2025-12-24,Kurnool,Influenza,5
+2025-12-24,Kurnool,Cholera,8
+2025-12-24,Kurnool,Typhoid,16
+2025-12-24,Nellore,Dengue,17
+2025-12-24,Nellore,Malaria,2
+2025-12-24,Nellore,Influenza,4
+2025-12-24,Nellore,Cholera,11
+2025-12-24,Nellore,Typhoid,3
+2025-12-24,Prakasam,Dengue,15
+2025-12-24,Prakasam,Malaria,10
+2025-12-24,Prakasam,Influenza,13
+2025-12-24,Prakasam,Cholera,16
+2025-12-24,Prakasam,Typhoid,8
+2025-12-24,Srikakulam,Dengue,5
+2025-12-24,Srikakulam,Malaria,20
+2025-12-24,Srikakulam,Influenza,19
+2025-12-24,Srikakulam,Cholera,20
+2025-12-24,Srikakulam,Typhoid,14
+2025-12-24,Visakhapatnam,Dengue,3
+2025-12-24,Visakhapatnam,Malaria,18
+2025-12-24,Visakhapatnam,Influenza,20
+2025-12-24,Visakhapatnam,Cholera,3
+2025-12-24,Visakhapatnam,Typhoid,5
+2025-12-24,Vizianagaram,Dengue,11
+2025-12-24,Vizianagaram,Malaria,17
+2025-12-24,Vizianagaram,Influenza,6
+2025-12-24,Vizianagaram,Cholera,4
+2025-12-24,Vizianagaram,Typhoid,20
+2025-12-24,West Godavari,Dengue,15
+2025-12-24,West Godavari,Malaria,19
+2025-12-24,West Godavari,Influenza,6
+2025-12-24,West Godavari,Cholera,17
+2025-12-24,West Godavari,Typhoid,10
+2025-12-25,Anantapur,Dengue,12
+2025-12-25,Anantapur,Malaria,11
+2025-12-25,Anantapur,Influenza,7
+2025-12-25,Anantapur,Cholera,16
+2025-12-25,Anantapur,Typhoid,3
+2025-12-25,Chittoor,Dengue,14
+2025-12-25,Chittoor,Malaria,16
+2025-12-25,Chittoor,Influenza,17
+2025-12-25,Chittoor,Cholera,1
+2025-12-25,Chittoor,Typhoid,7
+2025-12-25,East Godavari,Dengue,6
+2025-12-25,East Godavari,Malaria,6
+2025-12-25,East Godavari,Influenza,14
+2025-12-25,East Godavari,Cholera,2
+2025-12-25,East Godavari,Typhoid,11
+2025-12-25,Guntur,Dengue,6
+2025-12-25,Guntur,Malaria,1
+2025-12-25,Guntur,Influenza,1
+2025-12-25,Guntur,Cholera,20
+2025-12-25,Guntur,Typhoid,2
+2025-12-25,Kadapa,Dengue,14
+2025-12-25,Kadapa,Malaria,16
+2025-12-25,Kadapa,Influenza,20
+2025-12-25,Kadapa,Cholera,20
+2025-12-25,Kadapa,Typhoid,2
+2025-12-25,Krishna,Dengue,2
+2025-12-25,Krishna,Malaria,3
+2025-12-25,Krishna,Influenza,8
+2025-12-25,Krishna,Cholera,9
+2025-12-25,Krishna,Typhoid,5
+2025-12-25,Kurnool,Dengue,17
+2025-12-25,Kurnool,Malaria,5
+2025-12-25,Kurnool,Influenza,8
+2025-12-25,Kurnool,Cholera,4
+2025-12-25,Kurnool,Typhoid,12
+2025-12-25,Nellore,Dengue,4
+2025-12-25,Nellore,Malaria,4
+2025-12-25,Nellore,Influenza,13
+2025-12-25,Nellore,Cholera,0
+2025-12-25,Nellore,Typhoid,6
+2025-12-25,Prakasam,Dengue,7
+2025-12-25,Prakasam,Malaria,15
+2025-12-25,Prakasam,Influenza,7
+2025-12-25,Prakasam,Cholera,6
+2025-12-25,Prakasam,Typhoid,4
+2025-12-25,Srikakulam,Dengue,11
+2025-12-25,Srikakulam,Malaria,2
+2025-12-25,Srikakulam,Influenza,3
+2025-12-25,Srikakulam,Cholera,4
+2025-12-25,Srikakulam,Typhoid,9
+2025-12-25,Visakhapatnam,Dengue,11
+2025-12-25,Visakhapatnam,Malaria,9
+2025-12-25,Visakhapatnam,Influenza,11
+2025-12-25,Visakhapatnam,Cholera,13
+2025-12-25,Visakhapatnam,Typhoid,13
+2025-12-25,Vizianagaram,Dengue,6
+2025-12-25,Vizianagaram,Malaria,4
+2025-12-25,Vizianagaram,Influenza,6
+2025-12-25,Vizianagaram,Cholera,14
+2025-12-25,Vizianagaram,Typhoid,5
+2025-12-25,West Godavari,Dengue,16
+2025-12-25,West Godavari,Malaria,0
+2025-12-25,West Godavari,Influenza,15
+2025-12-25,West Godavari,Cholera,13
+2025-12-25,West Godavari,Typhoid,10
+2025-12-26,Anantapur,Dengue,8
+2025-12-26,Anantapur,Malaria,14
+2025-12-26,Anantapur,Influenza,19
+2025-12-26,Anantapur,Cholera,14
+2025-12-26,Anantapur,Typhoid,12
+2025-12-26,Chittoor,Dengue,5
+2025-12-26,Chittoor,Malaria,2
+2025-12-26,Chittoor,Influenza,1
+2025-12-26,Chittoor,Cholera,6
+2025-12-26,Chittoor,Typhoid,19
+2025-12-26,East Godavari,Dengue,18
+2025-12-26,East Godavari,Malaria,18
+2025-12-26,East Godavari,Influenza,8
+2025-12-26,East Godavari,Cholera,12
+2025-12-26,East Godavari,Typhoid,10
+2025-12-26,Guntur,Dengue,11
+2025-12-26,Guntur,Malaria,13
+2025-12-26,Guntur,Influenza,18
+2025-12-26,Guntur,Cholera,8
+2025-12-26,Guntur,Typhoid,8
+2025-12-26,Kadapa,Dengue,15
+2025-12-26,Kadapa,Malaria,20
+2025-12-26,Kadapa,Influenza,16
+2025-12-26,Kadapa,Cholera,13
+2025-12-26,Kadapa,Typhoid,19
+2025-12-26,Krishna,Dengue,2
+2025-12-26,Krishna,Malaria,19
+2025-12-26,Krishna,Influenza,5
+2025-12-26,Krishna,Cholera,11
+2025-12-26,Krishna,Typhoid,6
+2025-12-26,Kurnool,Dengue,9
+2025-12-26,Kurnool,Malaria,2
+2025-12-26,Kurnool,Influenza,20
+2025-12-26,Kurnool,Cholera,0
+2025-12-26,Kurnool,Typhoid,7
+2025-12-26,Nellore,Dengue,6
+2025-12-26,Nellore,Malaria,0
+2025-12-26,Nellore,Influenza,11
+2025-12-26,Nellore,Cholera,15
+2025-12-26,Nellore,Typhoid,18
+2025-12-26,Prakasam,Dengue,1
+2025-12-26,Prakasam,Malaria,0
+2025-12-26,Prakasam,Influenza,18
+2025-12-26,Prakasam,Cholera,11
+2025-12-26,Prakasam,Typhoid,19
+2025-12-26,Srikakulam,Dengue,20
+2025-12-26,Srikakulam,Malaria,14
+2025-12-26,Srikakulam,Influenza,0
+2025-12-26,Srikakulam,Cholera,1
+2025-12-26,Srikakulam,Typhoid,19
+2025-12-26,Visakhapatnam,Dengue,0
+2025-12-26,Visakhapatnam,Malaria,11
+2025-12-26,Visakhapatnam,Influenza,1
+2025-12-26,Visakhapatnam,Cholera,12
+2025-12-26,Visakhapatnam,Typhoid,20
+2025-12-26,Vizianagaram,Dengue,5
+2025-12-26,Vizianagaram,Malaria,11
+2025-12-26,Vizianagaram,Influenza,10
+2025-12-26,Vizianagaram,Cholera,16
+2025-12-26,Vizianagaram,Typhoid,10
+2025-12-26,West Godavari,Dengue,17
+2025-12-26,West Godavari,Malaria,5
+2025-12-26,West Godavari,Influenza,10
+2025-12-26,West Godavari,Cholera,16
+2025-12-26,West Godavari,Typhoid,15
+2025-12-27,Anantapur,Dengue,4
+2025-12-27,Anantapur,Malaria,2
+2025-12-27,Anantapur,Influenza,8
+2025-12-27,Anantapur,Cholera,19
+2025-12-27,Anantapur,Typhoid,20
+2025-12-27,Chittoor,Dengue,5
+2025-12-27,Chittoor,Malaria,17
+2025-12-27,Chittoor,Influenza,16
+2025-12-27,Chittoor,Cholera,4
+2025-12-27,Chittoor,Typhoid,18
+2025-12-27,East Godavari,Dengue,9
+2025-12-27,East Godavari,Malaria,0
+2025-12-27,East Godavari,Influenza,20
+2025-12-27,East Godavari,Cholera,10
+2025-12-27,East Godavari,Typhoid,2
+2025-12-27,Guntur,Dengue,9
+2025-12-27,Guntur,Malaria,14
+2025-12-27,Guntur,Influenza,11
+2025-12-27,Guntur,Cholera,4
+2025-12-27,Guntur,Typhoid,5
+2025-12-27,Kadapa,Dengue,11
+2025-12-27,Kadapa,Malaria,20
+2025-12-27,Kadapa,Influenza,3
+2025-12-27,Kadapa,Cholera,5
+2025-12-27,Kadapa,Typhoid,1
+2025-12-27,Krishna,Dengue,7
+2025-12-27,Krishna,Malaria,11
+2025-12-27,Krishna,Influenza,5
+2025-12-27,Krishna,Cholera,6
+2025-12-27,Krishna,Typhoid,13
+2025-12-27,Kurnool,Dengue,0
+2025-12-27,Kurnool,Malaria,19
+2025-12-27,Kurnool,Influenza,17
+2025-12-27,Kurnool,Cholera,19
+2025-12-27,Kurnool,Typhoid,16
+2025-12-27,Nellore,Dengue,14
+2025-12-27,Nellore,Malaria,10
+2025-12-27,Nellore,Influenza,7
+2025-12-27,Nellore,Cholera,15
+2025-12-27,Nellore,Typhoid,13
+2025-12-27,Prakasam,Dengue,7
+2025-12-27,Prakasam,Malaria,16
+2025-12-27,Prakasam,Influenza,13
+2025-12-27,Prakasam,Cholera,0
+2025-12-27,Prakasam,Typhoid,10
+2025-12-27,Srikakulam,Dengue,3
+2025-12-27,Srikakulam,Malaria,3
+2025-12-27,Srikakulam,Influenza,1
+2025-12-27,Srikakulam,Cholera,13
+2025-12-27,Srikakulam,Typhoid,5
+2025-12-27,Visakhapatnam,Dengue,13
+2025-12-27,Visakhapatnam,Malaria,17
+2025-12-27,Visakhapatnam,Influenza,3
+2025-12-27,Visakhapatnam,Cholera,9
+2025-12-27,Visakhapatnam,Typhoid,11
+2025-12-27,Vizianagaram,Dengue,0
+2025-12-27,Vizianagaram,Malaria,16
+2025-12-27,Vizianagaram,Influenza,11
+2025-12-27,Vizianagaram,Cholera,10
+2025-12-27,Vizianagaram,Typhoid,12
+2025-12-27,West Godavari,Dengue,8
+2025-12-27,West Godavari,Malaria,7
+2025-12-27,West Godavari,Influenza,3
+2025-12-27,West Godavari,Cholera,4
+2025-12-27,West Godavari,Typhoid,13
+2025-12-28,Anantapur,Dengue,1
+2025-12-28,Anantapur,Malaria,0
+2025-12-28,Anantapur,Influenza,9
+2025-12-28,Anantapur,Cholera,12
+2025-12-28,Anantapur,Typhoid,4
+2025-12-28,Chittoor,Dengue,15
+2025-12-28,Chittoor,Malaria,8
+2025-12-28,Chittoor,Influenza,11
+2025-12-28,Chittoor,Cholera,0
+2025-12-28,Chittoor,Typhoid,17
+2025-12-28,East Godavari,Dengue,0
+2025-12-28,East Godavari,Malaria,18
+2025-12-28,East Godavari,Influenza,9
+2025-12-28,East Godavari,Cholera,13
+2025-12-28,East Godavari,Typhoid,5
+2025-12-28,Guntur,Dengue,16
+2025-12-28,Guntur,Malaria,18
+2025-12-28,Guntur,Influenza,13
+2025-12-28,Guntur,Cholera,3
+2025-12-28,Guntur,Typhoid,19
+2025-12-28,Kadapa,Dengue,18
+2025-12-28,Kadapa,Malaria,13
+2025-12-28,Kadapa,Influenza,2
+2025-12-28,Kadapa,Cholera,18
+2025-12-28,Kadapa,Typhoid,19
+2025-12-28,Krishna,Dengue,5
+2025-12-28,Krishna,Malaria,17
+2025-12-28,Krishna,Influenza,11
+2025-12-28,Krishna,Cholera,8
+2025-12-28,Krishna,Typhoid,10
+2025-12-28,Kurnool,Dengue,10
+2025-12-28,Kurnool,Malaria,10
+2025-12-28,Kurnool,Influenza,11
+2025-12-28,Kurnool,Cholera,13
+2025-12-28,Kurnool,Typhoid,4
+2025-12-28,Nellore,Dengue,0
+2025-12-28,Nellore,Malaria,9
+2025-12-28,Nellore,Influenza,14
+2025-12-28,Nellore,Cholera,16
+2025-12-28,Nellore,Typhoid,8
+2025-12-28,Prakasam,Dengue,16
+2025-12-28,Prakasam,Malaria,11
+2025-12-28,Prakasam,Influenza,6
+2025-12-28,Prakasam,Cholera,12
+2025-12-28,Prakasam,Typhoid,2
+2025-12-28,Srikakulam,Dengue,11
+2025-12-28,Srikakulam,Malaria,2
+2025-12-28,Srikakulam,Influenza,12
+2025-12-28,Srikakulam,Cholera,5
+2025-12-28,Srikakulam,Typhoid,1
+2025-12-28,Visakhapatnam,Dengue,10
+2025-12-28,Visakhapatnam,Malaria,19
+2025-12-28,Visakhapatnam,Influenza,8
+2025-12-28,Visakhapatnam,Cholera,18
+2025-12-28,Visakhapatnam,Typhoid,6
+2025-12-28,Vizianagaram,Dengue,1
+2025-12-28,Vizianagaram,Malaria,18
+2025-12-28,Vizianagaram,Influenza,15
+2025-12-28,Vizianagaram,Cholera,1
+2025-12-28,Vizianagaram,Typhoid,14
+2025-12-28,West Godavari,Dengue,4
+2025-12-28,West Godavari,Malaria,8
+2025-12-28,West Godavari,Influenza,16
+2025-12-28,West Godavari,Cholera,16
+2025-12-28,West Godavari,Typhoid,2
+2025-12-29,Anantapur,Dengue,6
+2025-12-29,Anantapur,Malaria,14
+2025-12-29,Anantapur,Influenza,20
+2025-12-29,Anantapur,Cholera,18
+2025-12-29,Anantapur,Typhoid,12
+2025-12-29,Chittoor,Dengue,11
+2025-12-29,Chittoor,Malaria,7
+2025-12-29,Chittoor,Influenza,14
+2025-12-29,Chittoor,Cholera,4
+2025-12-29,Chittoor,Typhoid,6
+2025-12-29,East Godavari,Dengue,17
+2025-12-29,East Godavari,Malaria,10
+2025-12-29,East Godavari,Influenza,16
+2025-12-29,East Godavari,Cholera,13
+2025-12-29,East Godavari,Typhoid,13
+2025-12-29,Guntur,Dengue,20
+2025-12-29,Guntur,Malaria,6
+2025-12-29,Guntur,Influenza,17
+2025-12-29,Guntur,Cholera,16
+2025-12-29,Guntur,Typhoid,10
+2025-12-29,Kadapa,Dengue,6
+2025-12-29,Kadapa,Malaria,7
+2025-12-29,Kadapa,Influenza,15
+2025-12-29,Kadapa,Cholera,7
+2025-12-29,Kadapa,Typhoid,7
+2025-12-29,Krishna,Dengue,13
+2025-12-29,Krishna,Malaria,9
+2025-12-29,Krishna,Influenza,18
+2025-12-29,Krishna,Cholera,10
+2025-12-29,Krishna,Typhoid,16
+2025-12-29,Kurnool,Dengue,7
+2025-12-29,Kurnool,Malaria,17
+2025-12-29,Kurnool,Influenza,1
+2025-12-29,Kurnool,Cholera,18
+2025-12-29,Kurnool,Typhoid,12
+2025-12-29,Nellore,Dengue,6
+2025-12-29,Nellore,Malaria,11
+2025-12-29,Nellore,Influenza,5
+2025-12-29,Nellore,Cholera,10
+2025-12-29,Nellore,Typhoid,6
+2025-12-29,Prakasam,Dengue,11
+2025-12-29,Prakasam,Malaria,3
+2025-12-29,Prakasam,Influenza,8
+2025-12-29,Prakasam,Cholera,14
+2025-12-29,Prakasam,Typhoid,16
+2025-12-29,Srikakulam,Dengue,8
+2025-12-29,Srikakulam,Malaria,17
+2025-12-29,Srikakulam,Influenza,11
+2025-12-29,Srikakulam,Cholera,9
+2025-12-29,Srikakulam,Typhoid,9
+2025-12-29,Visakhapatnam,Dengue,17
+2025-12-29,Visakhapatnam,Malaria,8
+2025-12-29,Visakhapatnam,Influenza,15
+2025-12-29,Visakhapatnam,Cholera,6
+2025-12-29,Visakhapatnam,Typhoid,12
+2025-12-29,Vizianagaram,Dengue,12
+2025-12-29,Vizianagaram,Malaria,14
+2025-12-29,Vizianagaram,Influenza,20
+2025-12-29,Vizianagaram,Cholera,20
+2025-12-29,Vizianagaram,Typhoid,15
+2025-12-29,West Godavari,Dengue,12
+2025-12-29,West Godavari,Malaria,14
+2025-12-29,West Godavari,Influenza,12
+2025-12-29,West Godavari,Cholera,15
+2025-12-29,West Godavari,Typhoid,15
+2025-12-30,Anantapur,Dengue,11
+2025-12-30,Anantapur,Malaria,0
+2025-12-30,Anantapur,Influenza,0
+2025-12-30,Anantapur,Cholera,6
+2025-12-30,Anantapur,Typhoid,5
+2025-12-30,Chittoor,Dengue,1
+2025-12-30,Chittoor,Malaria,17
+2025-12-30,Chittoor,Influenza,9
+2025-12-30,Chittoor,Cholera,0
+2025-12-30,Chittoor,Typhoid,13
+2025-12-30,East Godavari,Dengue,19
+2025-12-30,East Godavari,Malaria,13
+2025-12-30,East Godavari,Influenza,14
+2025-12-30,East Godavari,Cholera,16
+2025-12-30,East Godavari,Typhoid,16
+2025-12-30,Guntur,Dengue,0
+2025-12-30,Guntur,Malaria,12
+2025-12-30,Guntur,Influenza,9
+2025-12-30,Guntur,Cholera,14
+2025-12-30,Guntur,Typhoid,6
+2025-12-30,Kadapa,Dengue,13
+2025-12-30,Kadapa,Malaria,4
+2025-12-30,Kadapa,Influenza,12
+2025-12-30,Kadapa,Cholera,1
+2025-12-30,Kadapa,Typhoid,0
+2025-12-30,Krishna,Dengue,0
+2025-12-30,Krishna,Malaria,13
+2025-12-30,Krishna,Influenza,4
+2025-12-30,Krishna,Cholera,17
+2025-12-30,Krishna,Typhoid,14
+2025-12-30,Kurnool,Dengue,13
+2025-12-30,Kurnool,Malaria,20
+2025-12-30,Kurnool,Influenza,11
+2025-12-30,Kurnool,Cholera,14
+2025-12-30,Kurnool,Typhoid,20
+2025-12-30,Nellore,Dengue,8
+2025-12-30,Nellore,Malaria,7
+2025-12-30,Nellore,Influenza,11
+2025-12-30,Nellore,Cholera,19
+2025-12-30,Nellore,Typhoid,9
+2025-12-30,Prakasam,Dengue,11
+2025-12-30,Prakasam,Malaria,6
+2025-12-30,Prakasam,Influenza,6
+2025-12-30,Prakasam,Cholera,18
+2025-12-30,Prakasam,Typhoid,16
+2025-12-30,Srikakulam,Dengue,7
+2025-12-30,Srikakulam,Malaria,12
+2025-12-30,Srikakulam,Influenza,11
+2025-12-30,Srikakulam,Cholera,14
+2025-12-30,Srikakulam,Typhoid,12
+2025-12-30,Visakhapatnam,Dengue,11
+2025-12-30,Visakhapatnam,Malaria,1
+2025-12-30,Visakhapatnam,Influenza,16
+2025-12-30,Visakhapatnam,Cholera,11
+2025-12-30,Visakhapatnam,Typhoid,5
+2025-12-30,Vizianagaram,Dengue,18
+2025-12-30,Vizianagaram,Malaria,9
+2025-12-30,Vizianagaram,Influenza,7
+2025-12-30,Vizianagaram,Cholera,1
+2025-12-30,Vizianagaram,Typhoid,3
+2025-12-30,West Godavari,Dengue,6
+2025-12-30,West Godavari,Malaria,9
+2025-12-30,West Godavari,Influenza,19
+2025-12-30,West Godavari,Cholera,20
+2025-12-30,West Godavari,Typhoid,2
+2025-12-20,Krishna,Typhoid,4
+2025-12-27,Visakhapatnam,Dengue,0
+2025-12-26,Vizianagaram,Typhoid,16
+2025-12-07,Chittoor,Influenza,6
+2025-12-01,Guntur,Dengue,20
+2025-12-05,Prakasam,Dengue,14
+2025-12-22,Srikakulam,Typhoid,1
+2025-12-03,Guntur,Cholera,2
+2025-12-23,Vizianagaram,Dengue,16
+2025-12-24,West Godavari,Influenza,12
+2025-12-25,Nellore,Malaria,7
+2025-12-27,Nellore,Dengue,5
+2025-12-18,Krishna,Typhoid,7
+2025-12-30,Kurnool,Cholera,8
+2025-12-07,Nellore,Dengue,4
+2025-12-04,Srikakulam,Dengue,17
+2025-12-25,Nellore,Cholera,3
+2025-12-03,Prakasam,Typhoid,14
+2025-12-19,Kurnool,Typhoid,0
+2025-12-26,East Godavari,Typhoid,1
+2025-12-20,West Godavari,Influenza,13
+2025-12-26,Srikakulam,Malaria,15
+2025-12-29,Krishna,Influenza,2
+2025-12-12,Srikakulam,Typhoid,8
+2025-12-08,Srikakulam,Cholera,16
+2025-12-02,Prakasam,Typhoid,2
+2025-12-17,Chittoor,Dengue,16
+2025-12-18,Anantapur,Malaria,20
+2025-12-30,Srikakulam,Dengue,6
+2025-12-21,Krishna,Cholera,12
+2025-12-22,Guntur,Typhoid,13
+2025-12-04,Kurnool,Influenza,5
+2025-12-06,Prakasam,Typhoid,4
+2025-12-21,West Godavari,Dengue,17
+2025-12-24,Anantapur,Typhoid,7
+2025-12-15,Srikakulam,Dengue,10
+2025-12-04,West Godavari,Dengue,19
+2025-12-21,Srikakulam,Influenza,5
+2025-12-21,West Godavari,Malaria,9
+2025-12-29,Guntur,Influenza,16
+2025-12-15,Vizianagaram,Typhoid,3
+2025-12-29,Kurnool,Typhoid,12
+2025-12-01,Nellore,Dengue,0
+2025-12-19,Krishna,Cholera,4
+2025-12-02,Anantapur,Cholera,9
+2025-12-30,Guntur,Cholera,19
+2025-12-02,Kadapa,Malaria,15
+2025-12-23,Nellore,Influenza,9
+2025-12-23,Krishna,Dengue,5
+2025-12-02,Vizianagaram,Dengue,13
+2025-12-27,West Godavari,Malaria,2
+2025-12-09,East Godavari,Typhoid,13
+2025-12-08,Chittoor,Cholera,16
+2025-12-20,Chittoor,Malaria,20
+2025-12-25,Kurnool,Dengue,14
+2025-12-03,Visakhapatnam,Cholera,17
+2025-12-07,Visakhapatnam,Influenza,12
+2025-12-17,Krishna,Malaria,11
+2025-12-17,Srikakulam,Influenza,20
+2025-12-26,Vizianagaram,Dengue,18
+2025-12-27,Krishna,Cholera,15
+2025-12-13,Anantapur,Influenza,11
+2025-12-08,Nellore,Influenza,20
+2025-12-25,Krishna,Influenza,14
+2025-12-10,Krishna,Malaria,11
+2025-12-29,Visakhapatnam,Influenza,19
+2025-12-18,Krishna,Malaria,2
+2025-12-05,Guntur,Dengue,9
+2025-12-25,Prakasam,Influenza,14
+2025-12-11,Kurnool,Influenza,3
+2025-12-22,West Godavari,Malaria,15
+2025-12-25,West Godavari,Typhoid,8
+2025-12-23,Kurnool,Cholera,4
+2025-12-02,Kadapa,Influenza,6
+2025-12-15,Anantapur,Influenza,4
+2025-12-13,Prakasam,Influenza,11
+2025-12-05,Kadapa,Cholera,15
+2025-12-25,Guntur,Typhoid,5
+2025-12-06,Visakhapatnam,Influenza,12
+2025-12-09,Guntur,Malaria,18
+2025-12-22,Vizianagaram,Malaria,8
+2025-12-16,Nellore,Influenza,20
+2025-12-17,East Godavari,Influenza,3
+2025-12-17,East Godavari,Malaria,6
+2025-12-12,East Godavari,Malaria,6
+2025-12-02,West Godavari,Malaria,8
+2025-12-24,Vizianagaram,Malaria,7
+2025-12-02,Prakasam,Malaria,4
+2025-12-27,West Godavari,Typhoid,8
+2025-12-07,Visakhapatnam,Cholera,12
+2025-12-11,Chittoor,Typhoid,6
+2025-12-20,Srikakulam,Dengue,8
+2025-12-13,Kadapa,Influenza,17
+2025-12-04,East Godavari,Dengue,16
+2025-12-13,Kurnool,Malaria,19
+2025-12-26,Vizianagaram,Typhoid,2
+2025-12-04,Krishna,Cholera,0
+2025-12-10,Prakasam,Influenza,9
+2025-12-18,East Godavari,Malaria,18
+2025-12-17,Vizianagaram,Influenza,12
+2025-12-04,Guntur,Dengue,4
+2025-12-08,East Godavari,Dengue,16
+2025-12-24,Guntur,Malaria,9
+2025-12-15,Srikakulam,Typhoid,4
+2025-12-17,Srikakulam,Influenza,20
+2025-12-23,Visakhapatnam,Influenza,11
+2025-12-10,Krishna,Malaria,13
+2025-12-25,Vizianagaram,Influenza,9
+2025-12-18,Visakhapatnam,Malaria,9
+2025-12-16,Anantapur,Dengue,2
+2025-12-12,East Godavari,Malaria,10
+2025-12-02,Srikakulam,Cholera,5
+2025-12-12,Guntur,Malaria,4
+2025-12-16,Krishna,Influenza,18
+2025-12-17,Chittoor,Influenza,5
+2025-12-06,Nellore,Cholera,1
+2025-12-17,West Godavari,Influenza,15
+2025-12-07,Krishna,Malaria,12
+2025-12-28,Chittoor,Malaria,0
+2025-12-11,West Godavari,Cholera,15
+2025-12-13,Nellore,Malaria,6
+2025-12-05,East Godavari,Cholera,2
+2025-12-24,East Godavari,Malaria,17
+2025-12-18,Anantapur,Cholera,20
+2025-12-22,East Godavari,Cholera,16
+2025-12-12,Kurnool,Influenza,11
+2025-12-15,Guntur,Cholera,15
+2025-12-14,East Godavari,Dengue,15
+2025-12-04,Srikakulam,Cholera,20
+2025-12-26,Nellore,Influenza,10
+2025-12-19,Guntur,Cholera,20
+2025-12-16,Kadapa,Influenza,5
+2025-12-24,Guntur,Cholera,5
+2025-12-06,Vizianagaram,Cholera,11
+2025-12-20,Guntur,Influenza,9
+2025-12-01,Prakasam,Typhoid,1
+2025-12-02,East Godavari,Malaria,6
+2025-12-21,Srikakulam,Cholera,12
+2025-12-16,Krishna,Cholera,16
+2025-12-16,Srikakulam,Typhoid,0
+2025-12-12,West Godavari,Malaria,18
+2025-12-04,West Godavari,Influenza,8
+2025-12-18,Kadapa,Influenza,4
+2025-12-15,Kurnool,Typhoid,4
+2025-12-27,Guntur,Dengue,3
+2025-12-18,Anantapur,Dengue,18
+2025-12-10,Nellore,Typhoid,0
+2025-12-20,Anantapur,Dengue,5
+2025-12-13,Kadapa,Typhoid,8
+2025-12-12,Visakhapatnam,Malaria,2
+2025-12-25,Kadapa,Influenza,17
+2025-12-07,East Godavari,Typhoid,3
+2025-12-10,Anantapur,Dengue,17
+2025-12-23,West Godavari,Dengue,20
+2025-12-14,Anantapur,Influenza,18
+2025-12-07,Krishna,Malaria,7
+2025-12-10,Krishna,Typhoid,16
+2025-12-05,Vizianagaram,Cholera,17
+2025-12-12,Anantapur,Malaria,20
+2025-12-08,Nellore,Malaria,10
+2025-12-18,Nellore,Influenza,17
+2025-12-08,Vizianagaram,Cholera,18
+2025-12-01,Visakhapatnam,Cholera,10
+2025-12-02,Prakasam,Influenza,13
+2025-12-28,Kurnool,Dengue,6
+2025-12-26,Kadapa,Influenza,20
+2025-12-14,West Godavari,Typhoid,13
+2025-12-22,Kurnool,Dengue,16
+2025-12-16,Visakhapatnam,Typhoid,11
+2025-12-05,Prakasam,Influenza,4
+2025-12-03,Nellore,Typhoid,5
+2025-12-05,Visakhapatnam,Cholera,19
+2025-12-19,West Godavari,Cholera,0
+2025-12-06,Anantapur,Influenza,18
+2025-12-12,Nellore,Influenza,4
+2025-12-25,Guntur,Cholera,8
+2025-12-14,Srikakulam,Typhoid,2
+2025-12-30,Vizianagaram,Cholera,19
+2025-12-10,Nellore,Influenza,7
+2025-12-21,West Godavari,Cholera,15
+2025-12-24,East Godavari,Cholera,20
+2025-12-13,East Godavari,Malaria,4
+2025-12-11,Nellore,Influenza,19
+2025-12-08,Krishna,Malaria,3
+2025-12-15,Chittoor,Malaria,10
+2025-12-19,Vizianagaram,Influenza,8
+2025-12-26,Krishna,Typhoid,20
+2025-12-30,Kadapa,Dengue,16
+2025-12-24,Anantapur,Cholera,2
+2025-12-19,West Godavari,Typhoid,9
+2025-12-17,Anantapur,Typhoid,6
+2025-12-19,Kurnool,Malaria,2
+2025-12-05,Srikakulam,Influenza,10
+2025-12-03,West Godavari,Influenza,3
+2025-12-11,Visakhapatnam,Cholera,16
+2025-12-11,Prakasam,Influenza,0
+2025-12-25,Kurnool,Influenza,17
+2025-12-17,Prakasam,Malaria,12
+2025-12-23,Kurnool,Dengue,7
+2025-12-22,West Godavari,Dengue,9
+2025-12-21,Prakasam,Malaria,12
+2025-12-04,Krishna,Influenza,10
+2025-12-28,Kadapa,Typhoid,8
+2025-12-18,Kurnool,Influenza,1
+2025-12-12,Chittoor,Malaria,17
+2025-12-04,Vizianagaram,Typhoid,7
+2025-12-09,Guntur,Influenza,3
+2025-12-14,Srikakulam,Malaria,10
+2025-12-17,Kurnool,Influenza,7
+2025-12-04,Srikakulam,Typhoid,12
+2025-12-10,Srikakulam,Dengue,5
+2025-12-27,Nellore,Dengue,0
+2025-12-16,Krishna,Cholera,8
+2025-12-15,East Godavari,Cholera,1
+2025-12-09,Krishna,Typhoid,15
+2025-12-08,Vizianagaram,Typhoid,19
+2025-12-14,Visakhapatnam,Malaria,7
+2025-12-26,Kurnool,Influenza,8
+2025-12-14,Kadapa,Malaria,19
+2025-12-16,Srikakulam,Malaria,1
+2025-12-20,Kurnool,Typhoid,11
+2025-12-25,Visakhapatnam,Cholera,18
+2025-12-20,Chittoor,Influenza,1
+2025-12-06,Guntur,Influenza,19
+2025-12-24,Nellore,Influenza,11
+2025-12-01,Vizianagaram,Dengue,1
+2025-12-19,Srikakulam,Dengue,18
+2025-12-12,Kurnool,Dengue,18
+2025-12-25,Kadapa,Malaria,18
+2025-12-18,Anantapur,Cholera,1
+2025-12-25,Anantapur,Influenza,8
+2025-12-13,Chittoor,Cholera,4
+2025-12-23,Prakasam,Influenza,10
+2025-12-29,Guntur,Cholera,17
+2025-12-12,West Godavari,Malaria,13
+2025-12-11,Nellore,Influenza,18
+2025-12-02,Visakhapatnam,Cholera,2
+2025-12-26,Visakhapatnam,Dengue,9
+2025-12-06,Nellore,Typhoid,15
+2025-12-04,Kadapa,Influenza,5
+2025-12-11,Vizianagaram,Influenza,10
+2025-12-13,East Godavari,Influenza,15
+2025-12-05,Vizianagaram,Dengue,19
+2025-12-10,Chittoor,Cholera,18
+2025-12-04,Anantapur,Dengue,15
+2025-12-06,Krishna,Cholera,18
+2025-12-30,Nellore,Influenza,0
+2025-12-22,Kurnool,Typhoid,8
+2025-12-03,Prakasam,Typhoid,14
+2025-12-06,Kurnool,Cholera,15
+2025-12-18,Kadapa,Dengue,6
+2025-12-27,East Godavari,Cholera,1
+2025-12-05,Visakhapatnam,Influenza,15
+2025-12-10,Anantapur,Dengue,7
+2025-12-05,Vizianagaram,Dengue,3
+2025-12-25,Anantapur,Typhoid,19
+2025-12-30,Prakasam,Typhoid,4
+2025-12-27,Chittoor,Dengue,20
+2025-12-24,Krishna,Dengue,14
+2025-12-16,Vizianagaram,Malaria,12
+2025-12-02,Visakhapatnam,Typhoid,7
+2025-12-22,Anantapur,Influenza,15
+2025-12-25,Anantapur,Dengue,12
+2025-12-12,Prakasam,Typhoid,8
+2025-12-30,Nellore,Dengue,12
+2025-12-26,Srikakulam,Dengue,13
+2025-12-25,Visakhapatnam,Dengue,12
+2025-12-19,Guntur,Dengue,19
+2025-12-15,Vizianagaram,Typhoid,9
+2025-12-07,Nellore,Typhoid,4
+2025-12-20,Prakasam,Cholera,0
+2025-12-27,Kadapa,Typhoid,18
+2025-12-20,Anantapur,Dengue,15
+2025-12-25,Chittoor,Typhoid,0
+2025-12-24,Anantapur,Influenza,19
+2025-12-18,Anantapur,Malaria,10
+2025-12-27,Srikakulam,Dengue,18
+2025-12-03,East Godavari,Typhoid,0
+2025-12-25,East Godavari,Cholera,17
+2025-12-09,Chittoor,Typhoid,14
+2025-12-22,Vizianagaram,Typhoid,20
+2025-12-22,Krishna,Cholera,3
+2025-12-23,Kadapa,Cholera,1
+2025-12-03,Kurnool,Influenza,19
+2025-12-27,Krishna,Cholera,7
+2025-12-17,Prakasam,Cholera,5
+2025-12-19,Nellore,Cholera,7
+2025-12-06,Visakhapatnam,Dengue,13
+2025-12-08,Nellore,Malaria,19
+2025-12-12,Prakasam,Dengue,4
+2025-12-04,Srikakulam,Cholera,6
+2025-12-11,Chittoor,Dengue,6
+2025-12-06,West Godavari,Dengue,13
+2025-12-26,East Godavari,Influenza,12
+2025-12-18,Anantapur,Dengue,3
+2025-12-03,Guntur,Typhoid,2
+2025-12-09,Guntur,Typhoid,15
+2025-12-16,Krishna,Malaria,16
+2025-12-29,Anantapur,Cholera,18
+2025-12-24,West Godavari,Cholera,2
+2025-12-06,Guntur,Dengue,8
+2025-12-07,Chittoor,Malaria,4
+2025-12-25,Prakasam,Influenza,2
+2025-12-05,Guntur,Typhoid,5
+2025-12-11,Visakhapatnam,Dengue,1
+2025-12-20,Guntur,Dengue,2
+2025-12-10,Guntur,Dengue,9
+2025-12-27,East Godavari,Typhoid,1
+2025-12-20,Srikakulam,Typhoid,5
+2025-12-01,Kadapa,Influenza,1
+2025-12-30,Krishna,Malaria,7
+2025-12-29,West Godavari,Typhoid,17
+2025-12-29,Srikakulam,Influenza,1
+2025-12-19,East Godavari,Malaria,19
+2025-12-28,Kadapa,Dengue,0
+2025-12-01,Visakhapatnam,Dengue,8
+2025-12-07,Prakasam,Typhoid,0
+2025-12-26,Krishna,Typhoid,7
+2025-12-08,Prakasam,Dengue,16
+2025-12-10,Krishna,Malaria,1
+2025-12-13,Guntur,Dengue,9
+2025-12-13,West Godavari,Dengue,10
+2025-12-21,Chittoor,Cholera,12
+2025-12-10,Kurnool,Typhoid,20
+2025-12-20,Srikakulam,Influenza,17
+2025-12-21,Nellore,Influenza,16
+2025-12-06,Anantapur,Malaria,20
+2025-12-19,Anantapur,Typhoid,16
+2025-12-20,Guntur,Cholera,10
+2025-12-30,Visakhapatnam,Influenza,10
+2025-12-28,Kadapa,Influenza,15
+2025-12-26,West Godavari,Influenza,2
+2025-12-27,Nellore,Influenza,20
+2025-12-02,Visakhapatnam,Cholera,9
+2025-12-04,West Godavari,Malaria,1
+2025-12-02,West Godavari,Malaria,5
+2025-12-21,West Godavari,Malaria,20
+2025-12-02,Kurnool,Malaria,0
+2025-12-14,Visakhapatnam,Malaria,10
+2025-12-24,Guntur,Malaria,16
+2025-12-26,Nellore,Typhoid,9
+2025-12-05,East Godavari,Dengue,5
+2025-12-20,Prakasam,Influenza,11
+2025-12-01,Krishna,Influenza,6
+2025-12-20,Anantapur,Malaria,17
+2025-12-21,Nellore,Typhoid,10
+2025-12-04,Kurnool,Influenza,1
+2025-12-30,West Godavari,Typhoid,1
+2025-12-25,Vizianagaram,Typhoid,3
+2025-12-22,Anantapur,Influenza,15
+2025-12-04,East Godavari,Typhoid,3
+2025-12-04,Guntur,Typhoid,0
+2025-12-10,East Godavari,Malaria,15
+2025-12-21,Krishna,Typhoid,16
+2025-12-16,Anantapur,Typhoid,20
+2025-12-06,Guntur,Cholera,0
+2025-12-07,West Godavari,Malaria,10
+2025-12-08,Nellore,Cholera,6
+2025-12-02,Vizianagaram,Malaria,6
+2025-12-20,Guntur,Typhoid,6
+2025-12-03,Srikakulam,Typhoid,4
+2025-12-12,Prakasam,Typhoid,4
+2025-12-15,Anantapur,Dengue,3
+2025-12-27,Kadapa,Cholera,15
+2025-12-29,Guntur,Dengue,19
+2025-12-10,Visakhapatnam,Dengue,12
+2025-12-25,East Godavari,Cholera,14
+2025-12-23,Krishna,Malaria,11
+2025-12-30,Visakhapatnam,Malaria,2
+2025-12-30,West Godavari,Cholera,11
+2025-12-23,West Godavari,Influenza,7
+2025-12-26,Chittoor,Influenza,16
+2025-12-22,West Godavari,Typhoid,12
+2025-12-26,Visakhapatnam,Typhoid,12
+2025-12-06,Krishna,Cholera,9
+2025-12-14,Krishna,Influenza,16
+2025-12-29,West Godavari,Cholera,20
+2025-12-28,West Godavari,Dengue,17
+2025-12-03,Anantapur,Dengue,2
+2025-12-22,Guntur,Malaria,18
+2025-12-17,Anantapur,Influenza,0
+2025-12-20,Chittoor,Typhoid,17
+2025-12-05,Chittoor,Typhoid,7
+2025-12-01,Krishna,Dengue,12
+2025-12-03,Srikakulam,Influenza,7
+2025-12-24,Prakasam,Cholera,16
+2025-12-08,Guntur,Malaria,16
+2025-12-09,Prakasam,Cholera,7
+2025-12-22,Chittoor,Typhoid,11
+2025-12-01,Nellore,Dengue,2
+2025-12-27,Kurnool,Typhoid,2
+2025-12-04,Kurnool,Dengue,4
+2025-12-27,Visakhapatnam,Dengue,2
+2025-12-03,Nellore,Cholera,0
+2025-12-23,Nellore,Cholera,11
+2025-12-03,Krishna,Typhoid,0
+2025-12-18,Guntur,Typhoid,10
+2025-12-23,West Godavari,Typhoid,3
+2025-12-13,Guntur,Influenza,6
+2025-12-18,Srikakulam,Dengue,13
+2025-12-02,Prakasam,Cholera,2
+2025-12-11,Chittoor,Cholera,8
+2025-12-12,Vizianagaram,Typhoid,5
+2025-12-15,Anantapur,Typhoid,4
+2025-12-08,Kadapa,Malaria,10
+2025-12-03,Anantapur,Cholera,9
+2025-12-23,Prakasam,Cholera,13
+2025-12-05,Anantapur,Cholera,15
+2025-12-15,Anantapur,Malaria,9
+2025-12-14,Nellore,Malaria,2
+2025-12-27,Prakasam,Dengue,2
+2025-12-03,Kurnool,Influenza,15
+2025-12-26,East Godavari,Dengue,0
+2025-12-21,Kadapa,Influenza,2
+2025-12-16,Prakasam,Typhoid,14
+2025-12-17,Prakasam,Influenza,11
+2025-12-11,Vizianagaram,Cholera,17
+2025-12-17,Vizianagaram,Influenza,6
+2025-12-30,Prakasam,Cholera,17
+2025-12-23,Nellore,Influenza,15
+2025-12-29,Kadapa,Dengue,10
+2025-12-15,Guntur,Dengue,16
+2025-12-29,Visakhapatnam,Typhoid,7
+2025-12-25,Krishna,Typhoid,11
+2025-12-16,East Godavari,Influenza,3
+2025-12-10,Kadapa,Malaria,4
+2025-12-06,West Godavari,Dengue,11
+2025-12-30,West Godavari,Influenza,4
+2025-12-23,West Godavari,Malaria,5
+2025-12-11,Srikakulam,Cholera,13
+2025-12-30,Srikakulam,Cholera,19
+2025-12-26,Guntur,Cholera,16
+2025-12-13,Anantapur,Typhoid,13
+2025-12-28,East Godavari,Cholera,7
+2025-12-13,Visakhapatnam,Dengue,8
+2025-12-26,Vizianagaram,Typhoid,0
+2025-12-30,East Godavari,Dengue,10
+2025-12-14,Kurnool,Influenza,19
+2025-12-24,Visakhapatnam,Influenza,7
+2025-12-03,West Godavari,Dengue,3
+2025-12-04,East Godavari,Dengue,3
+2025-12-04,Krishna,Cholera,6
+2025-12-04,Kadapa,Typhoid,9
+2025-12-20,Prakasam,Cholera,7
+2025-12-29,Vizianagaram,Typhoid,0
+2025-12-08,East Godavari,Typhoid,12
+2025-12-24,Chittoor,Influenza,12
+2025-12-02,Krishna,Typhoid,1
+2025-12-18,Prakasam,Cholera,7
+2025-12-30,Visakhapatnam,Cholera,7
+2025-12-10,Krishna,Influenza,20
+2025-12-27,Kadapa,Malaria,4
+2025-12-21,Krishna,Malaria,13
+2025-12-11,Prakasam,Typhoid,4
+2025-12-05,East Godavari,Cholera,3
+2025-12-10,Kurnool,Influenza,15
+2025-12-08,Nellore,Malaria,16
+2025-12-12,Vizianagaram,Typhoid,16
+2025-12-02,Kadapa,Malaria,13
+2025-12-17,Prakasam,Dengue,3
+2025-12-05,Anantapur,Malaria,7
+2025-12-20,Kurnool,Influenza,16
+2025-12-24,Kadapa,Typhoid,2
+2025-12-22,Kurnool,Malaria,9
+2025-12-19,Vizianagaram,Influenza,17
+2025-12-04,Srikakulam,Influenza,4
+2025-12-14,Krishna,Dengue,14
+2025-12-07,Guntur,Influenza,10
+2025-12-03,Guntur,Typhoid,0
+2025-12-09,West Godavari,Influenza,20
+2025-12-04,Prakasam,Influenza,12
+2025-12-05,Vizianagaram,Malaria,11
+2025-12-11,Guntur,Cholera,10
+2025-12-18,Chittoor,Cholera,1
+2025-12-22,West Godavari,Dengue,2
+2025-12-12,Kadapa,Malaria,6
+2025-12-30,Krishna,Typhoid,14
+2025-12-21,Prakasam,Influenza,16
+2025-12-05,Krishna,Typhoid,19
+2025-12-07,Kadapa,Cholera,1
+2025-12-30,West Godavari,Influenza,2
+2025-12-26,Nellore,Dengue,5
+2025-12-05,East Godavari,Typhoid,4
+2025-12-07,Prakasam,Influenza,18
+2025-12-27,Visakhapatnam,Malaria,14
+2025-12-10,Anantapur,Typhoid,3
+2025-12-30,Chittoor,Typhoid,16
+2025-12-28,Vizianagaram,Influenza,20
+2025-12-02,Chittoor,Dengue,2
+2025-12-16,Srikakulam,Influenza,11
+2025-12-16,Srikakulam,Typhoid,0
+2025-12-19,East Godavari,Cholera,5
+2025-12-20,Krishna,Influenza,16
+2025-12-15,Prakasam,Typhoid,17
+2025-12-12,Krishna,Cholera,14
+2025-12-01,West Godavari,Influenza,12
+2025-12-26,Prakasam,Typhoid,7
+2025-12-04,Krishna,Malaria,6
+2025-12-06,Srikakulam,Influenza,5
+2025-12-20,Visakhapatnam,Influenza,5
+2025-12-06,Vizianagaram,Dengue,3
+2025-12-21,Krishna,Cholera,0
+2025-12-14,East Godavari,Cholera,18
+2025-12-10,Visakhapatnam,Malaria,17
+2025-12-24,Visakhapatnam,Dengue,17
+2025-12-08,Anantapur,Dengue,8
+2025-12-08,Nellore,Malaria,10
+2025-12-30,East Godavari,Dengue,6
+2025-12-17,Chittoor,Typhoid,10
+2025-12-09,Vizianagaram,Typhoid,17
+2025-12-23,Nellore,Cholera,7
+2025-12-28,Krishna,Typhoid,0
+2025-12-27,Chittoor,Influenza,14
+2025-12-22,East Godavari,Cholera,4
+2025-12-29,Kurnool,Malaria,19
+2025-12-09,Prakasam,Malaria,20
+2025-12-27,Guntur,Dengue,11
+2025-12-17,Krishna,Influenza,5
+2025-12-09,Prakasam,Cholera,0
+2025-12-05,Kurnool,Influenza,2
+2025-12-27,Chittoor,Influenza,17
+2025-12-20,Kadapa,Typhoid,11
+2025-12-20,Nellore,Influenza,19
+2025-12-23,Kurnool,Malaria,14
+2025-12-22,West Godavari,Cholera,5
+2025-12-29,Srikakulam,Influenza,0
+2025-12-17,Kurnool,Dengue,9
+2025-12-03,Krishna,Typhoid,14
+2025-12-17,Chittoor,Malaria,17
+2025-12-01,Chittoor,Malaria,12
+2025-12-02,Chittoor,Dengue,11
+2025-12-09,Krishna,Cholera,20
+2025-12-13,Chittoor,Typhoid,3
+2025-12-06,Guntur,Malaria,5
+2025-12-19,Krishna,Typhoid,17
+2025-12-12,Anantapur,Typhoid,18
+2025-12-28,Vizianagaram,Cholera,10
+2025-12-01,Krishna,Typhoid,9
+2025-12-25,Prakasam,Typhoid,12
+2025-12-24,West Godavari,Malaria,7
+2025-12-13,East Godavari,Malaria,2
+2025-12-27,Prakasam,Malaria,15
+2025-12-11,East Godavari,Cholera,11
+2025-12-08,Guntur,Malaria,6
+2025-12-28,Nellore,Dengue,12
+2025-12-19,Guntur,Typhoid,8
+2025-12-05,Anantapur,Typhoid,6
+2025-12-03,Kadapa,Cholera,7
+2025-12-18,Srikakulam,Malaria,3
+2025-12-18,West Godavari,Influenza,12
+2025-12-21,Chittoor,Cholera,5
+2025-12-08,Prakasam,Cholera,7
+2025-12-30,Vizianagaram,Dengue,19
+2025-12-18,Visakhapatnam,Malaria,17
+2025-12-02,West Godavari,Cholera,5
+2025-12-14,Visakhapatnam,Malaria,20
+2025-12-04,Kurnool,Malaria,20
+2025-12-14,Chittoor,Cholera,15
+2025-12-10,Anantapur,Dengue,7
+2025-12-02,Krishna,Typhoid,20
+2025-12-06,Prakasam,Cholera,8
+2025-12-25,East Godavari,Malaria,13
+2025-12-08,Srikakulam,Typhoid,5
+2025-12-10,Chittoor,Cholera,9
+2025-12-03,West Godavari,Typhoid,7
+2025-12-27,Anantapur,Influenza,15
+2025-12-23,Chittoor,Typhoid,11
+2025-12-16,Chittoor,Cholera,3
+2025-12-15,East Godavari,Dengue,11
+2025-12-12,Visakhapatnam,Typhoid,9
+2025-12-28,West Godavari,Dengue,16
+2025-12-05,Visakhapatnam,Typhoid,7
+2025-12-08,Prakasam,Cholera,4
+2025-12-13,Visakhapatnam,Dengue,1
+2025-12-04,Visakhapatnam,Typhoid,14
+2025-12-22,West Godavari,Cholera,9
+2025-12-10,Vizianagaram,Cholera,4
+2025-12-18,East Godavari,Typhoid,9
+2025-12-16,Chittoor,Malaria,18
+2025-12-13,Anantapur,Malaria,1
+2025-12-23,East Godavari,Influenza,20
+2025-12-22,Srikakulam,Typhoid,1
+2025-12-30,Chittoor,Cholera,11
+2025-12-22,Vizianagaram,Typhoid,3
+2025-12-16,Kurnool,Dengue,16
+2025-12-22,Visakhapatnam,Influenza,5
+2025-12-03,Kadapa,Influenza,11
+2025-12-12,Kadapa,Typhoid,1
+2025-12-24,Krishna,Influenza,9
+2025-12-01,Vizianagaram,Malaria,3
+2025-12-13,East Godavari,Dengue,16
+2025-12-17,Chittoor,Dengue,9
+2025-12-04,East Godavari,Cholera,16
+2025-12-06,Vizianagaram,Dengue,11
+2025-12-08,Kadapa,Malaria,18
+2025-12-20,Prakasam,Cholera,16
+2025-12-13,Chittoor,Cholera,5
+2025-12-27,Nellore,Cholera,12
+2025-12-24,Krishna,Cholera,2
+2025-12-18,Guntur,Dengue,15
+2025-12-22,Chittoor,Cholera,11
+2025-12-14,West Godavari,Malaria,16
+2025-12-21,Anantapur,Typhoid,5
+2025-12-13,Krishna,Malaria,18
+2025-12-23,Nellore,Typhoid,11
+2025-12-28,Vizianagaram,Typhoid,17
+2025-12-28,West Godavari,Influenza,10
+2025-12-18,East Godavari,Cholera,6
+2025-12-25,Anantapur,Cholera,1
+2025-12-19,Krishna,Malaria,0
+2025-12-15,Srikakulam,Malaria,7
+2025-12-06,Anantapur,Typhoid,2
+2025-12-20,Prakasam,Dengue,9
+2025-12-18,Prakasam,Malaria,0
+2025-12-23,Anantapur,Cholera,0
+2025-12-08,Kurnool,Typhoid,5
+2025-12-30,Vizianagaram,Typhoid,15
+2025-12-27,Chittoor,Dengue,7
+2025-12-02,Anantapur,Malaria,2
+2025-12-19,Visakhapatnam,Influenza,17
+2025-12-29,Vizianagaram,Typhoid,7
+2025-12-29,Kadapa,Influenza,6
+2025-12-10,Kadapa,Influenza,15
+2025-12-23,Krishna,Typhoid,17
+2025-12-27,Krishna,Malaria,18
+2025-12-26,West Godavari,Cholera,1
+2025-12-20,Visakhapatnam,Dengue,5
+2025-12-19,Vizianagaram,Dengue,4
+2025-12-05,Vizianagaram,Malaria,6
+2025-12-08,Visakhapatnam,Cholera,13
+2025-12-29,West Godavari,Influenza,2
+2025-12-24,Vizianagaram,Malaria,18
+2025-12-04,West Godavari,Influenza,2
+2025-12-21,Vizianagaram,Malaria,0
+2025-12-01,Nellore,Cholera,10
+2025-12-24,Srikakulam,Dengue,4
+2025-12-18,Srikakulam,Cholera,9
+2025-12-12,Prakasam,Cholera,2
+2025-12-30,Anantapur,Influenza,15
+2025-12-21,West Godavari,Malaria,3
+2025-12-06,Vizianagaram,Influenza,0
+2025-12-16,East Godavari,Cholera,17
+2025-12-20,Srikakulam,Malaria,4
+2025-12-06,Vizianagaram,Influenza,2
+2025-12-21,East Godavari,Influenza,15
+2025-12-08,Anantapur,Malaria,20
+2025-12-06,Anantapur,Dengue,6
+2025-12-25,Vizianagaram,Typhoid,9
+2025-12-26,Kurnool,Dengue,17
+2025-12-16,Krishna,Typhoid,1
+2025-12-23,Guntur,Malaria,2
+2025-12-21,West Godavari,Cholera,16
+2025-12-26,Prakasam,Malaria,4
+2025-12-08,East Godavari,Malaria,4
+2025-12-02,Prakasam,Malaria,16
+2025-12-27,Prakasam,Typhoid,15
+2025-12-08,Nellore,Influenza,1
+2025-12-02,Chittoor,Influenza,20
+2025-12-02,East Godavari,Influenza,6
+2025-12-20,Krishna,Malaria,16
+2025-12-09,Anantapur,Typhoid,18
+2025-12-12,Guntur,Dengue,2
+2025-12-27,Guntur,Malaria,4
+2025-12-09,Kurnool,Cholera,11
+2025-12-09,Kurnool,Malaria,5
+2025-12-08,Kadapa,Typhoid,0
+2025-12-28,Kadapa,Dengue,12
+2025-12-20,Prakasam,Malaria,7
+2025-12-10,West Godavari,Dengue,12
+2025-12-24,Visakhapatnam,Influenza,5
+2025-12-24,Srikakulam,Malaria,6
+2025-12-16,Vizianagaram,Influenza,1
+2025-12-11,West Godavari,Typhoid,10
+2025-12-24,Srikakulam,Malaria,7
+2025-12-10,West Godavari,Dengue,13
+2025-12-19,Krishna,Dengue,5
+2025-12-19,West Godavari,Typhoid,20
+2025-12-21,West Godavari,Malaria,13
+2025-12-17,Kurnool,Typhoid,9
+2025-12-22,Prakasam,Malaria,10
+2025-12-18,Vizianagaram,Typhoid,0
+2025-12-06,Kadapa,Influenza,19
+2025-12-14,Kadapa,Cholera,5
+2025-12-24,Chittoor,Influenza,5
+2025-12-10,Nellore,Malaria,7
+2025-12-05,Krishna,Influenza,0
+2025-12-01,West Godavari,Cholera,8
+2025-12-23,Chittoor,Malaria,12
+2025-12-15,Chittoor,Cholera,8
+2025-12-19,Vizianagaram,Influenza,20
+2025-12-09,West Godavari,Malaria,2
+2025-12-28,Guntur,Typhoid,17
+2025-12-20,Guntur,Typhoid,19
+2025-12-16,East Godavari,Typhoid,2
+2025-12-05,Srikakulam,Cholera,2
+2025-12-09,West Godavari,Malaria,2
+2025-12-07,Guntur,Dengue,3
+2025-12-03,Kurnool,Dengue,7
+2025-12-04,Chittoor,Dengue,8
+2025-12-04,Visakhapatnam,Dengue,4
+2025-12-01,Krishna,Malaria,3
+2025-12-28,Prakasam,Malaria,3
+2025-12-15,Kurnool,Malaria,2
+2025-12-30,Chittoor,Cholera,15
+2025-12-22,Vizianagaram,Dengue,11
+2025-12-09,Nellore,Malaria,19
+2025-12-20,Srikakulam,Malaria,4
+2025-12-07,Krishna,Cholera,3
+2025-12-11,Nellore,Typhoid,14
+2025-12-28,Anantapur,Dengue,8
+2025-12-07,Prakasam,Dengue,11
+2025-12-02,West Godavari,Cholera,14
+2025-12-24,Visakhapatnam,Influenza,13
+2025-12-23,Kurnool,Typhoid,1
+2025-12-29,Krishna,Cholera,17
+2025-12-18,Srikakulam,Malaria,16
+2025-12-10,East Godavari,Dengue,11
+2025-12-24,Vizianagaram,Typhoid,5
+2025-12-13,Visakhapatnam,Influenza,19
+2025-12-13,East Godavari,Influenza,11
+2025-12-03,Prakasam,Influenza,9
+2025-12-07,Visakhapatnam,Malaria,6
+2025-12-12,Prakasam,Typhoid,2
+2025-12-07,Nellore,Dengue,2
+2025-12-28,Chittoor,Influenza,18
+2025-12-16,Prakasam,Cholera,4
+2025-12-05,Srikakulam,Cholera,15
+2025-12-22,Chittoor,Dengue,20
+2025-12-10,Vizianagaram,Cholera,16
+2025-12-01,Visakhapatnam,Dengue,15
+2025-12-29,Vizianagaram,Influenza,3
+2025-12-28,Kurnool,Influenza,17
+2025-12-19,East Godavari,Dengue,8
+2025-12-28,Vizianagaram,Malaria,18
+2025-12-17,Srikakulam,Influenza,6
+2025-12-03,West Godavari,Cholera,15
+2025-12-21,Srikakulam,Dengue,7
+2025-12-05,Chittoor,Cholera,2
+2025-12-22,East Godavari,Dengue,17
+2025-12-09,West Godavari,Dengue,4
+2025-12-23,Prakasam,Dengue,17
+2025-12-18,Kurnool,Cholera,13
+2025-12-24,Krishna,Influenza,19
+2025-12-18,West Godavari,Typhoid,7
+2025-12-20,Guntur,Malaria,15
+2025-12-02,Prakasam,Typhoid,1
+2025-12-22,Nellore,Dengue,5
+2025-12-17,Krishna,Influenza,3
+2025-12-05,Chittoor,Malaria,16
+2025-12-18,Guntur,Influenza,10
+2025-12-02,Anantapur,Influenza,9
+2025-12-09,Nellore,Influenza,20
+2025-12-17,Guntur,Cholera,5
+2025-12-18,Anantapur,Dengue,12
+2025-12-11,Prakasam,Malaria,0
+2025-12-06,Vizianagaram,Dengue,2
+2025-12-14,Visakhapatnam,Cholera,13
+2025-12-24,Krishna,Malaria,15
+2025-12-25,Krishna,Cholera,1
+2025-12-18,Vizianagaram,Typhoid,2
+2025-12-04,East Godavari,Dengue,10
+2025-12-13,East Godavari,Cholera,14
+2025-12-10,Prakasam,Malaria,0
+2025-12-07,East Godavari,Influenza,9
+2025-12-26,Visakhapatnam,Typhoid,2
+2025-12-23,Chittoor,Influenza,7
+2025-12-14,Krishna,Dengue,7
+2025-12-27,Visakhapatnam,Malaria,15
+2025-12-04,Kadapa,Malaria,11
+2025-12-07,Vizianagaram,Typhoid,9
+2025-12-20,Kadapa,Malaria,6
+2025-12-07,Prakasam,Influenza,10
+2025-12-12,Guntur,Dengue,19
+2025-12-20,Vizianagaram,Malaria,17
+2025-12-04,Kurnool,Typhoid,12
+2025-12-01,Prakasam,Dengue,7
+2025-12-28,Kadapa,Cholera,3
+2025-12-01,West Godavari,Typhoid,10
+2025-12-13,Srikakulam,Dengue,1
+2025-12-10,West Godavari,Malaria,14
+2025-12-26,Srikakulam,Dengue,20
+2025-12-15,Prakasam,Dengue,2
+2025-12-12,Kurnool,Typhoid,4
+2025-12-27,Prakasam,Dengue,9
+2025-12-11,Kurnool,Dengue,6
+2025-12-11,Nellore,Typhoid,14
+2025-12-06,Visakhapatnam,Typhoid,6
+2025-12-23,Chittoor,Malaria,12
+2025-12-20,East Godavari,Cholera,19
+2025-12-24,West Godavari,Dengue,8
+2025-12-17,Nellore,Malaria,12
+2025-12-12,Guntur,Influenza,16
+2025-12-27,East Godavari,Dengue,15
+2025-12-18,Kurnool,Cholera,14
+2025-12-18,Vizianagaram,Dengue,8
+2025-12-03,Kurnool,Dengue,2
+2025-12-04,Visakhapatnam,Influenza,14
+2025-12-03,Chittoor,Malaria,3
+2025-12-05,Kadapa,Dengue,18
+2025-12-24,Visakhapatnam,Cholera,9
+2025-12-15,Srikakulam,Malaria,16
+2025-12-06,Krishna,Cholera,0
+2025-12-26,Anantapur,Cholera,9
+2025-12-09,Vizianagaram,Influenza,15
+2025-12-27,Visakhapatnam,Dengue,5
+2025-12-09,Nellore,Influenza,4
+2025-12-21,Guntur,Dengue,17
+2025-12-03,Vizianagaram,Typhoid,15
+2025-12-08,Guntur,Malaria,1
+2025-12-10,Nellore,Dengue,11
+2025-12-06,Nellore,Cholera,19
+2025-12-09,Kurnool,Dengue,7
+2025-12-21,Visakhapatnam,Influenza,16
+2025-12-29,Srikakulam,Typhoid,4
+2025-12-04,East Godavari,Cholera,2
+2025-12-12,West Godavari,Cholera,12
+2025-12-29,Nellore,Cholera,10
+2025-12-06,East Godavari,Influenza,2
+2025-12-03,Srikakulam,Typhoid,0
+2025-12-12,Kadapa,Typhoid,17
+2025-12-27,Chittoor,Cholera,6
+2025-12-01,Vizianagaram,Dengue,8
+2025-12-21,Kurnool,Typhoid,19
+2025-12-10,Nellore,Typhoid,16
+2025-12-25,Prakasam,Typhoid,8
+2025-12-14,Vizianagaram,Malaria,8
+2025-12-20,Prakasam,Dengue,2
+2025-12-05,West Godavari,Dengue,3
+2025-12-18,Kadapa,Cholera,11
+2025-12-22,East Godavari,Dengue,1
+2025-12-19,Nellore,Typhoid,3
+2025-12-20,Krishna,Influenza,15
+2025-12-10,Prakasam,Influenza,5
+2025-12-28,Vizianagaram,Cholera,3
+2025-12-15,Chittoor,Influenza,2
+2025-12-27,Srikakulam,Influenza,1
+2025-12-30,Guntur,Influenza,3
+2025-12-26,Chittoor,Influenza,12
+2025-12-22,Visakhapatnam,Influenza,8
+2025-12-23,Guntur,Typhoid,13
+2025-12-11,Prakasam,Dengue,19
+2025-12-11,Srikakulam,Dengue,7
+2025-12-29,Vizianagaram,Typhoid,10
+2025-12-13,Anantapur,Cholera,14
+2025-12-20,Krishna,Cholera,16
+2025-12-20,Nellore,Influenza,3
+2025-12-18,Vizianagaram,Cholera,2
+2025-12-02,Kadapa,Cholera,8
+2025-12-25,Guntur,Malaria,11
+2025-12-19,Guntur,Influenza,18
+2025-12-19,Krishna,Malaria,8
+2025-12-29,West Godavari,Malaria,8
+2025-12-02,Kadapa,Typhoid,10
+2025-12-29,West Godavari,Influenza,17
+2025-12-21,Srikakulam,Typhoid,12
+2025-12-13,Nellore,Typhoid,5
+2025-12-02,Anantapur,Influenza,20
+2025-12-12,Chittoor,Cholera,13
+2025-12-08,Anantapur,Cholera,2
+2025-12-03,Nellore,Malaria,18
+2025-12-06,Kurnool,Cholera,18
+2025-12-30,Kurnool,Influenza,10
+2025-12-20,Krishna,Influenza,10
+2025-12-10,Prakasam,Cholera,11
+2025-12-26,Guntur,Cholera,5
+2025-12-10,Anantapur,Cholera,12
+2025-12-21,West Godavari,Cholera,5
+2025-12-25,Kurnool,Influenza,11
+2025-12-09,Vizianagaram,Cholera,6
+2025-12-29,Krishna,Influenza,4
+2025-12-10,Vizianagaram,Malaria,17
+2025-12-21,Guntur,Cholera,3
+2025-12-24,Chittoor,Typhoid,20
+2025-12-08,Kadapa,Dengue,19
+2025-12-08,Kurnool,Malaria,5
+2025-12-09,Srikakulam,Dengue,1
+2025-12-27,Guntur,Malaria,20
+2025-12-22,Prakasam,Typhoid,12
+2025-12-01,West Godavari,Influenza,14
+2025-12-01,Prakasam,Typhoid,6
+2025-12-16,Anantapur,Malaria,17
+2025-12-30,West Godavari,Influenza,17
+2025-12-15,Kurnool,Influenza,15
+2025-12-07,Guntur,Dengue,19
+2025-12-19,Nellore,Dengue,4
+2025-12-16,Guntur,Dengue,20
+2025-12-17,Kadapa,Typhoid,17
+2025-12-08,Srikakulam,Malaria,13
+2025-12-16,Prakasam,Typhoid,1
+2025-12-25,Chittoor,Cholera,5
+2025-12-23,East Godavari,Typhoid,8
+2025-12-05,Chittoor,Typhoid,18
+2025-12-21,Kadapa,Influenza,7
+2025-12-16,Chittoor,Typhoid,19
+2025-12-01,Prakasam,Cholera,7
+2025-12-03,East Godavari,Cholera,10
+2025-12-19,Anantapur,Dengue,1
+2025-12-20,Prakasam,Influenza,12
+2025-12-18,Nellore,Dengue,5
+2025-12-26,Guntur,Dengue,20
+2025-12-09,Krishna,Cholera,19
+2025-12-20,Kadapa,Typhoid,11
+2025-12-07,Vizianagaram,Typhoid,13
+2025-12-12,Guntur,Influenza,11
+2025-12-18,Chittoor,Influenza,0
+2025-12-25,West Godavari,Typhoid,13
+2025-12-20,Krishna,Cholera,4
+2025-12-08,Kurnool,Influenza,10
+2025-12-27,Chittoor,Cholera,8
+2025-12-20,Srikakulam,Cholera,1
+2025-12-13,Chittoor,Cholera,0
+2025-12-04,Kadapa,Dengue,9
+2025-12-12,Kurnool,Typhoid,15
+2025-12-12,Vizianagaram,Influenza,7
+2025-12-22,Chittoor,Influenza,17
+2025-12-06,Srikakulam,Typhoid,0
+2025-12-23,Kurnool,Cholera,15
+2025-12-11,Anantapur,Cholera,0
+2025-12-18,Anantapur,Typhoid,11
+2025-12-21,Chittoor,Malaria,18
+2025-12-18,Krishna,Malaria,7
+2025-12-03,Anantapur,Typhoid,6
+2025-12-24,West Godavari,Dengue,9
+2025-12-12,Vizianagaram,Influenza,0
+2025-12-17,Visakhapatnam,Cholera,14
+2025-12-03,Srikakulam,Cholera,1
+2025-12-19,West Godavari,Dengue,7
+2025-12-20,Kurnool,Malaria,17
+2025-12-22,Chittoor,Dengue,17
+2025-12-22,Krishna,Influenza,0
+2025-12-29,Chittoor,Dengue,2
+2025-12-16,West Godavari,Cholera,9
+2025-12-27,Srikakulam,Dengue,5
+2025-12-08,Anantapur,Cholera,14
+2025-12-19,Krishna,Dengue,11
+2025-12-18,West Godavari,Malaria,12
+2025-12-13,West Godavari,Typhoid,14
+2025-12-25,West Godavari,Dengue,14
+2025-12-16,Vizianagaram,Malaria,15
+2025-12-05,Srikakulam,Typhoid,8
+2025-12-19,Prakasam,Influenza,16
+2025-12-19,Chittoor,Malaria,19
+2025-12-09,Nellore,Influenza,0
+2025-12-23,Nellore,Cholera,17
+2025-12-06,Anantapur,Malaria,19
+2025-12-22,West Godavari,Typhoid,20
+2025-12-26,Krishna,Typhoid,15
+2025-12-14,Kurnool,Dengue,10
+2025-12-09,Visakhapatnam,Typhoid,2
+2025-12-05,East Godavari,Dengue,11
+2025-12-29,Kadapa,Typhoid,4
+2025-12-21,West Godavari,Cholera,13
+2025-12-11,Kadapa,Cholera,2
+2025-12-14,Srikakulam,Typhoid,17
+2025-12-22,Prakasam,Dengue,4
+2025-12-05,Visakhapatnam,Influenza,0
+2025-12-01,Vizianagaram,Typhoid,3
+2025-12-24,Anantapur,Malaria,19
+2025-12-18,Nellore,Typhoid,14
+2025-12-22,Kadapa,Malaria,12
+2025-12-04,Prakasam,Typhoid,20
+2025-12-26,Kurnool,Influenza,2
+2025-12-18,Guntur,Influenza,2
+2025-12-12,Visakhapatnam,Cholera,3
+2025-12-04,Anantapur,Dengue,11
+2025-12-27,West Godavari,Influenza,8
+2025-12-08,East Godavari,Cholera,19
+2025-12-01,West Godavari,Dengue,10
+2025-12-20,Vizianagaram,Cholera,15
+2025-12-15,Srikakulam,Cholera,6
+2025-12-03,West Godavari,Malaria,7
+2025-12-19,Chittoor,Typhoid,9
+2025-12-30,Anantapur,Cholera,16
+2025-12-12,Kadapa,Typhoid,7
+2025-12-16,East Godavari,Influenza,14
+2025-12-07,Chittoor,Dengue,3
+2025-12-27,Srikakulam,Dengue,18
+2025-12-08,Anantapur,Typhoid,19
+2025-12-17,Kadapa,Influenza,8
+2025-12-14,Vizianagaram,Cholera,8
+2025-12-13,Prakasam,Dengue,13
+2025-12-18,Kurnool,Malaria,2
+2025-12-18,West Godavari,Malaria,1
+2025-12-07,Nellore,Cholera,2
+2025-12-26,Kadapa,Malaria,10
+2025-12-24,Chittoor,Influenza,7
+2025-12-16,East Godavari,Typhoid,16
+2025-12-06,Prakasam,Typhoid,15
+2025-12-13,Anantapur,Malaria,10
+2025-12-27,Guntur,Malaria,9
+2025-12-24,Guntur,Influenza,13
+2025-12-29,Chittoor,Typhoid,4
+2025-12-27,Krishna,Malaria,19
+2025-12-15,Guntur,Malaria,2
+2025-12-05,East Godavari,Cholera,7
+2025-12-14,West Godavari,Influenza,6
+2025-12-07,Chittoor,Influenza,2
+2025-12-28,Srikakulam,Dengue,9
+2025-12-18,Vizianagaram,Typhoid,3
+2025-12-04,Guntur,Typhoid,3
+2025-12-26,Prakasam,Dengue,12
+2025-12-26,Visakhapatnam,Cholera,17
+2025-12-12,Kurnool,Typhoid,14
+2025-12-02,Guntur,Typhoid,6
+2025-12-21,Nellore,Malaria,3
+2025-12-05,Srikakulam,Influenza,2
+2025-12-03,Anantapur,Influenza,17
+2025-12-29,Prakasam,Cholera,15
+2025-12-23,Kurnool,Dengue,13
+2025-12-30,Krishna,Influenza,18
+2025-12-28,Vizianagaram,Influenza,6
+2025-12-15,East Godavari,Malaria,14
+2025-12-19,Nellore,Malaria,0
+2025-12-12,Prakasam,Cholera,5
+2025-12-02,Srikakulam,Dengue,18
+2025-12-27,Chittoor,Dengue,12
+2025-12-01,Guntur,Malaria,9
+2025-12-28,Anantapur,Influenza,7
+2025-12-16,Prakasam,Malaria,12
+2025-12-01,Kadapa,Cholera,18
+2025-12-17,Chittoor,Cholera,9
+2025-12-12,Krishna,Malaria,15
+2025-12-24,Vizianagaram,Influenza,0
+2025-12-24,Kurnool,Influenza,17
+2025-12-25,Guntur,Cholera,18
+2025-12-30,Nellore,Typhoid,13
+2025-12-01,Nellore,Dengue,2
+2025-12-15,Kadapa,Typhoid,16
+2025-12-07,Guntur,Typhoid,11
+2025-12-10,Nellore,Dengue,12
+2025-12-08,Guntur,Typhoid,10
+2025-12-16,Kadapa,Malaria,16
+2025-12-09,Anantapur,Influenza,8
+2025-12-17,Kurnool,Influenza,4
+2025-12-10,Nellore,Influenza,12
+2025-12-24,Visakhapatnam,Influenza,20
+2025-12-16,East Godavari,Influenza,19
+2025-12-29,Krishna,Typhoid,16
+2025-12-20,Krishna,Malaria,13
+2025-12-23,Krishna,Cholera,5
+2025-12-03,West Godavari,Cholera,20
+2025-12-09,Kadapa,Malaria,8
+2025-12-02,Kurnool,Typhoid,1
+2025-12-08,Prakasam,Influenza,18
+2025-12-27,Chittoor,Malaria,3
+2025-12-18,Visakhapatnam,Cholera,4
+2025-12-22,Krishna,Influenza,9
+2025-12-13,Kadapa,Dengue,5
+2025-12-19,Srikakulam,Influenza,2
+2025-12-01,Vizianagaram,Cholera,20
+2025-12-28,Chittoor,Typhoid,15
+2025-12-09,Chittoor,Influenza,1
+2025-12-27,Guntur,Cholera,19
+2025-12-06,Nellore,Malaria,8
+2025-12-19,Nellore,Dengue,0
+2025-12-29,Guntur,Malaria,18
+2025-12-25,Prakasam,Cholera,15
+2025-12-02,Srikakulam,Typhoid,4
+2025-12-01,Guntur,Cholera,4
+2025-12-08,Visakhapatnam,Influenza,20
+2025-12-23,Kurnool,Influenza,2
+2025-12-30,Prakasam,Cholera,9
+2025-12-08,Guntur,Cholera,17
+2025-12-11,Kurnool,Influenza,13
+2025-12-10,Kadapa,Influenza,13
+2025-12-13,Krishna,Influenza,9
+2025-12-29,Anantapur,Cholera,16
+2025-12-10,Vizianagaram,Cholera,11
+2025-12-02,West Godavari,Cholera,19
+2025-12-19,Prakasam,Influenza,20
+2025-12-02,Visakhapatnam,Dengue,0
+2025-12-20,Nellore,Malaria,10
+2025-12-28,Anantapur,Cholera,14
+2025-12-02,Guntur,Influenza,6
+2025-12-09,East Godavari,Influenza,5
+2025-12-14,East Godavari,Cholera,4
+2025-12-26,Guntur,Typhoid,13
+2025-12-20,Vizianagaram,Influenza,18
+2025-12-17,Vizianagaram,Cholera,11
+2025-12-16,Srikakulam,Malaria,13
+2025-12-30,Chittoor,Typhoid,2
+2025-12-13,West Godavari,Malaria,17
+2025-12-24,Anantapur,Cholera,3
+2025-12-20,Guntur,Dengue,18
+2025-12-30,Srikakulam,Cholera,12
+2025-12-01,Anantapur,Cholera,6
+2025-12-22,Chittoor,Influenza,0
+2025-12-23,Guntur,Dengue,7
+2025-12-12,Nellore,Cholera,9
+2025-12-15,Visakhapatnam,Malaria,18
+2025-12-10,East Godavari,Malaria,15
+2025-12-18,Nellore,Influenza,9
+2025-12-27,Kadapa,Malaria,7
+2025-12-19,Kadapa,Typhoid,10
+2025-12-02,East Godavari,Malaria,12
+2025-12-19,West Godavari,Influenza,18
+2025-12-18,East Godavari,Malaria,10
+2025-12-26,Nellore,Typhoid,7
+2025-12-08,Visakhapatnam,Cholera,20
+2025-12-30,Chittoor,Typhoid,13
+2025-12-02,Nellore,Dengue,17
+2025-12-12,East Godavari,Influenza,17
+2025-12-03,Prakasam,Malaria,16
+2025-12-30,East Godavari,Typhoid,12
+2025-12-15,Vizianagaram,Typhoid,5
+2025-12-01,Kurnool,Malaria,4
+2025-12-12,West Godavari,Cholera,19
+2025-12-13,Krishna,Cholera,1
+2025-12-06,Vizianagaram,Malaria,16
+2025-12-17,Guntur,Cholera,13
+2025-12-14,East Godavari,Typhoid,15
+2025-12-24,Guntur,Dengue,20
+2025-12-24,Vizianagaram,Dengue,3
+2025-12-22,West Godavari,Influenza,14
+2025-12-23,Visakhapatnam,Influenza,15
+2025-12-21,East Godavari,Influenza,4
+2025-12-02,Nellore,Typhoid,15
+2025-12-23,Prakasam,Cholera,12
+2025-12-20,West Godavari,Cholera,15
+2025-12-03,West Godavari,Malaria,7
+2025-12-06,Anantapur,Typhoid,15
+2025-12-09,Vizianagaram,Cholera,5
+2025-12-25,Nellore,Malaria,6
+2025-12-07,Srikakulam,Influenza,5
+2025-12-14,Nellore,Influenza,20
+2025-12-23,Chittoor,Cholera,10
+2025-12-09,Kurnool,Dengue,6
+2025-12-21,Visakhapatnam,Influenza,15
+2025-12-18,Vizianagaram,Cholera,20
+2025-12-12,West Godavari,Cholera,11
+2025-12-19,Visakhapatnam,Cholera,14
+2025-12-27,Krishna,Dengue,2
+2025-12-03,Prakasam,Influenza,1
+2025-12-06,Srikakulam,Influenza,8
+2025-12-14,East Godavari,Typhoid,15
+2025-12-26,Nellore,Cholera,17
+2025-12-20,Visakhapatnam,Influenza,8
+2025-12-01,Guntur,Malaria,17
+2025-12-13,Visakhapatnam,Cholera,5
+2025-12-21,Kurnool,Dengue,19
+2025-12-04,Kadapa,Cholera,7
+2025-12-06,Visakhapatnam,Typhoid,20
+2025-12-12,Srikakulam,Typhoid,7
+2025-12-19,Kurnool,Influenza,12
+2025-12-01,Krishna,Typhoid,6
+2025-12-26,Vizianagaram,Dengue,13
+2025-12-17,Srikakulam,Dengue,14
+2025-12-16,Nellore,Dengue,17
+2025-12-12,Krishna,Typhoid,5
+2025-12-17,Prakasam,Dengue,19
+2025-12-04,Anantapur,Typhoid,6
+2025-12-13,West Godavari,Dengue,9
+2025-12-29,Prakasam,Influenza,1
+2025-12-03,Visakhapatnam,Malaria,0
+2025-12-10,Kurnool,Malaria,2
+2025-12-21,West Godavari,Cholera,19
+2025-12-24,East Godavari,Typhoid,1
+2025-12-21,Srikakulam,Typhoid,8
+2025-12-21,Visakhapatnam,Influenza,18
+2025-12-29,Srikakulam,Typhoid,20
+2025-12-03,Krishna,Malaria,17
+2025-12-13,Kadapa,Dengue,2
+2025-12-19,Nellore,Cholera,14
+2025-12-29,Krishna,Dengue,10
+2025-12-14,Chittoor,Influenza,6
+2025-12-28,Krishna,Cholera,16
+2025-12-01,Prakasam,Cholera,11
+2025-12-17,East Godavari,Malaria,3
+2025-12-07,Chittoor,Influenza,1
+2025-12-04,Srikakulam,Dengue,2
+2025-12-18,Guntur,Cholera,12
+2025-12-17,Visakhapatnam,Dengue,14
+2025-12-30,Anantapur,Dengue,2
+2025-12-20,Visakhapatnam,Influenza,5
+2025-12-30,Kurnool,Influenza,16
+2025-12-21,Chittoor,Cholera,16
+2025-12-19,Guntur,Malaria,13
+2025-12-19,East Godavari,Typhoid,6
+2025-12-04,Kadapa,Cholera,9
+2025-12-06,Anantapur,Malaria,15
+2025-12-27,Kurnool,Influenza,6
+2025-12-24,Guntur,Influenza,0
+2025-12-10,Chittoor,Typhoid,17
+2025-12-23,Guntur,Influenza,3
+2025-12-15,Kadapa,Cholera,4
+2025-12-04,Vizianagaram,Influenza,5
+2025-12-29,Vizianagaram,Cholera,19
+2025-12-28,Guntur,Cholera,9
+2025-12-26,Vizianagaram,Dengue,3
+2025-12-23,Prakasam,Cholera,1
+2025-12-23,Anantapur,Malaria,5
+2025-12-07,Prakasam,Dengue,7
+2025-12-07,Nellore,Influenza,0
+2025-12-14,Kurnool,Dengue,11
+2025-12-22,Anantapur,Dengue,9
+2025-12-27,Kurnool,Influenza,9
+2025-12-12,Chittoor,Influenza,4
+2025-12-17,Kurnool,Dengue,11
+2025-12-22,West Godavari,Cholera,12
+2025-12-22,Chittoor,Influenza,2
+2025-12-01,Srikakulam,Cholera,15
+2025-12-26,Kadapa,Dengue,7
+2025-12-06,Krishna,Typhoid,10
+2025-12-20,West Godavari,Dengue,10
+2025-12-28,Krishna,Influenza,16
+2025-12-20,Anantapur,Dengue,19
+2025-12-27,Kadapa,Cholera,0
+2025-12-10,Visakhapatnam,Cholera,13
+2025-12-14,Krishna,Malaria,19
+2025-12-06,Visakhapatnam,Malaria,6
+2025-12-02,Krishna,Malaria,12
+2025-12-05,Prakasam,Dengue,7
+2025-12-26,Kadapa,Cholera,15
+2025-12-09,Vizianagaram,Malaria,10
+2025-12-03,Krishna,Malaria,9
+2025-12-27,Srikakulam,Cholera,18
+2025-12-15,Krishna,Malaria,1
+2025-12-07,West Godavari,Malaria,14
+2025-12-11,Krishna,Influenza,10
+2025-12-29,Srikakulam,Influenza,20
+2025-12-05,Nellore,Influenza,13
+2025-12-10,East Godavari,Malaria,10
+2025-12-21,Krishna,Influenza,19
+2025-12-15,Visakhapatnam,Malaria,19
+2025-12-13,Krishna,Malaria,7
+2025-12-19,Kadapa,Typhoid,8
+2025-12-17,Kurnool,Malaria,1
+2025-12-20,Chittoor,Cholera,17
+2025-12-11,Krishna,Malaria,18
+2025-12-14,Srikakulam,Cholera,9
+2025-12-08,Prakasam,Malaria,7
+2025-12-17,Kurnool,Cholera,8
+2025-12-28,Kurnool,Malaria,13
+2025-12-23,Vizianagaram,Influenza,4
+2025-12-12,Srikakulam,Influenza,2
+2025-12-14,Krishna,Malaria,2
+2025-12-23,Visakhapatnam,Dengue,6
+2025-12-02,Guntur,Typhoid,15
+2025-12-06,Visakhapatnam,Cholera,15
+2025-12-13,Kurnool,Cholera,19
+2025-12-13,Anantapur,Dengue,1
+2025-12-15,East Godavari,Dengue,5
+2025-12-08,Visakhapatnam,Dengue,2
+2025-12-13,Srikakulam,Dengue,17
+2025-12-14,Kurnool,Dengue,3
+2025-12-19,Prakasam,Dengue,0
+2025-12-02,Guntur,Malaria,10
+2025-12-06,Kurnool,Cholera,3
+2025-12-19,Krishna,Malaria,20
+2025-12-16,Guntur,Malaria,19
+2025-12-14,Srikakulam,Cholera,0
+2025-12-07,Chittoor,Dengue,6
+2025-12-18,Kadapa,Dengue,18
+2025-12-11,Prakasam,Influenza,20
+2025-12-12,Srikakulam,Cholera,6
+2025-12-14,Kurnool,Cholera,20
+2025-12-08,Srikakulam,Dengue,16
+2025-12-11,Kurnool,Malaria,9
+2025-12-05,Kurnool,Dengue,0
+2025-12-27,Srikakulam,Dengue,4
+2025-12-25,Guntur,Cholera,9
+2025-12-18,Krishna,Malaria,1
+2025-12-20,Kurnool,Dengue,11
+2025-12-05,Vizianagaram,Typhoid,7
+2025-12-22,Kurnool,Dengue,9
+2025-12-06,Chittoor,Typhoid,18
+2025-12-25,West Godavari,Influenza,0
+2025-12-17,Kadapa,Dengue,10
+2025-12-23,Krishna,Malaria,9
+2025-12-15,Guntur,Dengue,10
+2025-12-27,Krishna,Malaria,4
+2025-12-22,Srikakulam,Typhoid,12
+2025-12-21,Kurnool,Typhoid,12
+2025-12-10,Kurnool,Dengue,11
+2025-12-24,Kurnool,Cholera,18
+2025-12-25,Kurnool,Malaria,2
+2025-12-26,Guntur,Typhoid,8
+2025-12-21,Guntur,Cholera,14
+2025-12-07,Guntur,Influenza,13
+2025-12-01,Chittoor,Typhoid,0
+2025-12-23,West Godavari,Malaria,4
+2025-12-17,Krishna,Dengue,10
+2025-12-29,Srikakulam,Dengue,9
+2025-12-27,Kadapa,Dengue,9
+2025-12-15,East Godavari,Typhoid,20
+2025-12-06,Vizianagaram,Dengue,12
+2025-12-29,Srikakulam,Dengue,19
+2025-12-07,Anantapur,Cholera,17
+2025-12-14,Prakasam,Influenza,11
+2025-12-27,Nellore,Dengue,10
+2025-12-28,Nellore,Cholera,2
+2025-12-27,Chittoor,Malaria,8
+2025-12-15,Guntur,Typhoid,11
+2025-12-09,Guntur,Malaria,2
+2025-12-02,Vizianagaram,Cholera,14
+2025-12-23,Anantapur,Influenza,7
+2025-12-06,Guntur,Dengue,19
+2025-12-17,East Godavari,Typhoid,13
+2025-12-09,Kadapa,Cholera,11
+2025-12-01,Nellore,Typhoid,17
+2025-12-08,Vizianagaram,Cholera,20
+2025-12-15,Kurnool,Cholera,4
+2025-12-13,Krishna,Typhoid,6
+2025-12-10,Srikakulam,Cholera,9
+2025-12-27,Kadapa,Dengue,1
+2025-12-26,Kurnool,Dengue,4
+2025-12-27,East Godavari,Dengue,3
+2025-12-27,Nellore,Influenza,7
+2025-12-06,Nellore,Influenza,15
+2025-12-24,Kurnool,Typhoid,10
+2025-12-09,Vizianagaram,Dengue,5
+2025-12-15,Kadapa,Influenza,4
+2025-12-09,Prakasam,Typhoid,7
+2025-12-07,East Godavari,Influenza,12
+2025-12-26,Visakhapatnam,Dengue,0
+2025-12-08,Vizianagaram,Influenza,13
+2025-12-11,Chittoor,Typhoid,1
+2025-12-18,Srikakulam,Typhoid,19
+2025-12-05,Kurnool,Influenza,5
+2025-12-02,East Godavari,Influenza,8
+2025-12-20,Vizianagaram,Malaria,11
+2025-12-29,East Godavari,Cholera,1
+2025-12-07,Prakasam,Dengue,3
+2025-12-15,Anantapur,Cholera,11
+2025-12-06,East Godavari,Influenza,5
+2025-12-01,Guntur,Dengue,12
+2025-12-03,Vizianagaram,Typhoid,11
+2025-12-26,Prakasam,Influenza,18
+2025-12-21,Nellore,Typhoid,19
+2025-12-25,Anantapur,Typhoid,7
+2025-12-26,Krishna,Cholera,4
+2025-12-26,Guntur,Influenza,2
+2025-12-26,Vizianagaram,Malaria,15
+2025-12-06,East Godavari,Typhoid,15
+2025-12-18,Chittoor,Malaria,15
+2025-12-15,Nellore,Malaria,12
+2025-12-22,East Godavari,Cholera,19
+2025-12-29,Nellore,Malaria,8
+2025-12-25,Krishna,Dengue,8
+2025-12-10,Kurnool,Influenza,4
+2025-12-22,Nellore,Influenza,10
+2025-12-23,West Godavari,Cholera,14
+2025-12-28,Anantapur,Cholera,17
+2025-12-08,Visakhapatnam,Dengue,2
+2025-12-05,Krishna,Typhoid,17
+2025-12-09,East Godavari,Malaria,4
+2025-12-11,West Godavari,Typhoid,15
+2025-12-04,Prakasam,Malaria,15
+2025-12-22,Nellore,Cholera,6
+2025-12-23,Nellore,Typhoid,6
+2025-12-24,Vizianagaram,Typhoid,13
+2025-12-19,Chittoor,Malaria,15
+2025-12-12,Krishna,Influenza,1
+2025-12-01,Kurnool,Malaria,17
+2025-12-07,Guntur,Dengue,19
+2025-12-22,Visakhapatnam,Influenza,1
+2025-12-09,Anantapur,Malaria,1
+2025-12-12,Vizianagaram,Typhoid,13
+2025-12-28,Visakhapatnam,Cholera,17
+2025-12-17,Kurnool,Cholera,10
+2025-12-07,Prakasam,Typhoid,12
+2025-12-26,Kadapa,Typhoid,1
+2025-12-09,Kadapa,Cholera,2
+2025-12-04,Prakasam,Influenza,13
+2025-12-16,Srikakulam,Typhoid,0
+2025-12-02,Srikakulam,Cholera,6
+2025-12-14,Chittoor,Influenza,7
+2025-12-21,Visakhapatnam,Influenza,9
+2025-12-20,Prakasam,Influenza,7
+2025-12-26,Visakhapatnam,Dengue,12
+2025-12-04,Vizianagaram,Influenza,19
+2025-12-03,Visakhapatnam,Typhoid,20
+2025-12-17,Prakasam,Influenza,16
+2025-12-22,Chittoor,Influenza,13
+2025-12-27,Visakhapatnam,Typhoid,20
+2025-12-22,Srikakulam,Typhoid,16
+2025-12-05,East Godavari,Malaria,12
+2025-12-27,West Godavari,Malaria,18
+2025-12-27,Kurnool,Dengue,19
+2025-12-16,Kurnool,Typhoid,16
+2025-12-03,Nellore,Cholera,0
+2025-12-17,Prakasam,Influenza,11
+2025-12-07,West Godavari,Influenza,19
+2025-12-26,Chittoor,Cholera,19
+2025-12-16,Prakasam,Malaria,12
+2025-12-01,Vizianagaram,Cholera,18
+2025-12-15,Prakasam,Influenza,1
+2025-12-12,Chittoor,Influenza,14
+2025-12-24,Anantapur,Cholera,8
+2025-12-25,Anantapur,Dengue,7
+2025-12-21,Krishna,Cholera,8
+2025-12-18,Visakhapatnam,Influenza,7
+2025-12-28,Kadapa,Dengue,4
+2025-12-04,Chittoor,Influenza,11
+2025-12-18,Nellore,Influenza,9
+2025-12-20,Kadapa,Cholera,3
+2025-12-23,Kurnool,Typhoid,3
+2025-12-26,Kadapa,Malaria,4
+2025-12-14,East Godavari,Dengue,10
+2025-12-16,Vizianagaram,Influenza,12
+2025-12-13,Prakasam,Influenza,9
+2025-12-09,Anantapur,Typhoid,17
+2025-12-20,East Godavari,Cholera,19
+2025-12-02,Krishna,Malaria,15
+2025-12-01,Visakhapatnam,Dengue,1
+2025-12-25,West Godavari,Malaria,12
+2025-12-05,Chittoor,Influenza,1
+2025-12-09,Guntur,Malaria,16
+2025-12-25,Kurnool,Typhoid,6
+2025-12-07,Visakhapatnam,Typhoid,17
+2025-12-08,West Godavari,Dengue,7
+2025-12-21,Visakhapatnam,Malaria,19
+2025-12-07,Chittoor,Malaria,12
+2025-12-27,West Godavari,Typhoid,4
+2025-12-05,Kadapa,Dengue,6
+2025-12-15,Vizianagaram,Dengue,19
+2025-12-06,Srikakulam,Malaria,15
+2025-12-29,Kadapa,Influenza,17
+2025-12-07,Vizianagaram,Dengue,0
+2025-12-29,Nellore,Dengue,2
+2025-12-18,Vizianagaram,Typhoid,2
+2025-12-26,Nellore,Typhoid,12
+2025-12-04,Visakhapatnam,Typhoid,3
+2025-12-15,Visakhapatnam,Malaria,16
+2025-12-17,Krishna,Cholera,10
+2025-12-03,Anantapur,Typhoid,0
+2025-12-15,Vizianagaram,Typhoid,10
+2025-12-03,East Godavari,Typhoid,6
+2025-12-17,Kadapa,Influenza,20
+2025-12-20,Anantapur,Malaria,6
+2025-12-13,Chittoor,Cholera,20
+2025-12-24,Chittoor,Typhoid,0
+2025-12-05,Visakhapatnam,Influenza,14
+2025-12-05,East Godavari,Malaria,4
+2025-12-30,Vizianagaram,Influenza,13
+2025-12-24,Srikakulam,Typhoid,3
+2025-12-17,West Godavari,Malaria,4
+2025-12-14,Nellore,Dengue,17
+2025-12-10,Kadapa,Cholera,18
+2025-12-11,Vizianagaram,Malaria,17
+2025-12-16,East Godavari,Dengue,1
+2025-12-22,Nellore,Influenza,12
+2025-12-02,Vizianagaram,Cholera,16
+2025-12-22,Visakhapatnam,Influenza,12
+2025-12-24,Kadapa,Typhoid,5
+2025-12-05,West Godavari,Cholera,3
+2025-12-23,Krishna,Cholera,8
+2025-12-06,Nellore,Malaria,13
+2025-12-22,Visakhapatnam,Influenza,20
+2025-12-17,East Godavari,Cholera,9
+2025-12-09,Nellore,Malaria,8
+2025-12-25,Chittoor,Influenza,13
+2025-12-05,Kurnool,Dengue,3
+2025-12-27,Krishna,Cholera,20
+2025-12-21,Krishna,Influenza,6
+2025-12-28,West Godavari,Dengue,1
+2025-12-25,Prakasam,Dengue,2
+2025-12-15,Anantapur,Cholera,8
+2025-12-10,Chittoor,Typhoid,2
+2025-12-20,Krishna,Influenza,15
+2025-12-04,Kadapa,Malaria,17
+2025-12-21,Kadapa,Cholera,8
+2025-12-09,West Godavari,Influenza,17
+2025-12-28,Prakasam,Cholera,12
+2025-12-17,Srikakulam,Typhoid,5
+2025-12-07,Kurnool,Malaria,2
+2025-12-03,Krishna,Malaria,7
+2025-12-30,Vizianagaram,Cholera,10
+2025-12-23,Chittoor,Dengue,6
+2025-12-07,Kadapa,Influenza,2
+2025-12-01,Nellore,Malaria,14
+2025-12-30,Anantapur,Malaria,8
+2025-12-20,Srikakulam,Malaria,5
+2025-12-15,Chittoor,Malaria,2
+2025-12-02,Anantapur,Dengue,20
+2025-12-06,West Godavari,Cholera,12
+2025-12-21,Krishna,Cholera,11
+2025-12-12,Vizianagaram,Dengue,15
+2025-12-01,East Godavari,Malaria,10
+2025-12-21,Kurnool,Malaria,18
+2025-12-07,Kurnool,Malaria,3
+2025-12-18,Krishna,Cholera,13
+2025-12-01,Kadapa,Typhoid,5
+2025-12-03,Kurnool,Typhoid,18
+2025-12-20,Prakasam,Typhoid,12
+2025-12-19,Nellore,Typhoid,16
+2025-12-10,Kurnool,Malaria,15
+2025-12-26,Kurnool,Malaria,1
+2025-12-06,Visakhapatnam,Typhoid,14
+2025-12-25,Chittoor,Typhoid,13
+2025-12-06,Krishna,Cholera,17
+2025-12-25,Prakasam,Malaria,20
+2025-12-10,West Godavari,Malaria,18
+2025-12-11,Srikakulam,Malaria,20
+2025-12-17,Prakasam,Malaria,11
+2025-12-15,Guntur,Influenza,9
+2025-12-05,Kadapa,Cholera,14
+2025-12-10,Kurnool,Dengue,13
+2025-12-05,Anantapur,Malaria,4
+2025-12-16,East Godavari,Typhoid,3
+2025-12-25,Anantapur,Cholera,10
+2025-12-08,Prakasam,Malaria,20
+2025-12-04,Prakasam,Typhoid,8
+2025-12-06,Prakasam,Dengue,8
+2025-12-02,Nellore,Malaria,13
+2025-12-01,Prakasam,Influenza,0
+2025-12-06,Srikakulam,Cholera,9
+2025-12-26,Anantapur,Malaria,6
+2025-12-18,West Godavari,Typhoid,3
+2025-12-30,East Godavari,Influenza,7
+2025-12-26,Visakhapatnam,Dengue,15
+2025-12-21,Chittoor,Cholera,5
+2025-12-19,Kurnool,Cholera,8
+2025-12-21,Anantapur,Typhoid,19
+2025-12-12,Kurnool,Influenza,6
+2025-12-17,Srikakulam,Influenza,0
+2025-12-24,Guntur,Malaria,14
+2025-12-20,Guntur,Malaria,14
+2025-12-28,Chittoor,Typhoid,6
+2025-12-21,Chittoor,Cholera,8
+2025-12-19,East Godavari,Dengue,15
+2025-12-21,Anantapur,Influenza,10
+2025-12-03,Nellore,Dengue,0
+2025-12-11,Krishna,Dengue,20
+2025-12-07,Kurnool,Influenza,12
+2025-12-10,Guntur,Typhoid,8
+2025-12-10,Prakasam,Cholera,17
+2025-12-20,East Godavari,Typhoid,17
+2025-12-06,Prakasam,Malaria,12
+2025-12-25,Visakhapatnam,Dengue,20
+2025-12-19,West Godavari,Cholera,4
+2025-12-14,Guntur,Malaria,3
+2025-12-19,Kadapa,Dengue,11
+2025-12-16,West Godavari,Typhoid,5
+2025-12-25,Anantapur,Typhoid,8
+2025-12-30,Kurnool,Typhoid,3
+2025-12-24,Anantapur,Typhoid,16
+2025-12-11,Kadapa,Typhoid,15
+2025-12-27,Visakhapatnam,Malaria,7
+2025-12-19,Srikakulam,Influenza,2
+2025-12-05,West Godavari,Influenza,18
+2025-12-08,Krishna,Typhoid,9
+2025-12-24,Anantapur,Cholera,0
+2025-12-12,Kurnool,Influenza,9
+2025-12-16,Anantapur,Malaria,15
+2025-12-22,Visakhapatnam,Dengue,6
+2025-12-01,West Godavari,Influenza,20
+2025-12-12,West Godavari,Typhoid,19
+2025-12-01,Srikakulam,Dengue,19
+2025-12-07,Vizianagaram,Typhoid,20
+2025-12-20,Srikakulam,Cholera,11
+2025-12-12,East Godavari,Dengue,16
+2025-12-03,Guntur,Typhoid,17
+2025-12-06,Visakhapatnam,Influenza,11
+2025-12-25,Krishna,Cholera,13
+2025-12-09,Srikakulam,Dengue,0
+2025-12-09,Visakhapatnam,Cholera,6
+2025-12-21,West Godavari,Dengue,2
+2025-12-26,Visakhapatnam,Influenza,0
+2025-12-01,Chittoor,Influenza,5
+2025-12-26,Kadapa,Cholera,12
+2025-12-16,Chittoor,Influenza,0
+2025-12-01,Vizianagaram,Dengue,9
+2025-12-02,Visakhapatnam,Influenza,5
+2025-12-28,Chittoor,Dengue,8
+2025-12-08,Prakasam,Cholera,18
+2025-12-18,Krishna,Cholera,15
+2025-12-24,Vizianagaram,Dengue,4
+2025-12-04,Vizianagaram,Dengue,1
+2025-12-09,Kadapa,Cholera,11
+2025-12-07,Visakhapatnam,Dengue,14
+2025-12-06,Chittoor,Influenza,15
+2025-12-30,Guntur,Malaria,9
+2025-12-15,East Godavari,Cholera,13
+2025-12-03,West Godavari,Cholera,17
+2025-12-01,West Godavari,Dengue,18
+2025-12-20,Anantapur,Malaria,8
+2025-12-26,Chittoor,Dengue,4
+2025-12-25,Chittoor,Malaria,8
+2025-12-08,Vizianagaram,Dengue,10
+2025-12-05,West Godavari,Cholera,14
+2025-12-25,Visakhapatnam,Influenza,14
+2025-12-21,Visakhapatnam,Cholera,18
+2025-12-09,West Godavari,Malaria,6
+2025-12-17,Prakasam,Typhoid,17
+2025-12-23,Visakhapatnam,Dengue,12
+2025-12-03,Vizianagaram,Typhoid,7
+2025-12-19,Visakhapatnam,Influenza,8
+2025-12-29,Visakhapatnam,Influenza,5
+2025-12-17,Kurnool,Influenza,1
+2025-12-25,Kadapa,Cholera,0
+2025-12-23,Krishna,Cholera,15
+2025-12-10,Prakasam,Influenza,12
+2025-12-06,East Godavari,Typhoid,5
+2025-12-11,Nellore,Cholera,18
+2025-12-18,Krishna,Typhoid,19
+2025-12-11,Visakhapatnam,Malaria,20
+2025-12-12,Chittoor,Typhoid,0
+2025-12-25,Kadapa,Malaria,6
+2025-12-24,Visakhapatnam,Cholera,17
+2025-12-07,Nellore,Malaria,7
+2025-12-14,Kadapa,Dengue,15
+2025-12-30,Krishna,Dengue,10
+2025-12-09,Anantapur,Cholera,1
+2025-12-14,West Godavari,Influenza,18
+2025-12-14,Nellore,Dengue,0
+2025-12-20,Kurnool,Influenza,4
+2025-12-25,Kurnool,Malaria,1
+2025-12-18,Srikakulam,Typhoid,19
+2025-12-22,Visakhapatnam,Cholera,16
+2025-12-20,Visakhapatnam,Influenza,4
+2025-12-02,Kurnool,Cholera,1
+2025-12-20,Kadapa,Typhoid,0
+2025-12-06,Krishna,Cholera,12
+2025-12-24,Krishna,Malaria,6
+2025-12-27,Nellore,Malaria,13
+2025-12-21,Kurnool,Cholera,8
+2025-12-08,Vizianagaram,Malaria,15
+2025-12-23,Guntur,Cholera,16
+2025-12-20,Vizianagaram,Influenza,19
+2025-12-29,East Godavari,Influenza,9
+2025-12-10,Vizianagaram,Influenza,10
+2025-12-05,Anantapur,Dengue,13
+2025-12-13,West Godavari,Cholera,0
+2025-12-10,Anantapur,Cholera,1
+2025-12-26,West Godavari,Cholera,1
+2025-12-19,Krishna,Dengue,19
+2025-12-05,Kadapa,Influenza,7
+2025-12-27,Nellore,Malaria,11
+2025-12-21,East Godavari,Typhoid,9
+2025-12-24,Nellore,Malaria,17
+2025-12-19,Kurnool,Influenza,10
+2025-12-26,Visakhapatnam,Dengue,3
+2025-12-09,Kadapa,Cholera,4
+2025-12-08,Krishna,Cholera,14
+2025-12-14,Kadapa,Typhoid,16
+2025-12-17,Visakhapatnam,Typhoid,16
+2025-12-12,Visakhapatnam,Cholera,17
+2025-12-13,East Godavari,Dengue,12
+2025-12-17,Vizianagaram,Malaria,7
+2025-12-28,Prakasam,Cholera,11
+2025-12-21,Kadapa,Cholera,3
+2025-12-01,Chittoor,Typhoid,9
+2025-12-19,Nellore,Dengue,1
+2025-12-16,Prakasam,Influenza,2
+2025-12-06,Prakasam,Cholera,20
+2025-12-23,Guntur,Cholera,11
+2025-12-27,Prakasam,Influenza,10
+2025-12-15,Guntur,Influenza,16
+2025-12-30,Visakhapatnam,Typhoid,3
+2025-12-28,West Godavari,Dengue,4
+2025-12-07,West Godavari,Influenza,11
+2025-12-23,Anantapur,Dengue,1
+2025-12-06,Kadapa,Dengue,20
+2025-12-07,Nellore,Cholera,19
+2025-12-07,West Godavari,Cholera,18
+2025-12-29,Prakasam,Typhoid,15
+2025-12-05,Kurnool,Cholera,11
+2025-12-02,Kadapa,Typhoid,2
+2025-12-26,Kurnool,Influenza,15
+2025-12-26,Guntur,Malaria,7
+2025-12-14,Kurnool,Influenza,1
+2025-12-23,Kadapa,Typhoid,6
+2025-12-19,East Godavari,Cholera,15
+2025-12-28,Srikakulam,Influenza,18
+2025-12-20,Vizianagaram,Dengue,17
+2025-12-06,Srikakulam,Malaria,16
+2025-12-29,Anantapur,Malaria,20
+2025-12-03,Chittoor,Typhoid,19
+2025-12-16,Anantapur,Typhoid,7
+2025-12-12,Srikakulam,Influenza,2
+2025-12-15,Kurnool,Cholera,5
+2025-12-28,Nellore,Cholera,5
+2025-12-19,Visakhapatnam,Malaria,2
+2025-12-19,Vizianagaram,Influenza,12
+2025-12-30,East Godavari,Influenza,6
+2025-12-05,Nellore,Influenza,10
+2025-12-14,Chittoor,Dengue,12
+2025-12-26,Vizianagaram,Cholera,15
+2025-12-24,Kurnool,Typhoid,0
+2025-12-09,Prakasam,Malaria,11
+2025-12-22,Visakhapatnam,Cholera,3
+2025-12-19,Visakhapatnam,Dengue,3
+2025-12-12,Srikakulam,Influenza,6
+2025-12-07,East Godavari,Influenza,11
+2025-12-29,Chittoor,Influenza,17
+2025-12-02,Chittoor,Typhoid,17
+2025-12-29,Kurnool,Influenza,8
+2025-12-27,West Godavari,Malaria,6
+2025-12-25,Guntur,Malaria,13
+2025-12-21,Kadapa,Typhoid,15
+2025-12-23,Kurnool,Influenza,8
+2025-12-03,Srikakulam,Malaria,9
+2025-12-25,Nellore,Typhoid,13
+2025-12-02,Anantapur,Influenza,2
+2025-12-26,Guntur,Dengue,7
+2025-12-13,Vizianagaram,Typhoid,0
+2025-12-14,East Godavari,Dengue,1
+2025-12-04,Visakhapatnam,Dengue,9
+2025-12-24,Nellore,Dengue,0
+2025-12-06,Anantapur,Influenza,7
+2025-12-09,East Godavari,Malaria,7
+2025-12-17,Kurnool,Cholera,11
+2025-12-02,Kurnool,Typhoid,8
+2025-12-05,Anantapur,Dengue,16
+2025-12-23,Krishna,Malaria,16
+2025-12-06,Nellore,Typhoid,13
+2025-12-30,Guntur,Typhoid,13
+2025-12-25,Anantapur,Influenza,3
+2025-12-30,East Godavari,Typhoid,20
+2025-12-03,Srikakulam,Dengue,5
+2025-12-09,Chittoor,Cholera,16
+2025-12-02,Guntur,Malaria,8
+2025-12-20,Srikakulam,Dengue,20
+2025-12-23,Chittoor,Dengue,9
+2025-12-17,Srikakulam,Malaria,16
+2025-12-01,West Godavari,Cholera,1
+2025-12-03,Chittoor,Typhoid,18
+2025-12-21,Kurnool,Malaria,3
+2025-12-02,Vizianagaram,Cholera,12
+2025-12-07,Srikakulam,Cholera,13
+2025-12-29,Guntur,Typhoid,17
+2025-12-01,Visakhapatnam,Typhoid,20
+2025-12-08,Kurnool,Malaria,15
+2025-12-03,West Godavari,Typhoid,15
+2025-12-21,Visakhapatnam,Malaria,0
+2025-12-01,Krishna,Typhoid,9
+2025-12-06,Krishna,Cholera,6
+2025-12-17,Visakhapatnam,Typhoid,8
+2025-12-21,Visakhapatnam,Dengue,15
+2025-12-15,Nellore,Influenza,0
+2025-12-05,Prakasam,Typhoid,5
+2025-12-12,Prakasam,Dengue,12
+2025-12-16,Kurnool,Dengue,15
+2025-12-18,Srikakulam,Influenza,16
+2025-12-27,Kadapa,Dengue,16
+2025-12-03,Prakasam,Typhoid,6
+2025-12-10,Visakhapatnam,Dengue,16
+2025-12-17,Nellore,Typhoid,1
+2025-12-17,Srikakulam,Cholera,8
+2025-12-24,Nellore,Cholera,10
+2025-12-24,Kurnool,Influenza,13
+2025-12-07,Guntur,Dengue,15
+2025-12-08,Nellore,Cholera,0
+2025-12-28,Guntur,Cholera,9
+2025-12-13,Srikakulam,Cholera,13
+2025-12-02,Guntur,Influenza,10
+2025-12-11,West Godavari,Influenza,1
+2025-12-30,Kurnool,Influenza,10
+2025-12-20,Visakhapatnam,Typhoid,17
+2025-12-02,West Godavari,Cholera,11
+2025-12-24,West Godavari,Malaria,13
+2025-12-13,Kadapa,Dengue,10
+2025-12-30,West Godavari,Malaria,10
+2025-12-16,Krishna,Cholera,7
+2025-12-04,Krishna,Cholera,14
+2025-12-03,Chittoor,Typhoid,13
+2025-12-09,Kurnool,Dengue,19
+2025-12-16,East Godavari,Dengue,9
+2025-12-28,Kurnool,Influenza,15
+2025-12-13,Guntur,Influenza,18
+2025-12-30,Nellore,Dengue,7
+2025-12-23,Srikakulam,Malaria,8
+2025-12-09,Anantapur,Influenza,0
+2025-12-14,Prakasam,Cholera,7
+2025-12-21,Kurnool,Cholera,17
+2025-12-11,Krishna,Cholera,4
+2025-12-13,Nellore,Dengue,19
+2025-12-03,Krishna,Cholera,20
+2025-12-30,East Godavari,Cholera,10
+2025-12-04,Prakasam,Dengue,19
+2025-12-24,Srikakulam,Influenza,10
+2025-12-29,Srikakulam,Dengue,9
+2025-12-28,Kadapa,Typhoid,7
+2025-12-26,Kadapa,Malaria,13
+2025-12-14,Kadapa,Malaria,14
+2025-12-22,Nellore,Dengue,6
+2025-12-27,Vizianagaram,Dengue,7
+2025-12-15,Chittoor,Malaria,6
+2025-12-10,Srikakulam,Influenza,18
+2025-12-05,Visakhapatnam,Influenza,6
+2025-12-02,Vizianagaram,Influenza,2
+2025-12-19,Vizianagaram,Typhoid,9
+2025-12-29,Kurnool,Cholera,9
+2025-12-22,East Godavari,Dengue,0
+2025-12-01,Nellore,Influenza,19
+2025-12-14,Kadapa,Dengue,1
+2025-12-11,West Godavari,Dengue,13
+2025-12-08,Anantapur,Malaria,16
+2025-12-27,Srikakulam,Malaria,9
+2025-12-07,Srikakulam,Influenza,2
+2025-12-19,Prakasam,Dengue,8
+2025-12-07,Krishna,Influenza,17
+2025-12-13,Krishna,Malaria,0
+2025-12-28,Vizianagaram,Typhoid,18
+2025-12-05,Vizianagaram,Malaria,9
+2025-12-27,Kadapa,Typhoid,15
+2025-12-11,Kurnool,Typhoid,12
+2025-12-18,Vizianagaram,Cholera,14
+2025-12-04,Guntur,Typhoid,8
+2025-12-28,Prakasam,Influenza,6
+2025-12-28,East Godavari,Malaria,15
+2025-12-22,Prakasam,Typhoid,5
+2025-12-20,Chittoor,Influenza,1
+2025-12-13,Visakhapatnam,Cholera,10
+2025-12-20,Anantapur,Cholera,0
+2025-12-01,Srikakulam,Typhoid,2
+2025-12-20,Krishna,Cholera,2
+2025-12-15,Chittoor,Malaria,0
+2025-12-25,Nellore,Malaria,15
+2025-12-02,West Godavari,Cholera,7
+2025-12-27,Krishna,Influenza,6
+2025-12-06,Vizianagaram,Dengue,13
+2025-12-01,Kurnool,Influenza,10
+2025-12-16,Prakasam,Cholera,12
+2025-12-01,Kurnool,Cholera,17
+2025-12-24,Prakasam,Malaria,9
+2025-12-26,Srikakulam,Dengue,17
+2025-12-02,Krishna,Influenza,12
+2025-12-03,Vizianagaram,Dengue,8
+2025-12-22,Visakhapatnam,Dengue,13
+2025-12-28,Chittoor,Influenza,5
+2025-12-06,West Godavari,Influenza,13
+2025-12-25,Kurnool,Malaria,12
+2025-12-08,Chittoor,Typhoid,19
+2025-12-27,Anantapur,Malaria,6
+2025-12-20,Srikakulam,Typhoid,13
+2025-12-23,Kurnool,Typhoid,9
+2025-12-14,Kurnool,Influenza,2
+2025-12-28,Chittoor,Malaria,14
+2025-12-06,Vizianagaram,Cholera,11
+2025-12-05,Vizianagaram,Cholera,6
+2025-12-06,Krishna,Typhoid,4
+2025-12-17,Nellore,Malaria,0
+2025-12-17,Kurnool,Influenza,0
+2025-12-21,Prakasam,Typhoid,0
+2025-12-22,Kadapa,Typhoid,15
+2025-12-27,East Godavari,Influenza,8
+2025-12-03,Nellore,Cholera,20
+2025-12-01,Krishna,Dengue,1
+2025-12-21,West Godavari,Malaria,2
+2025-12-19,Guntur,Malaria,18
+2025-12-27,Srikakulam,Influenza,5
+2025-12-25,Vizianagaram,Dengue,13
+2025-12-15,Kurnool,Malaria,16
+2025-12-24,Vizianagaram,Influenza,3
+2025-12-19,Chittoor,Typhoid,16
+2025-12-05,Krishna,Influenza,0
+2025-12-09,Kadapa,Malaria,9
+2025-12-02,East Godavari,Dengue,6
+2025-12-08,Anantapur,Influenza,8
+2025-12-08,Chittoor,Cholera,12
+2025-12-15,Kurnool,Cholera,7
+2025-12-18,Krishna,Malaria,9
+2025-12-07,Krishna,Cholera,20
+2025-12-28,Prakasam,Cholera,6
+2025-12-18,East Godavari,Dengue,19
+2025-12-10,Guntur,Dengue,9
+2025-12-25,Anantapur,Typhoid,3
+2025-12-09,Guntur,Cholera,19
+2025-12-24,Prakasam,Dengue,5
+2025-12-01,Anantapur,Malaria,8
+2025-12-16,East Godavari,Dengue,0
+2025-12-16,Guntur,Cholera,14
+2025-12-21,Prakasam,Malaria,10
+2025-12-09,Chittoor,Cholera,18
+2025-12-18,Prakasam,Cholera,17
+2025-12-06,Guntur,Dengue,3
+2025-12-30,Nellore,Influenza,3
+2025-12-14,Srikakulam,Cholera,8
+2025-12-23,Krishna,Typhoid,14
+2025-12-06,Chittoor,Typhoid,4
+2025-12-24,Kadapa,Typhoid,3
+2025-12-15,Kadapa,Malaria,12
+2025-12-08,Prakasam,Typhoid,2
+2025-12-17,Vizianagaram,Malaria,10
+2025-12-29,Srikakulam,Malaria,10
+2025-12-11,East Godavari,Malaria,18
+2025-12-15,East Godavari,Malaria,6
+2025-12-18,Anantapur,Dengue,9
+2025-12-15,Guntur,Influenza,5
+2025-12-14,Prakasam,Malaria,0
+2025-12-23,Kadapa,Cholera,6
+2025-12-30,Kurnool,Dengue,0
+2025-12-19,Chittoor,Typhoid,13
+2025-12-22,Anantapur,Influenza,3
+2025-12-13,Vizianagaram,Malaria,4
+2025-12-28,Nellore,Malaria,20
+2025-12-11,Visakhapatnam,Influenza,16
+2025-12-17,Krishna,Malaria,19
+2025-12-29,Krishna,Influenza,12
+2025-12-27,West Godavari,Influenza,20
+2025-12-18,Visakhapatnam,Dengue,17
+2025-12-30,Srikakulam,Dengue,10
+2025-12-25,Nellore,Malaria,4
+2025-12-08,Prakasam,Cholera,15
+2025-12-05,West Godavari,Dengue,6
+2025-12-16,West Godavari,Typhoid,11
+2025-12-20,Kurnool,Cholera,16
+2025-12-23,West Godavari,Typhoid,0
+2025-12-25,Krishna,Typhoid,9
+2025-12-19,Anantapur,Typhoid,1
+2025-12-03,Guntur,Typhoid,17
+2025-12-07,Guntur,Cholera,20
+2025-12-04,Anantapur,Cholera,2
+2025-12-13,Visakhapatnam,Dengue,17
+2025-12-04,Guntur,Malaria,19
+2025-12-04,Krishna,Malaria,2
+2025-12-30,Kurnool,Dengue,14
+2025-12-25,Srikakulam,Typhoid,9
+2025-12-17,Nellore,Typhoid,2
+2025-12-25,Prakasam,Dengue,8
+2025-12-12,East Godavari,Dengue,13
+2025-12-11,West Godavari,Dengue,20
+2025-12-19,Nellore,Influenza,6
+2025-12-30,Visakhapatnam,Malaria,2
+2025-12-20,Visakhapatnam,Typhoid,0
+2025-12-12,Krishna,Typhoid,12
+2025-12-02,Guntur,Dengue,16
+2025-12-19,Visakhapatnam,Typhoid,19
+2025-12-29,Guntur,Influenza,2
+2025-12-14,Prakasam,Malaria,10
+2025-12-27,Guntur,Malaria,12
+2025-12-26,Srikakulam,Typhoid,16
+2025-12-12,East Godavari,Dengue,2
+2025-12-09,Guntur,Influenza,3
+2025-12-24,Vizianagaram,Cholera,11
+2025-12-05,Chittoor,Malaria,12
+2025-12-16,Prakasam,Typhoid,16
+2025-12-22,Guntur,Dengue,12
+2025-12-06,Guntur,Typhoid,12
+2025-12-18,Krishna,Malaria,13
+2025-12-28,Nellore,Cholera,19
+2025-12-09,Kurnool,Influenza,0
+2025-12-27,Guntur,Influenza,16
+2025-12-07,Kurnool,Influenza,7
+2025-12-15,Krishna,Typhoid,13
+2025-12-17,Kurnool,Dengue,6
+2025-12-26,Krishna,Malaria,7
+2025-12-25,West Godavari,Cholera,19
+2025-12-18,Anantapur,Cholera,11
+2025-12-09,Kadapa,Dengue,4
+2025-12-07,Guntur,Malaria,5
+2025-12-17,Chittoor,Cholera,2
+2025-12-09,Guntur,Dengue,8
+2025-12-01,Nellore,Malaria,16
+2025-12-24,Kurnool,Dengue,19
+2025-12-06,Kurnool,Influenza,10
+2025-12-05,Nellore,Typhoid,18
+2025-12-29,West Godavari,Dengue,18
+2025-12-03,Kadapa,Cholera,3
+2025-12-17,Kadapa,Typhoid,9
+2025-12-22,East Godavari,Cholera,3
+2025-12-13,Visakhapatnam,Cholera,10
+2025-12-02,Anantapur,Dengue,20
+2025-12-12,Guntur,Influenza,19
+2025-12-25,Prakasam,Influenza,19
+2025-12-09,Srikakulam,Malaria,8
+2025-12-19,Srikakulam,Typhoid,0
+2025-12-08,Krishna,Dengue,10
+2025-12-21,Krishna,Typhoid,8
+2025-12-26,Anantapur,Influenza,13
+2025-12-16,Kurnool,Typhoid,15
+2025-12-20,East Godavari,Dengue,2
+2025-12-02,Srikakulam,Typhoid,17
+2025-12-30,Krishna,Cholera,5
+2025-12-23,Srikakulam,Dengue,3
+2025-12-04,Visakhapatnam,Dengue,17
+2025-12-10,Nellore,Influenza,12
+2025-12-21,East Godavari,Malaria,0
+2025-12-25,Chittoor,Cholera,17
+2025-12-06,Kadapa,Influenza,14
+2025-12-19,Prakasam,Dengue,5
+2025-12-27,East Godavari,Malaria,4
+2025-12-05,Nellore,Dengue,15
+2025-12-12,Krishna,Dengue,12
+2025-12-28,West Godavari,Dengue,20
+2025-12-26,Prakasam,Dengue,20
+2025-12-13,Kadapa,Cholera,8
+2025-12-08,East Godavari,Malaria,14
+2025-12-12,East Godavari,Cholera,0
+2025-12-01,Krishna,Dengue,6
+2025-12-30,Visakhapatnam,Influenza,19
+2025-12-04,Srikakulam,Typhoid,7
+2025-12-29,Visakhapatnam,Typhoid,10
+2025-12-07,Kadapa,Influenza,8
+2025-12-12,Kurnool,Cholera,5
+2025-12-21,Kadapa,Cholera,16
+2025-12-01,Srikakulam,Influenza,17
+2025-12-09,Guntur,Cholera,20
+2025-12-21,Anantapur,Influenza,17
+2025-12-10,Krishna,Malaria,7
+2025-12-01,Guntur,Dengue,7
+2025-12-19,Guntur,Malaria,6
+2025-12-24,Nellore,Malaria,6
+2025-12-08,Prakasam,Dengue,11
+2025-12-03,Srikakulam,Typhoid,14
+2025-12-02,Guntur,Dengue,1
+2025-12-21,Anantapur,Dengue,20
+2025-12-18,Nellore,Malaria,10
+2025-12-02,West Godavari,Influenza,18
+2025-12-24,West Godavari,Dengue,15
+2025-12-23,Visakhapatnam,Typhoid,12
+2025-12-24,Nellore,Malaria,0
+2025-12-25,Srikakulam,Malaria,19
+2025-12-28,Kadapa,Influenza,0
+2025-12-30,Prakasam,Cholera,2
+2025-12-04,Guntur,Cholera,12
+2025-12-14,Chittoor,Influenza,15
+2025-12-21,Krishna,Typhoid,4
+2025-12-25,Visakhapatnam,Malaria,13
+2025-12-09,East Godavari,Dengue,10
+2025-12-16,Kadapa,Malaria,10
+2025-12-21,Kadapa,Typhoid,19
+2025-12-05,Chittoor,Typhoid,13
+2025-12-07,Nellore,Malaria,11
+2025-12-25,Anantapur,Cholera,16
+2025-12-14,Prakasam,Influenza,11
+2025-12-30,East Godavari,Typhoid,4
+2025-12-05,Anantapur,Typhoid,4
+2025-12-25,Prakasam,Malaria,2
+2025-12-24,Srikakulam,Influenza,1
+2025-12-04,East Godavari,Influenza,15
+2025-12-10,East Godavari,Influenza,15
+2025-12-21,Kurnool,Cholera,7
+2025-12-16,Kurnool,Malaria,12
+2025-12-28,Chittoor,Influenza,16
+2025-12-04,Kadapa,Influenza,20
+2025-12-26,Kurnool,Typhoid,18
+2025-12-22,Kurnool,Malaria,18
+2025-12-17,Nellore,Influenza,8
+2025-12-15,Kurnool,Cholera,5
+2025-12-20,Visakhapatnam,Influenza,11
+2025-12-18,Visakhapatnam,Dengue,19
+2025-12-02,Vizianagaram,Influenza,2
+2025-12-27,Srikakulam,Typhoid,8
+2025-12-23,Vizianagaram,Influenza,2
+2025-12-15,Guntur,Malaria,17
+2025-12-13,Vizianagaram,Malaria,14
+2025-12-03,Guntur,Influenza,0
+2025-12-16,Krishna,Cholera,8
+2025-12-02,Guntur,Influenza,19
+2025-12-14,Visakhapatnam,Malaria,5
+2025-12-10,Krishna,Cholera,13
+2025-12-13,Nellore,Dengue,3
+2025-12-03,Prakasam,Dengue,10
+2025-12-18,Chittoor,Influenza,1
+2025-12-17,Chittoor,Dengue,0
+2025-12-14,Prakasam,Malaria,10
+2025-12-13,Prakasam,Dengue,12

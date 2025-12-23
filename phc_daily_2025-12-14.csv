@@ -1,0 +1,36 @@
+District,PHC_Name,Disease,Report_Date,No_of_Cases,Population,Remarks
+Guntur,PHC Guntur 1,Dengue,2025-12-14,92,40646,Check sanitation
+Guntur,PHC Guntur 1,Malaria,2025-12-14,41,38650,Check sanitation
+Guntur,PHC Guntur 1,Influenza,2025-12-14,3,47403,Check sanitation
+Guntur,PHC Guntur 1,Cholera,2025-12-14,72,73238,Increase testing
+Guntur,PHC Guntur 1,Typhoid,2025-12-14,66,32913,Normal
+Guntur,PHC Guntur 2,Dengue,2025-12-14,5,60074,Increase testing
+Guntur,PHC Guntur 2,Malaria,2025-12-14,97,48366,Increase testing
+Guntur,PHC Guntur 2,Influenza,2025-12-14,73,40270,Increase testing
+Guntur,PHC Guntur 2,Cholera,2025-12-14,14,77551,Check sanitation
+Guntur,PHC Guntur 2,Typhoid,2025-12-14,92,27458,Increase testing
+Krishna,PHC Vijayawada,Dengue,2025-12-14,85,55668,Normal
+Krishna,PHC Vijayawada,Malaria,2025-12-14,6,25321,Monitor
+Krishna,PHC Vijayawada,Influenza,2025-12-14,61,29525,Check sanitation
+Krishna,PHC Vijayawada,Cholera,2025-12-14,28,72619,Check sanitation
+Krishna,PHC Vijayawada,Typhoid,2025-12-14,96,56677,Monitor
+Krishna,PHC Nuzvid,Dengue,2025-12-14,61,63609,Normal
+Krishna,PHC Nuzvid,Malaria,2025-12-14,100,37352,Normal
+Krishna,PHC Nuzvid,Influenza,2025-12-14,35,41361,Normal
+Krishna,PHC Nuzvid,Cholera,2025-12-14,1,26733,Check sanitation
+Krishna,PHC Nuzvid,Typhoid,2025-12-14,64,37951,Check sanitation
+Vizag,PHC Visakhapatnam,Dengue,2025-12-14,70,74184,Normal
+Vizag,PHC Visakhapatnam,Malaria,2025-12-14,43,71267,Monitor
+Vizag,PHC Visakhapatnam,Influenza,2025-12-14,41,68266,Normal
+Vizag,PHC Visakhapatnam,Cholera,2025-12-14,31,56716,Monitor
+Vizag,PHC Visakhapatnam,Typhoid,2025-12-14,34,41117,Normal
+Prakasam,PHC Ongole,Dengue,2025-12-14,96,71893,Increase testing
+Prakasam,PHC Ongole,Malaria,2025-12-14,10,20855,Increase testing
+Prakasam,PHC Ongole,Influenza,2025-12-14,45,53437,Check sanitation
+Prakasam,PHC Ongole,Cholera,2025-12-14,75,60101,Monitor
+Prakasam,PHC Ongole,Typhoid,2025-12-14,27,36337,Monitor
+Chittoor,PHC Chittoor,Dengue,2025-12-14,0,45741,Increase testing
+Chittoor,PHC Chittoor,Malaria,2025-12-14,98,31905,Increase testing
+Chittoor,PHC Chittoor,Influenza,2025-12-14,85,59104,Check sanitation
+Chittoor,PHC Chittoor,Cholera,2025-12-14,54,30049,Check sanitation
+Chittoor,PHC Chittoor,Typhoid,2025-12-14,16,20627,Normal
